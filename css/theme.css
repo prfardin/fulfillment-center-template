@@ -21499,13 +21499,13 @@ body {
 }
 
 .select-menu .button em:before {
-    border-right: 3px solid var(--icon);
+    border-left: 3px solid var(--icon);
     border-top: 3px solid var(--icon);
     top: 1px;
 }
 
 .select-menu .button em:after {
-    border-left: 3px solid var(--icon);
+    border-right: 3px solid var(--icon);
     border-bottom: 3px solid var(--icon);
     bottom: 1px;
 }
