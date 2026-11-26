@@ -1,0 +1,1327 @@
+<!doctype html>
+<html lang="fa" dir="rtl" vocab="http://schema.org/" class="prpro">
+
+<head>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="shortcut icon" href="../images/efa-logo-empty.png" />
+  <link rel="apple-touch-icon-precomposed" href="../images/apple-touch-icon.png" />
+  <meta charset="utf-8" />
+  <meta name="author" content="Pr Pro" />
+  <meta name="generator" content="EFA" />
+  <title>EFA</title>
+  <link href="../css/theme-rtl.css" rel="stylesheet" />
+  <script src="../js/assets/jquery/jquery.min.js"></script>
+  <script src="../js/assets/gsap.min.js"></script>
+  <script src="../js/uikit.js"></script>
+  <script src="../js/uikit-icons-efa.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+</head>
+
+<body>
+  <div class="tm-loader uk-flex uk-flex-center uk-flex-middle" style="z-index: 20">
+    <div class="loader-1 center"><span></span></div>
+    <img uk-img data-src="../images/logo-anime-empty.svg" width="150" />
+  </div>
+  <div class="tm-page">
+    <div class="tm-header-mobile uk-hidden@m">
+      <div class="uk-navbar-container">
+        <div uk-navbar style="position: relative; z-index: 9999">
+          <div class="uk-navbar-left">
+            <a class="uk-navbar-toggle" href="#tm-mobile" uk-toggle>
+              <div uk-navbar-toggle-icon></div>
+            </a>
+          </div>
+          <div class="uk-navbar-center">
+            <a class="uk-navbar-item uk-logo" href="#">
+              <img alt="EFA" uk-img data-src="../images/efa-logo-empty.svg" width="30" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div id="tm-mobile" uk-offcanvas mode="push" overlay>
+        <div class="uk-offcanvas-bar">
+          <div
+            class="background uk-position-cover uk-background-norepeat uk-background-contain uk-background-top-center uk-overflow-hidden">
+            <div class="bubble-white">
+              <div class="one"></div>
+              <div class="two"></div>
+            </div>
+          </div>
+          <button class="uk-offcanvas-close" type="button" uk-close></button>
+          <div class="uk-child-width-1-1" uk-grid>
+            <div>
+              <div class="uk-panel">
+                <ul class="uk-nav uk-nav-default">
+                  <li class="uk-active">
+                    <a href="index.html">صفحه اصلی</a>
+                  </li>
+                  <li>
+                    <a href="#tm-top-c" uk-scroll="offset:-200">خدمات</a>
+                    <ul class="uk-nav-sub">
+                      <li><a href="#">انبارش موقت کالا</a></li>
+                      <li><a href="#">پردازش، آماده سازی و بسته بندی</a></li>
+                      <li><a href="#">مدیریت توزیع و ارسال</a></li>
+                    </ul>
+                  </li>
+                  <li class="uk-parent">
+                    <a href="about-us.html">درباره ما</a>
+                  </li>
+                  <li>
+                    <a href="contact-us.html">ارتباط با ما</a>
+                  </li>
+                  <li>
+                    <a href="#">بلاگ</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="uk-grid-margin">
+              <div class="uk-panel">
+                <div class="uk-panel">
+                  <ul class="uk-grid-medium" uk-grid>
+                    <li>
+                      <a href="#" uk-icon="icon: facebook; ratio: 0.8"></a>
+                    </li>
+                    <li>
+                      <a href="#" uk-icon="icon: instagram; ratio: 0.8"></a>
+                    </li>
+                    <li>
+                      <a href="#" uk-icon="icon: pinterest; ratio: 0.8"></a>
+                    </li>
+                    <li>
+                      <a href="#" uk-icon="icon: youtube; ratio: 0.8"></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="home" class="tm-header uk-visible@m uk-position-z-index" uk-header>
+      <div>
+        <div class="uk-navbar-container">
+          <div class="uk-container">
+            <nav class="uk-navbar" uk-navbar='{"align":"right","boundary":"!.uk-navbar-container"}'>
+              <div class="uk-navbar-right">
+                <a href="#" class="uk-navbar-item uk-logo uk-flex-middle">
+                  <img alt="EFA" src="../images/logo-empty.svg" width="100" />
+                  <img class="uk-logo-inverse" alt="EFA" src="../images/logo-empty.svg" width="100" />
+                </a>
+              </div>
+              <div class="uk-navbar-left">
+                <ul class="uk-navbar-nav">
+                  <li class="uk-active">
+                    <a href="index.html">صفحه اصلی</a>
+                  </li>
+                  <li class="uk-parent">
+                    <a href="#tm-top-c" uk-scroll="offset:-200">خدمات</a>
+                    <div class="uk-navbar-dropdown" style="width: 230px">
+                      <ul class="uk-nav uk-navbar-dropdown-nav">
+                        <li><a href="#">انبارش موقت کالا</a></li>
+                        <li>
+                          <a href="#">پردازش، آماده سازی و بسته بندی</a>
+                        </li>
+                        <li><a href="#">مدیریت توزیع و ارسال</a></li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="uk-parent">
+                    <a href="about-us.html">درباره ما</a>
+                  </li>
+                  <li>
+                    <a href="contact-us.html">ارتباط با ما</a>
+                  </li>
+                  <li>
+                    <a href="blog.html">بلاگ</a>
+                  </li>
+                  <li class="pr-language-switch">
+                    <a href="../index.html" lang="en" title="Switch to English">EN</a>
+                  </li>
+                </ul>
+                <div class="uk-navbar-item" style="padding-left: 0">
+                  <a href="#" class="uk-button uk-button-small uk-button-primary">ورود به پلتفرم</a>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="tm-top-a" class="uk-section-default" tm-header-transparent="light">
+      <div id="slideshow">
+        <div class="uk-position-relative">
+          <div class="tm-hero-background uk-position-cover">
+            <div class="tm-bubble-background uk-position-cover">
+              <div class="background"></div>
+              <span class="bubble-1"></span>
+              <span class="bubble-2"></span>
+              <span class="bubble-3"></span>
+            </div>
+            <div class="tm-image-background uk-position-cover">
+              <img class="tm-hero-contain-4 uk-visible@m" uk-img data-src="../images/home-hero-contain-4.svg" />
+              <img class="tm-hero-bg uk-visible@m" uk-img data-src="../images/home-hero-bg.svg" />
+              <img class="tm-hero-bg uk-hidden@m" uk-img data-src="../images/home-hero-bg-mobile.svg" />
+              <img class="tm-hero-contain-1 uk-visible@m" uk-img data-src="../images/home-hero-contain-1.svg" />
+              <img class="tm-hero-contain-2 uk-visible@m" uk-img data-src="../images/home-hero-contain-2.svg" />
+              <img class="tm-hero-contain-3 uk-visible@m" uk-img data-src="../images/home-hero-contain-3.svg" />
+              <img class="tm-hero-mobile-1 uk-hidden@m" uk-img data-src="../images/home-hero-mobile-1.svg" />
+              <img class="tm-hero-mobile-2 uk-hidden@m" uk-img data-src="../images/home-hero-mobile-2.svg" />
+              <img class="tm-hero-mobile-3 uk-hidden@m" uk-img data-src="../images/home-hero-mobile-3.svg" />
+            </div>
+            <!--<div class="tm-scroll-bottom uk-position-absolute uk-position-bottom uk-hidden@m">
+                        <div class="uk-flex uk-flex-middle uk-flex-center uk-text-center">
+                            <div>
+                                <div style="margin-top: -24px;">
+                                    <a href="#" class="uk-button uk-button-primary">رهگیری مرسولات</a>
+                                </div>
+                                <div class="uk-margin-small-top uk-light">
+                                    <a href="#" class="uk-button">همین حالا شروع کن</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>-->
+          </div>
+          <div class="uk-container">
+            <div
+              class="tm-slider-scrollspy uk-width-1-1 uk-position-z-index uk-flex uk-flex-top uk-flex-center uk-flex-middle@m uk-flex-right@m tm-height@m"
+              uk-height-viewport="offset-top: true;min-height: 670">
+              <div class="uk-grid-collapse uk-width-1-1" uk-grid>
+                <div class="uk-width-large@m">
+                  <div class="uk-text-center uk-text-right@m">
+                    <div class="tm-slider-images">
+                      <div class="uk-active">
+                        <img class="tm-slideshow-contain-1" src="../images/slideshow/home-slideshow-contain-1.svg"
+                          width="180" height="110" />
+                        <div class="tm-slideshow-contain-12 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="../images/slideshow/home-slideshow-contain-12.svg"
+                            width="180" height="110" />
+                        </div>
+                        <div class="tm-slideshow-contain-11 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="../images/slideshow/home-slideshow-contain-11.svg"
+                            width="180" height="110" />
+                        </div>
+                        <div class="tm-slideshow-contain-13 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="../images/slideshow/home-slideshow-contain-13.svg"
+                            width="180" height="110" />
+                        </div>
+                        <img class="tm-slideshow-contain-14 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-14.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-15 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-15.svg" width="180" height="110" />
+                      </div>
+                      <div>
+                        <img class="tm-slideshow-contain-24" src="../images/slideshow/home-slideshow-contain-23.svg"
+                          width="180" height="110" />
+                        <img class="tm-slideshow-contain-2" src="../images/slideshow/home-slideshow-contain-2.svg"
+                          width="180" height="110" />
+                        <div class="tm-slideshow-contain-23 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="../images/slideshow/home-slideshow-contain-22.svg"
+                            width="180" height="110" />
+                        </div>
+                        <div class="tm-slideshow-contain-21 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="../images/slideshow/home-slideshow-contain-21.svg"
+                            width="180" height="110" />
+                        </div>
+                        <div class="tm-slideshow-contain-22 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="../images/slideshow/home-slideshow-contain-22.svg"
+                            width="180" height="110" />
+                        </div>
+                      </div>
+                      <div>
+                        <img class="tm-slideshow-contain-3" src="../images/slideshow/home-slideshow-contain-3.svg"
+                          width="180" height="110" />
+                        <img class="tm-slideshow-contain-35 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-35.svg" width="180" height="110" />
+                        <div class="tm-drone-1">
+                          <div class="tm-slideshow-contain-31 uk-visible@m">
+                            <img src="../images/slideshow/home-slideshow-contain-31.svg" width="180" height="110" />
+                            <img class="blade-1" src="../images/slideshow/blade-green.svg" />
+                            <img class="blade-2" src="../images/slideshow/blade-green.svg" />
+                            <img class="blade-3" src="../images/slideshow/blade-green.svg" />
+                            <img class="blade-4" src="../images/slideshow/blade-green.svg" />
+                          </div>
+                        </div>
+                        <div class="tm-drone-2">
+                          <div class="tm-slideshow-contain-33 uk-visible@m">
+                            <img src="../images/slideshow/home-slideshow-contain-32.svg" width="180" height="110" />
+                            <img class="blade-1" src="../images/slideshow/blade-gray.svg" />
+                            <img class="blade-2" src="../images/slideshow/blade-gray.svg" />
+                            <img class="blade-3" src="../images/slideshow/blade-gray.svg" />
+                            <img class="blade-4" src="../images/slideshow/blade-gray.svg" />
+                          </div>
+                        </div>
+                        <div class="tm-drone-3">
+                          <div class="tm-slideshow-contain-32 uk-visible@m">
+                            <img src="../images/slideshow/home-slideshow-contain-32.svg" width="180" height="110" />
+                            <img class="blade-1" src="../images/slideshow/blade-gray.svg" />
+                            <img class="blade-2" src="../images/slideshow/blade-gray.svg" />
+                            <img class="blade-3" src="../images/slideshow/blade-gray.svg" />
+                            <img class="blade-4" src="../images/slideshow/blade-gray.svg" />
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <img class="tm-slideshow-contain-46" src="../images/slideshow/home-slideshow-contain-46.svg"
+                          width="180" height="110" />
+                        <img class="tm-slideshow-contain-47" src="../images/slideshow/home-slideshow-contain-47.svg"
+                          width="180" height="110" />
+                        <div class="tm-slideshow-contain-48">
+                          <img class="tm-mouse-parallax" src="../images/slideshow/home-slideshow-contain-48.svg"
+                            width="180" height="110" />
+                        </div>
+                        <img class="tm-slideshow-contain-45 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-45.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-4 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-4.svg" width="180" height="110" />
+                        <div class="tm-navigation">
+                          <img class="tm-slideshow-contain-41 uk-visible@m"
+                            src="../images/slideshow/home-slideshow-contain-41.svg" width="180" height="110" />
+                        </div>
+                        <img class="tm-slideshow-contain-42 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-42.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-43 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-43.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-44 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-44.svg" width="180" height="110" />
+                      </div>
+                      <div>
+                        <img class="tm-slideshow-contain-511 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-511.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-52 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-52.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-51 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-51.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-5" src="../images/slideshow/home-slideshow-contain-5.svg"
+                          width="180" height="110" />
+                        <img class="tm-slideshow-contain-54 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-54.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-53 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-53.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-55 uk-visible@m"
+                          src="../images/slideshow/home-slideshow-contain-55.svg" width="180" height="110" />
+                      </div>
+                    </div>
+                    <ul class="uk-slideshow-items uk-child-width-1-1 tm-overflow-visible tm-fix-slideshow-height">
+                      <li>
+                        <div>
+                          <div class="uk-h3">
+                            <h3 class="uk-text-bolder before-animation">
+                              پذیرش کالا و انبارش موقت
+                            </h3>
+                          </div>
+                          <div>
+                            <div class="uk-h6 before-animation">محصولاتی که قصد عرضه به مشتریانتان دارید را به منظور نگهداری کوتاه مدت و گردش سفارشات به مرکز پردازش ایفا  ارسال کنید.
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="uk-h3">
+                            <h3 class="uk-text-bolder before-animation">پردازش و بسته بندی سفارشات</h3>
+                          </div>
+                          <div>
+                            <div class="uk-h6 before-animation">سفارشات مشتریان در بستر پلتفرم ما دریافت شده و سپس جمع آوری، تجمیع و بسته بندی می شوند.
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="uk-h3">
+                            <h3 class="uk-text-bolder before-animation"> ارسال و توزیع مرسولات</h3>
+                          </div>
+                          <div>
+                            <div class="uk-h6 before-animation"> کالاهای فروخته شده در سریعترین زمان ممکن آماده سازی و ارسال می گردند. شما از طریق کانال های توزیع ما می   توانید کالاهایتان را در سرتاسر ایران و جهان به دست مشتریانتان رسانده و آنها را راضی نگه دارید.
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="uk-h3">
+                            <h3 class="uk-text-bolder before-animation">
+                              رهگیری مرسولات و کنترل موجودی
+                            </h3>
+                          </div>
+                          <div>
+                            <div class="uk-h6 before-animation"> در هر ساعت از شبانه‌روز، می‌توانید اطلاعات بسته‌های خود را در پلتفرم نرم‌افزاری ارائه شده رصد و رهگیری نمایید. هم چنین سیستم لحظه ای کنترل موجودی به شما امکان مشاهده میزان موجودی تان را می دهد.
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="uk-h3">
+                            <h3 class="uk-text-bolder before-animation">
+                              پرداخت در محل (COD)
+                            </h3>
+                          </div>
+                          <div>
+                            <div class="uk-h6 before-animation"> در صورت درخواست ، برای تمامی سفارشات امکان پرداخت در محل وجود دارد. ما با تسویه حساب کمتر از یک هفته ای دغدغه شما را برطرف می کنیم.
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                    </ul>
+                    <div class="uk-grid-small uk-flex-center uk-flex-right@m uk-visible@m" uk-grid
+                      style="margin-top: 44px !important; position: relative">
+                      <div>
+                        <a href="#" class="uk-button uk-button-primary">بیشتر بدانید</a>
+                      </div>
+                      <!--<div>
+                                            <a href="#" class="uk-button uk-button-default">ارتباط با ما</a>
+                                        </div>-->
+                    </div>
+                    <div class="liner" style="z-index: 2">
+                      <ul
+                        class="uk-slideshow-nav uk-hidden-counter uk-dotnav uk-margin-large-top uk-position-relative uk-flex-center uk-flex-right@m">
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="uk-width-expand@m"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="tm-top-a2" class="tm-top-a-2 uk-position-relative uk-position-z-index"
+      uk-parallax="y:0,-100;viewport:1.1;media:@m">
+      <div class="uk-container">
+        <div class="uk-child-width-1-2@m uk-grid-match uk-grid-medium packages" uk-margin="margin:uk-margin-xlarge-top"
+          uk-grid>
+          <div>
+            <div class="uk-card uk-card-large uk-card-primary uk-text-center uk-text-right@m tm-margin-top-decrease@m">
+              <div class="tm-card-person">
+                <img src="../images/adviser.svg" width="170" height="100" />
+              </div>
+              <div class="tm-scrollspy uk-card-body uk-margin-remove-first-child">
+                <h3 class="uk-h2 uk-margin-remove-bottom">
+                  همین حالا شروع کن
+                </h3>
+                <div class="uk-margin-small uk-width-medium@m">
+                  اگه دوست داری نسخه اولیه پلتفرم رو مشاهده کنی<br class="uk-visible@m" />
+                  میتونی از اینجا شروع کنی.
+                </div>
+                <div class="tm-submit uk-margin-top uk-position-relative">
+                  <input class="uk-input uk-width-1-1" type="text" placeholder="موبایل/ ایمیل" />
+                  <input class="uk-input" type="submit" value="ثبت نام" />
+                </div>
+                <div class="uk-grid uk-flex-middle uk-flex-center uk-flex-right@m uk-grid-medium" uk-margin
+                  style="margin-top: 25px">
+                  <div>مشاهده راهنمایی ها و لیست API ها</div>
+                  <div>
+                    <a href="#" class="uk-button-secondary uk-button-small" style="padding: 4px 26px">راهنمای کاربر</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="uk-card uk-card-large uk-card-primary uk-text-center uk-text-right@m">
+              <div class="tm-card-person" style="margin-left: 25px; top: -78px">
+                <img src="../images/stockman.svg" width="115" height="100" />
+              </div>
+              <div class="tm-scrollspy uk-card-body uk-margin-remove-first-child">
+                <h3 class="uk-h2 uk-margin-remove-bottom">رهگیری مرسولات</h3>
+                <div class="uk-margin-small uk-width-medium@m">
+                  هر لحظه که دوست داری مرسوله ات رو پیگیری کن<br class="uk-visible@m" />فرقی نمیکنه از چه پیکی استفاده
+                  میکنی.
+                </div>
+                <form id="trackingForm">
+                  <div class="uk-margin-top uk-position-relative uk-grid-small uk-child-width-1-3@s uk-position-z-index"
+                    uk-grid>
+                    <div>
+                      <select data-menu>
+                        <option>تی نکست</option>
+                        <option selected>تی پاکس</option>
+                        <option>پست</option>
+                      </select>
+                    </div>
+                    <div>
+                      <input class="uk-input tm-input uk-text-center uk-text-right@m" type="text" name="followCode"
+                        placeholder="کد رهگیری" />
+                    </div>
+                    <div class="uk-position-relative uk-position-z-index">
+                      <input class="uk-input uk-submit" type="submit" value="رهگیری کن" />
+                    </div>
+                  </div>
+                </form>
+                <div class="uk-grid uk-flex-middle uk-flex-center uk-flex-right@m uk-grid-medium" uk-margin
+                  style="margin-top: 25px">
+                  <div>مشاهده لیست پیک های تحت پوشش</div>
+                  <div>
+                    <a href="#" class="uk-button-secondary uk-button-small" style="padding: 4px 26px">پیک های تحت
+                      پوشش</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="tm-top-b" class="tm-scroll-scrollspy uk-section-default">
+      <div class="uk-section tm-section-top-1 large uk-flex uk-flex-top">
+        <div class="uk-width-1-1 uk-position-relative uk-position-z-index" uk-parallax="y:0,-100;viewport:1.2;media:@m">
+          <div class="uk-container">
+            <div class="uk-container uk-light">
+              <div uk-grid>
+                <div class="tm-scrollspy uk-flex-auto uk-width-1-1@m">
+                  <h1 class="uk-h2 uk-width-xxlarge uk-margin-auto uk-text-center uk-text-bold">
+                    ایفا بازوی لجستیک کسب و کار شماست
+                  </h1>
+                  <div class="uk-margin-medium-top uk-width-xlarge uk-margin-auto uk-text-center"
+                    style="line-height: 3; font-size: 15px">
+                    ایفا دغدغه پویایی کسب و کار ها را برطرف کرده و با آسان
+                    سازی ارتباط اعضای زنجیره تامین ، نقش تسهیل گر کسب وکار را
+                    ایفا میکند. دامنه خدمات ارائه شده توسط ایفا بسیار متناسب
+                    با نیاز <br class="uk-visible@m" />کسب و کارها و فروشگاه
+                    های آنلاین می باشد.
+                  </div>
+                  <div class="uk-divider-small uk-text-center uk-visible@m"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="background uk-position-cover uk-background-norepeat uk-background-contain uk-background-top-center"
+          uk-parallax="y:-160,-160;media:@m">
+          <div class="bubble-white">
+            <div class="top-left"></div>
+            <div class="bottom-right"></div>
+            <div class="center-left"></div>
+            <div class="center-right"></div>
+          </div>
+          <div class="bubble-colored">
+            <div class="top-left uk-mouse-parallax"></div>
+            <div class="bottom-left uk-mouse-parallax"></div>
+            <div class="top-right uk-mouse-parallax"></div>
+          </div>
+          <div>
+            <img class="contain-left" src="../images/top-b-contain-left.svg" />
+            <img class="contain-right" src="../images/top-b-contain-right.svg" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sections-margin-decrease">
+      <div id="tm-top-c" class="uk-section-default uk-position-relative">
+        <div class="tm-section-top-2 uk-position-z-index">
+          <div class="uk-width-1-1">
+            <div class="uk-container">
+              <div class="uk-child-width-expand@m uk-grid-medium advantage-margin-decrease" uk-grid>
+                <div uk-parallax="y:0,35;viewport: 0.4;media:@m">
+                  <div
+                    class="uk-card uk-card-default uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center"
+                    style="padding-bottom: 70px; top: -155px">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="top: -45px">
+                      <img uk-img data-src="../images/advantage/advantage-3.svg" width="145" height="100" />
+                    </div>
+                    <div class="uk-position-relative tm-scrollspy-t" style="margin-top: 100px">
+                      <div class="uk-h5 uk-margin-top uk-text-bold uk-text-center" style="line-height: 2">
+                        کاهش هزینه های عملیاتی
+                      </div>
+                      <div class="uk-text-justify" style="
+                            font-size: 14px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        در کسب و کار های آنلاین هزینه های انبارش، پردازش و
+                        ارسال اغلب یکی از بزرگترین هزینه ها است. به جای صرف
+                        هزینه های کلان در محیط انبار، تجهیزات و نیروی انسانی
+                        با برون سپاری تمامی فرآیند های مربوطه دغدغه های خود را
+                        با هزینه ای کاملا اقتصادی تر به حداقل برسانید.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div uk-parallax="y:0,-35;viewport: 0.4;media:@m">
+                  <div
+                    class="uk-card uk-card-default uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center"
+                    style="padding-bottom: 70px; top: -85px">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="top: -35px">
+                      <img uk-img data-src="../images/advantage/advantage-2.svg" width="145" height="100" />
+                    </div>
+                    <div class="uk-position-relative tm-scrollspy-t" style="margin-top: 100px">
+                      <div class="uk-h5 uk-margin-top uk-text-bold uk-text-center" style="line-height: 2">
+                        افزایش بهره وری و چابکی
+                      </div>
+                      <div class="uk-text-justify" style="
+                            font-size: 14px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        مدیریت خدمات سفارش گردانی و ارسال کالا فرآیندی پیچیده
+                        و همراه با اتلاف زمان است. باید بدانید فضای انبار یکی
+                        از بحرانی ترین نقاط کسب و کار شماست. ایفا با ساختاری
+                        چابک و سازمان یافته سفارشات مشتریان را پردازش و ارسال
+                        می کند.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div uk-parallax="y:0,35;viewport: 0.4;media:@m">
+                  <div
+                    class="uk-card uk-card-default uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center advantage-top-decrease"
+                    style="padding-bottom: 70px">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="top: -50px">
+                      <img uk-img data-src="../images/advantage/advantage-1.svg" width="145" height="100" />
+                    </div>
+                    <div class="uk-position-relative tm-scrollspy-t" style="margin-top: 100px">
+                      <div class="uk-h5 uk-margin-top uk-text-bold uk-text-center" style="line-height: 2">
+                        ارتقای رضایتمندی مشتریان
+                      </div>
+                      <div class="uk-text-justify" style="
+                            font-size: 14px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        مشتریان از فروشگاه ها انتظار دارند که سفارشات به صورت
+                        کامل، صحیح و سریع به دستشان برسد. آن ها یک رویه ساده
+                        برای عودت و برگشت کالاها نیاز دارند. ایفا با فراهم
+                        سازی سیستم بررسی و کنترل سفارشات مانع از بروز خطا گشته
+                        و سعی در ارتقای رضایت مشتریان دارد.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="uk-container tm-service-container">
+              <div class="uk-margin-medium uk-container">
+                <div uk-grid>
+                  <div class="uk-flex-auto uk-width-1-1@m">
+                    <h1 class="uk-h2 uk-width-xxlarge uk-margin-auto uk-text-center uk-text-bold">
+                      سفارش گردانی در یک نگاه
+                    </h1>
+                    <div class="uk-divider-small uk-text-center"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="uk-child-width-1-4@l uk-child-width-1-3@m uk-grid-medium uk-grid-row-collapse"
+                style="padding-top: 15px" uk-grid uk-height-match="target: .uk-position-relative > .uk-h5">
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 30px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="../images/services/service-01.svg" width="160"
+                        height="100" style="
+                            width: 120px;
+                            top: -50px;
+                            right: calc(50% - 55px);
+                          " />
+                      <img uk-img data-src="../images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        ثبت کالا در پلتفرم اختصاصی
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        مشخصات عمومی فروشگاه خود را ثبت کرده و بانک محصولات را
+                        در پلتفرم ایجاد کنید. از میان کالاهای خود درخواست ورود
+                        به انبار ایفا صادر کنید.
+                      </div>
+                      <!--<div class="uk-margin">
+                                            <a class="uk-margin" href="#">بیشتر بخوانید</a>
+                                        </div>-->
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 30px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="../images/services/service-02.svg" width="160"
+                        height="100" style="
+                            width: 165px;
+                            top: -40px;
+                            right: calc(50% - 65px);
+                          " />
+                      <img uk-img data-src="../images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        ارسال کالا به مرکز پردازش ایفا
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        درخواست ورود شما توسط کارشناسان ما به صورت لحظه ای
+                        بررسی شده و در صورت تایید، می توانید کالاهای خود را به
+                        مرکز پردازش ایفا ارسال کنید.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 30px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="../images/services/service-03.svg" width="160"
+                        height="100" style="
+                            width: 130px;
+                            top: -60px;
+                            right: calc(50% - 55px);
+                          " />
+                      <img uk-img data-src="../images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        پذیرش ورود و کنترل کیفیت
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        کالاهای ورودی توسط سیستم کنترل کیفی از نظر تعداد و صحت
+                        بررسی می شوند. اقلام مورد تایید به منظور انبارش به
+                        فضای انبار منتقل می شوند.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 10px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="../images/services/service-04.svg" width="160"
+                        height="100" style="
+                            width: 120px;
+                            top: -75px;
+                            right: calc(50% - 60px);
+                          " />
+                      <img uk-img data-src="../images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        انبارش موقت بصورت اشتراکی
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        فضای انبارش متناسب با نیاز شما اختصاص یافته و کالاهای
+                        شما به صورتی که کمترین خطا در فرآیند سفارش گردانی رخ
+                        دهد، نگهداری می شوند.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 10px; padding-top: 80px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="../images/services/service-05.svg" width="160"
+                        height="100" style="
+                            width: 130px;
+                            top: -40px;
+                            right: calc(50% - 60px);
+                          " />
+                      <img uk-img data-src="../images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        ثبت سفارش در پلتفرم سفارش گردانی
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        هنگامی که کالای شما توسط مشتریانتان خریداری گردید،
+                        اطلاعات سفارش به صورت خودکار از سایت شما به پلتفرم
+                        آنلاین سفارش‌گردانی ارجاع می گردد.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 10px; padding-top: 80px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="../images/services/service-06.svg" width="160"
+                        height="100" style="
+                            width: 100px;
+                            top: -30px;
+                            right: calc(50% - 52px);
+                          " />
+                      <img uk-img data-src="../images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        آماده سازی و بسته بندی سفارش
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        سفارشات شما در سریعترین زمان ممکن به صورت دقیق از فضای
+                        انبار جمع آوری شده و پس از تعیین نوع بسته مورد نیاز ،
+                        بسته بندی می گردند
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 10px; padding-top: 80px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="../images/services/service-07.svg" width="160"
+                        height="100" style="
+                            width: 135px;
+                            top: -40px;
+                            right: calc(50% - 55px);
+                          " />
+                      <img uk-img data-src="../images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        اختصاص حمل کننده و ارسال
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        شبکه توزیع و ارسال ایفا بسته به مقصد سفارش ، حمل کننده
+                        را انتخاب می کند. تمامی سفارشات به منظور کنترل و
+                        رهگیری دارای بارکد مخصوص هستند.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 10px; padding-top: 80px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="../images/services/service-08.svg" width="160"
+                        height="100" style="
+                            width: 110px;
+                            top: -54px;
+                            right: calc(50% - 53px);
+                          " />
+                      <img uk-img data-src="../images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        تحویل کالا به خریدار و پرداخت در محل
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        سفارشات در کمترین زمان ممکن به دست مشتریان خواهند رسید
+                        و در صورت نیاز ، مشتریان می توانند وجه خود را به صورت
+                        COD پرداخت کنند.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="uk-margin-top uk-container uk-padding-remove-top">
+                <div class="uk-flex-auto uk-width-1-1@m uk-text-center">
+                  <a href="#" class="uk-button uk-button-default">مشاهده فرآیند کامل سفارش گردانی</a>
+                </div>
+              </div>
+              <div class="background">
+                <div class="bubble-colored">
+                  <div class="right" uk-parallax="y:0,100,200"></div>
+                  <div class="left" uk-parallax="y:200,100,0"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="uk-section-default">
+        <div class="uk-section uk-section-small tm-padding-remove-media">
+          <div class="uk-width-1-1">
+            <div class="uk-container">
+              <div class="uk-container">
+                <div uk-grid>
+                  <div class="uk-flex-auto uk-width-1-1@m">
+                    <h3 class="uk-h2 uk-width-xxlarge uk-margin-auto uk-text-center uk-text-bold">
+                      پکیج های ایفا
+                    </h3>
+                    <div class="uk-margin-top uk-width-large uk-margin-auto uk-text-center"
+                      style="line-height: 2.5; font-size: 13px">
+                      شما می توانید برای بهره مندی از خدمات سفارش گردانی ایفا
+                      متناسب با نیاز کسب و کارتان یکی از بسته های زیر را
+                      انتخاب کنید.
+                    </div>
+                    <div class="uk-divider-small uk-text-center"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="packages uk-child-width-expand@m uk-grid-medium uk-grid-match"
+                uk-height-match="target: .uk-position-relative .uk-list" style="margin-top: 60px" uk-grid>
+                <div>
+                  <div
+                    class="uk-card uk-card-secondary uk-card-hover uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                      <div></div>
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="transform: translateY(-95px)">
+                      <img uk-img data-src="../images/packages/home-package-03.svg" width="170" height="100"
+                        style="margin-top: 30px" />
+                    </div>
+                    <div class="uk-position-relative uk-text-center" style="margin-top: 120px">
+                      <div class="uk-h4 uk-margin-top uk-text-bold" style="line-height: 2">
+                        پکیج صفا
+                      </div>
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        خدمات قابل ارائه
+                      </div>
+                      <div style="font-size: 12px; line-height: 2.2">
+                        <ul class="uk-list uk-list-divider">
+                          <li>پردازش و تجمیع</li>
+                          <li>بسته بندی</li>
+                          <li>ارسال</li>
+                        </ul>
+                      </div>
+                      <div class="uk-margin-medium uk-margin-remove-bottom uk-text-center">
+                        <a href="#" class="uk-button uk-button-primary">اطلاعات بیشتر</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-secondary uk-card-hover uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                      <div></div>
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="transform: translateY(-80px)">
+                      <img uk-img data-src="../images/packages/home-package-02.svg" width="170" height="100"
+                        style="margin-top: 20px" />
+                    </div>
+                    <div class="uk-position-relative uk-text-center" style="margin-top: 120px">
+                      <div class="uk-h4 uk-margin-top uk-text-bold" style="line-height: 2">
+                        پکیج پناه
+                      </div>
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        خدمات قابل ارائه
+                      </div>
+                      <div style="font-size: 12px; line-height: 2.2">
+                        <ul class="uk-list uk-list-divider">
+                          <li>انبارش موقت</li>
+                          <li>پردازش و تجمیع</li>
+                          <li>ارسال</li>
+                        </ul>
+                      </div>
+                      <div class="uk-margin-medium uk-margin-remove-bottom uk-text-center">
+                        <a href="#" class="uk-button uk-button-primary">اطلاعات بیشتر</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-secondary uk-card-hover uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                      <div></div>
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="transform: translateY(-45px)">
+                      <img uk-img data-src="../images/packages/home-package-01.svg" width="170" height="100" />
+                    </div>
+                    <div class="uk-position-relative uk-text-center" style="margin-top: 120px">
+                      <div class="uk-h4 uk-margin-top uk-text-bold" style="line-height: 2">
+                        پکیج رفاه
+                      </div>
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        خدمات قابل ارائه
+                      </div>
+                      <div style="font-size: 12px; line-height: 2.2">
+                        <ul class="uk-list uk-list-divider">
+                          <li>انبارش موقت</li>
+                          <li>پردازش و تجمیع</li>
+                          <li>بسته بندی</li>
+                          <li>ارسال</li>
+                        </ul>
+                      </div>
+                      <div class="uk-margin-medium uk-margin-remove-bottom uk-text-center">
+                        <a href="#" class="uk-button uk-button-primary">اطلاعات بیشتر</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="uk-section-default" style="padding-bottom: 210px">
+        <div class="tm-partners uk-container uk-container-small">
+          <div class="uk-margin-medium-top-2">
+            <div uk-grid>
+              <div class="uk-flex-auto uk-width-1-1@m">
+                <h1 class="uk-h2 uk-width-xxlarge uk-margin-auto uk-text-center uk-text-bold">
+                  مشتریان و شرکای تجاری
+                </h1>
+                <div class="uk-divider-small uk-text-center"></div>
+              </div>
+            </div>
+          </div>
+          <div class="uk-margin" uk-grid>
+            <div class="uk-flex-auto uk-width-1-1@m">
+              <div class="uk-text-right">
+                <div class="uk-position-relative" uk-slider="sets: true" style="overflow: visible">
+                  <ul
+                    class="uk-slider-items uk-child-width-1-2 uk-child-width-1-3@s uk-child-width-1-5@m uk-flex-middle uk-text-center"
+                    style="overflow: visible">
+                    <li>
+                      <a href="https://tipaxco.com" target="_blank">
+                        <img data-src="../images/brands/tipax.svg" width="150" height="100"
+                          uk-img="target: !.uk-slideshow-items" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="https://tinextco.com" target="_blank">
+                        <img data-src="../images/brands/tinext.svg" uk-img width="150" height="100"
+                          uk-img="target: !.uk-slideshow-items" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="https://www.postaval.ir" target="_blank">
+                        <img data-src="../images/brands/postaval.svg" uk-img width="150" height="100"
+                          uk-img="target: !.uk-slideshow-items" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="https://tipaxco.com" target="_blank">
+                        <img data-src="../images/brands/tihub.svg" uk-img width="150" height="100"
+                          uk-img="target: !.uk-slideshow-items" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="http://ttac.ir" target="_blank">
+                        <img data-src="../images/brands/titec.svg" uk-img width="130" height="100"
+                          uk-img="target: !.uk-slideshow-items" />
+                      </a>
+                    </li>
+                  </ul>
+                  <ul class="uk-slider-nav tm-dotnav uk-flex-center uk-hidden@m" style="margin-top: 40px"></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="tm-bottom-b" class="uk-section-default uk-light" style="margin-top: 60px">
+        <div class="uk-section tm-section-footer uk-padding-remove-bottom bgpsx" style="padding-top: 30px">
+          <div class="uk-width-1-1 uk-position-relative" style="z-index: 2" uk-parallax="y:0,-100;viewport:1.2"
+            uk-height-viewport="offset-top: true;offset-bottom:25;media:@m">
+            <div class="uk-container uk-container-small">
+              <div class="uk-grid-margin uk-grid-small uk-flex uk-flex-center" uk-grid>
+                <div class="uk-grid-match uk-grid-medium" style="position: relative; top: -200px" uk-grid>
+                  <div class="uk-width-xxxlarge@m">
+                    <div class="tm-card-contact uk-card uk-card-primary uk-card-large" style="border-radius: 8px">
+                      <div class="uk-card-body uk-margin-remove-first-child" style="padding-bottom: 28px">
+                        <div class="uk-flex uk-flex-middle uk-grid-item-match" uk-grid>
+                          <div class="uk-width-expand@m uk-text-center uk-text-right@s">
+                            <div class="tm-person uk-position-absolute uk-position-center-left uk-position-medium">
+                              <img uk-img data-src="../images/adviser.svg" width="200" height="100" />
+                            </div>
+                            <div class="">
+                              <div class="tm-scrollspy uk-flex-middle" uk-grid>
+                                <h3 class="uk-h2 uk-width-auto@m">
+                                  ارتباط با ما
+                                </h3>
+                                <div class="uk-width-expand@m uk-margin-small-left" style="line-height: 2">
+                                  کاربر گرامی، برای ارسال پیشنهادات و انتقادات
+                                  می توانید از فرم زیر استفاده نمایید.
+                                </div>
+                              </div>
+                              <form class="tm-scrollspy" method="POST" id="contactForm" action="../sendmail.php">
+                                <div class="uk-margin-top uk-position-relative uk-grid-small uk-child-width-1-2@s"
+                                  uk-grid>
+                                  <div>
+                                    <input class="uk-input tm-input" type="email" name="email"
+                                      placeholder="ایمیل/ موبایل" required />
+                                  </div>
+                                  <div>
+                                    <input class="uk-input tm-input" type="text" name="name" placeholder="نام کامل"
+                                      required />
+                                  </div>
+                                </div>
+                                <div class="uk-margin-top">
+                                  <textarea class="tm-input uk-input" name="message"
+                                    placeholder="موضوع رو اینجا بنویس..." required></textarea>
+                                </div>
+                                <div class="uk-text-center" style="margin-top: 25px">
+                                  <button name="send" type="submit" class="s-button uk-button">
+                                    <span>ارسال</span>
+                                    <svg viewBox="0 0 15 13">
+                                      <polyline points="2 6.5 6 10.5 13 2.5"></polyline>
+                                    </svg>
+                                  </button>
+                                </div>
+                              </form>
+                            </div>
+                          </div>
+                          <div class="uk-width-1-3@m" style="width: 195px"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="uk-container uk-position-relative uk-padding-remove" style="top: -120px">
+              <div class="uk-grid-large uk-grid-margin-large" uk-grid>
+                <div class="uk-width-medium@m uk-text-center uk-text-right@m">
+                  <div class="uk-margin tm-scrollspy-t">
+                    <a href="#">
+                      <img uk-img data-src="../images/efa-logo.svg" width="100" />
+                    </a>
+                  </div>
+                  <div class="uk-width-large uk-margin-small-bottom tm-scrollspy-t" style="margin-top: 25px">
+                    <a href="#" class="uk-link-text">
+                      <span uk-icon="icon: mail" class="uk-margin-small-left"></span>
+                      <span>info@efaservice.com</span>
+                    </a>
+                  </div>
+                  <div class="uk-width-large uk-margin-small-bottom tm-scrollspy-t">
+                    <a href="#" class="uk-link-text">
+                      <span uk-icon="icon: world" class="uk-margin-small-left"></span>
+                      <span>www.efaservice.com</span>
+                    </a>
+                  </div>
+                  <div class="uk-width-large">
+                    <div class="uk-flex-middle uk-flex-center uk-flex-right@s uk-grid-collapse" uk-grid>
+                      <div class="uk-width-auto">
+                        <span uk-icon="icon: receiver" class="uk-margin-small-left"></span>
+                      </div>
+                      <div class="uk-width-auto tm-scrollspy" style="direction: ltr">
+                        <div>
+                          <a class="uk-link-text" href="tel:../02144522489">021- 44 52 24 89</a>
+                        </div>
+                        <div>
+                          <a class="uk-link-text" href="tel:../02144523257">021- 44 52 32 57</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="uk-width-expand@m">
+                  <div class="uk-margin uk-text-right">
+                    <div
+                      class="uk-child-width-1-1 uk-child-width-1-2@s uk-child-width-1-4@m uk-grid-match uk-grid-medium uk-text-center uk-text-right@m"
+                      uk-grid>
+                      <div>
+                        <div class="uk-panel uk-margin-remove-first-child">
+                          <h3 class="uk-h5 uk-margin-top tm-scrollspy-o">
+                            مستندات و راهنمایی
+                          </h3>
+                          <div class="uk-panel" style="margin: 25px 0 0">
+                            <ul class="uk-list tm-scrollspy">
+                              <li>
+                                <a class="uk-link-text" href="#">پشتیبانی</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">راهنمایی ها و لیست API ها</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">سؤالات متداول</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">پیک های تحت پوشش</a>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="uk-panel uk-margin-remove-first-child">
+                          <h3 class="uk-h5 uk-margin-top tm-scrollspy-o">
+                            شرکت
+                          </h3>
+                          <div class="uk-panel" style="margin: 25px 0 0">
+                            <ul class="uk-list tm-scrollspy">
+                              <li>
+                                <a class="uk-link-text" href="about-us.html">درباره ما</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">مشاغل</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="contact-us.html">ارتباط با ما</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">شرایط استفاده از خدمات</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">سیاست حفظ حریم خصوصی</a>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="uk-panel uk-margin-remove-first-child">
+                          <h3 class="uk-h5 uk-margin-top tm-scrollspy-o">
+                            لینک های مرتبط
+                          </h3>
+                          <div class="uk-panel" style="margin: 25px 0 0">
+                            <ul class="uk-list tm-scrollspy">
+                              <li>
+                                <a class="uk-link-text" href="#">بلاگ</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">کاتالوگ</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">تیزر</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">هلدینگ فاخر</a>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="uk-panel uk-margin-remove-first-child">
+                          <h3 class="uk-h5 uk-margin-top tm-scrollspy-o">
+                            شبکه های اجتماعی
+                          </h3>
+                          <div class="uk-panel" style="margin: 25px 0 0">
+                            <ul class="uk-list tm-scrollspy">
+                              <li>
+                                <a href="https://www.linkedin.com/company/efaservice" target="_blank">
+                                  <span class="uk-icon-button uk-margin-small-left" uk-icon="icon:linkedin;ratio:0.6"
+                                    style="color: #0077b5"></span>
+                                  <span>لینکدین</span>
+                                </a>
+                              </li>
+                              <li>
+                                <a href="https://www.instagram.com/efa_service" target="_blank">
+                                  <span class="uk-icon-button uk-margin-small-left" uk-icon="icon:instagram;ratio:0.6"
+                                    style="color: #e4405f"></span>
+                                  <span>اینستاگرام</span>
+                                </a>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="uk-container uk-position-absolute uk-position-bottom uk-position-medium">
+              <div class="uk-flex uk-flex-middle" uk-grid>
+                <div class="uk-width-expand@s">
+                  <div class="uk-margin uk-text-center uk-text-muted" style="direction: ltr">
+                    <div class="uk-child-width-1-1 uk-grid-collapse" uk-grid>
+                      <div class="uk-margin-small-top">
+                        © 2019
+                        <a href="http://efaservice.com">efaService.com</a>,
+                        All Rights Reserved.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="background uk-position-cover uk-background-norepeat uk-background-contain uk-background-top-center">
+            <div class="bubble-white">
+              <div class="top-left"></div>
+              <div class="bottom-right"></div>
+              <div class="center-bottom"></div>
+            </div>
+            <div class="bubble-colored">
+              <div class="top-left"></div>
+              <div class="bottom-left"></div>
+              <div class="bottom-right"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../js/theme.js"></script>
+  <script>
+    $("#trackingForm").on("submit", function (event) {
+      event.preventDefault();
+      var formData = $(this).serialize();
+      document.querySelectorAll(".s-button").forEach((button) => {
+        button.classList.add("processing");
+      });
+      $.ajax({
+        type: "POST",
+        url: "http://jet.tipax.ir:100/core/connect/token",
+        dataType: "json",
+        data: {
+          ClientName: "Tipax-APIUser",
+          ClientId: "Tipax-APIUser",
+          Secret: "TipaxApi",
+          UserName: "efa",
+          Password: "efa8528",
+          Scope: "openid",
+        },
+        success: function (response) {
+          console.log(response);
+        },
+        error: function (xhr, status, error) {
+          console.log(status);
+        },
+      });
+    });
+    /* $.ajax({
+      url: 'http://jet.tipax.ir:100/core/connect/token',
+      type: "POST", /!* or type:"GET" or type:"PUT" *!/
+      dataType: "json",
+      success: function (result) {
+          console.log(result);
+      },
+      error: function () {
+          console.log("error");
+      }
+  }) */
+  </script>
+</body>
+
+</html>

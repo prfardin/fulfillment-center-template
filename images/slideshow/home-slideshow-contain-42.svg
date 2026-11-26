@@ -1,0 +1,720 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 264.11 301.61">
+  <defs>
+    <filter id="b" x="46.66" y="-8731" width="63.91" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="a" x="46.66" y="-8731" width="63.91" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#b)"/>
+    </mask>
+    <radialGradient id="c" cx="430.82" cy="-492.96" r="18.93" gradientTransform="matrix(0.87, 0.5, -1, 0.58, -787.44, 207.16)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.02" stop-color="#f9f9f9"/>
+      <stop offset="0.11" stop-color="#dadada"/>
+      <stop offset="0.19" stop-color="#c5c5c5"/>
+      <stop offset="0.28" stop-color="#b7b7b7"/>
+      <stop offset="0.35" stop-color="#b3b3b3"/>
+      <stop offset="0.42" stop-color="#adadad"/>
+      <stop offset="0.5" stop-color="#9c9c9c"/>
+      <stop offset="0.59" stop-color="gray"/>
+      <stop offset="0.7" stop-color="#5a5a5a"/>
+      <stop offset="0.81" stop-color="#282828"/>
+      <stop offset="0.89"/>
+    </radialGradient>
+    <filter id="e" x="0.37" y="-8731" width="63.16" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="d" x="0.37" y="-8731" width="63.16" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#e)"/>
+    </mask>
+    <linearGradient id="f" x1="1251.73" y1="83.26" x2="1189.03" y2="83.26" gradientTransform="translate(-1188.43)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.06" stop-color="#cbcbcb"/>
+      <stop offset="0.12" stop-color="#969696"/>
+      <stop offset="0.18" stop-color="#686868"/>
+      <stop offset="0.25" stop-color="#434343"/>
+      <stop offset="0.31" stop-color="#252525"/>
+      <stop offset="0.38" stop-color="#111"/>
+      <stop offset="0.44" stop-color="#040404"/>
+      <stop offset="0.5"/>
+      <stop offset="0.56" stop-color="#040404"/>
+      <stop offset="0.62" stop-color="#111"/>
+      <stop offset="0.69" stop-color="#252525"/>
+      <stop offset="0.75" stop-color="#434343"/>
+      <stop offset="0.82" stop-color="#686868"/>
+      <stop offset="0.88" stop-color="#969696"/>
+      <stop offset="0.94" stop-color="#cbcbcb"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <filter id="h" x="106.06" y="-8731" width="34.72" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="g" x="106.06" y="-8731" width="34.72" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#h)"/>
+    </mask>
+    <linearGradient id="i" x1="-1190.22" y1="259.94" x2="-1096.42" y2="259.94" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0"/>
+      <stop offset="0.11" stop-color="#070707"/>
+      <stop offset="0.29" stop-color="#1c1c1c"/>
+      <stop offset="0.5" stop-color="#3e3e3e"/>
+      <stop offset="0.73" stop-color="#6d6d6d"/>
+      <stop offset="0.99" stop-color="#a9a9a9"/>
+      <stop offset="1" stop-color="#ababab"/>
+    </linearGradient>
+    <filter id="k" x="39.45" y="-8731" width="66.61" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="j" x="39.45" y="-8731" width="66.61" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#k)"/>
+    </mask>
+    <linearGradient id="l" x1="849.24" y1="256.9" x2="853.77" y2="248.69" gradientTransform="translate(-779.83)" gradientUnits="userSpaceOnUse">
+      <stop offset="0"/>
+      <stop offset="0.1" stop-color="#050505"/>
+      <stop offset="0.23" stop-color="#151515"/>
+      <stop offset="0.38" stop-color="#2f2f2f"/>
+      <stop offset="0.54" stop-color="#535353"/>
+      <stop offset="0.7" stop-color="#828282"/>
+      <stop offset="0.87" stop-color="#b9b9b9"/>
+      <stop offset="1" stop-color="#eaeaea"/>
+    </linearGradient>
+    <filter id="n" x="169.94" y="-8731" width="76.83" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="m" x="169.94" y="-8731" width="76.83" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#n)"/>
+    </mask>
+    <linearGradient id="o" x1="-1201.33" y1="215.63" x2="-1198.23" y2="210.11" xlink:href="#i"/>
+    <filter id="q" x="164.31" y="-8731" width="5.64" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="p" x="164.31" y="-8731" width="5.64" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#q)"/>
+    </mask>
+    <linearGradient id="r" x1="-1321.37" y1="-237.76" x2="-1321.37" y2="-240.4" gradientTransform="matrix(-0.87, -0.5, 0, 1.15, -977.17, -153.09)" xlink:href="#i"/>
+    <radialGradient id="u" cx="430.82" cy="-492.96" r="18.93" gradientTransform="matrix(0.87, 0.5, -1, 0.58, -787.44, 207.16)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.35" stop-color="#fff"/>
+      <stop offset="0.4" stop-color="#f9f9f9"/>
+      <stop offset="0.47" stop-color="#e8e8e8"/>
+      <stop offset="0.55" stop-color="#ccc"/>
+      <stop offset="0.63" stop-color="#a5a5a5"/>
+      <stop offset="0.72" stop-color="#747474"/>
+      <stop offset="0.81" stop-color="#383838"/>
+      <stop offset="0.89"/>
+    </radialGradient>
+    <filter id="w" x="142.17" y="-8731" width="16.45" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="v" x="142.17" y="-8731" width="16.45" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#w)"/>
+    </mask>
+    <linearGradient id="x" x1="-1309.71" y1="841.82" x2="-1297.26" y2="820.26" gradientTransform="matrix(-0.87, 0.5, 0, 1.15, -978.43, -61.16)" xlink:href="#i"/>
+    <filter id="z" x="142.17" y="-8731" width="48.87" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="y" x="142.17" y="-8731" width="48.87" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#z)"/>
+    </mask>
+    <linearGradient id="aa" x1="-1166.24" y1="806.31" x2="-1170.15" y2="778.66" gradientTransform="matrix(-0.87, 0.5, 1, 0.58, -1652.48, 361.33)" gradientUnits="userSpaceOnUse">
+      <stop offset="0"/>
+      <stop offset="0.14" stop-color="#1d1d1d"/>
+      <stop offset="0.44" stop-color="#676767"/>
+      <stop offset="0.88" stop-color="#ddd"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="ad" x1="-1166.24" y1="806.31" x2="-1168.05" y2="793.54" xlink:href="#aa"/>
+    <filter id="af" x="39.45" y="-8731" width="66.59" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="ae" x="39.45" y="-8731" width="66.59" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#af)"/>
+    </mask>
+    <linearGradient id="ag" x1="-1065.26" y1="216.5" x2="-1060.96" y2="223.95" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#666"/>
+      <stop offset="1"/>
+    </linearGradient>
+    <linearGradient id="aj" x1="-1065.26" y1="216.5" x2="-1060.96" y2="223.95" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1"/>
+    </linearGradient>
+    <filter id="al" x="106.06" y="-8731" width="34.72" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="ak" x="106.06" y="-8731" width="34.72" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#al)"/>
+    </mask>
+    <linearGradient id="am" x1="1088.67" y1="241.82" x2="1092.24" y2="248" gradientTransform="translate(-967.01)" xlink:href="#ag"/>
+    <filter id="ao" x="106.04" y="-8731" width="34.74" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="an" x="106.04" y="-8731" width="34.74" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#ao)"/>
+    </mask>
+    <linearGradient id="ap" x1="-1116" y1="971.14" x2="-1111.57" y2="978.82" gradientTransform="translate(-990.37 1207.67) rotate(180)" xlink:href="#ag"/>
+    <linearGradient id="as" x1="-1116" y1="954.41" x2="-1111.57" y2="962.09" gradientTransform="translate(-990.37 1207.67) rotate(180)" xlink:href="#ag"/>
+    <filter id="au" x="39.57" y="-8731" width="207.21" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="at" x="39.57" y="-8731" width="207.21" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#au)"/>
+    </mask>
+    <linearGradient id="av" x1="-1133.54" y1="301.61" x2="-1133.54" y2="202.99" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0"/>
+      <stop offset="0.16" stop-color="#0d0d0d"/>
+      <stop offset="0.44" stop-color="#2e2e2e"/>
+      <stop offset="0.82" stop-color="#646464"/>
+      <stop offset="1" stop-color="gray"/>
+    </linearGradient>
+    <linearGradient id="ay" x1="-1133.54" y1="301.61" x2="-1133.54" y2="202.99" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0"/>
+      <stop offset="0.09" stop-color="#0d0d0d"/>
+      <stop offset="0.25" stop-color="#2f2f2f"/>
+      <stop offset="0.47" stop-color="#656565"/>
+      <stop offset="0.74" stop-color="#b0b0b0"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <filter id="ba" x="47.03" y="-8731" width="63.16" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="az" x="47.03" y="-8731" width="63.16" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#ba)"/>
+    </mask>
+    <linearGradient id="bb" x1="1298.38" y1="56.56" x2="1235.69" y2="56.56" xlink:href="#f"/>
+    <filter id="bd" x="0" y="-8731" width="63.91" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="bc" x="0" y="-8731" width="63.91" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#bd)"/>
+    </mask>
+    <radialGradient id="be" cx="430.58" cy="-446.51" r="18.93" xlink:href="#c"/>
+    <radialGradient id="bh" cx="430.58" cy="-446.51" r="18.93" xlink:href="#u"/>
+    <mask id="bi" x="46.66" y="118.79" width="63.91" height="38.29" maskUnits="userSpaceOnUse">
+      <g mask="url(#a)">
+        <path d="M75.07,156.14,48.21,140.63a3.11,3.11,0,0,1,0-5.38l26.86-15.51a7.1,7.1,0,0,1,7.08,0L109,135.25a3.11,3.11,0,0,1,0,5.38L82.15,156.14A7.1,7.1,0,0,1,75.07,156.14Z" fill="url(#c)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <filter id="bk" x="46.66" y="118.79" width="63.91" height="38.29" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <radialGradient id="bl" cx="430.82" cy="-492.96" r="18.93" gradientTransform="matrix(0.87, 0.5, -1, 0.58, -787.44, 207.16)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6c1adb"/>
+      <stop offset="0.08" stop-color="#5e33da"/>
+      <stop offset="0.18" stop-color="#5348da"/>
+      <stop offset="0.27" stop-color="#4b56d9"/>
+      <stop offset="0.35" stop-color="#495ad9"/>
+      <stop offset="0.46" stop-color="#4c60dc"/>
+      <stop offset="0.6" stop-color="#5371e4"/>
+      <stop offset="0.76" stop-color="#5f8cf2"/>
+      <stop offset="0.89" stop-color="#6ba8ff"/>
+    </radialGradient>
+    <linearGradient id="bm" x1="-1549.47" y1="117.5" x2="-1541.34" y2="117.5" gradientTransform="matrix(-1, 0, 0, 1, -1462.74, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#401480"/>
+      <stop offset="0.34" stop-color="#421684"/>
+      <stop offset="0.68" stop-color="#491a90"/>
+      <stop offset="1" stop-color="#5321a3"/>
+    </linearGradient>
+    <linearGradient id="bn" x1="-1541.34" y1="117.5" x2="-1533.22" y2="117.5" gradientTransform="matrix(-1, 0, 0, 1, -1462.74, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5321a3"/>
+      <stop offset="0.13" stop-color="#5929a2"/>
+      <stop offset="0.38" stop-color="#5e30a0"/>
+      <stop offset="1" stop-color="#5f32a0"/>
+    </linearGradient>
+    <linearGradient id="bo" x1="1267.04" y1="112.7" x2="1267.04" y2="0.41" gradientTransform="translate(-1188.43)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9928db"/>
+      <stop offset="0.05" stop-color="#812ecd"/>
+      <stop offset="0.11" stop-color="#6c33c0"/>
+      <stop offset="0.16" stop-color="#5e36b9"/>
+      <stop offset="0.22" stop-color="#5a37b6"/>
+      <stop offset="0.31" stop-color="#5b3dba"/>
+      <stop offset="0.44" stop-color="#5d4ec7"/>
+      <stop offset="0.59" stop-color="#6069db"/>
+      <stop offset="0.7" stop-color="#6381ed"/>
+      <stop offset="1" stop-color="#6ba8ff"/>
+    </linearGradient>
+    <filter id="bq" x="47.03" y="0" width="63.16" height="113.13" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="bp" x="47.03" y="0" width="63.16" height="113.13" maskUnits="userSpaceOnUse">
+      <g mask="url(#az)" filter="url(#bq)">
+        <ellipse cx="78.61" cy="56.56" rx="31.58" ry="56.56" fill="url(#bb)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <linearGradient id="br" x1="1298.38" y1="56.56" x2="1235.69" y2="56.56" gradientTransform="translate(-1188.43)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5a00b6"/>
+      <stop offset="0.09" stop-color="#5a12b6"/>
+      <stop offset="0.23" stop-color="#5a26b6"/>
+      <stop offset="0.37" stop-color="#5a33b6"/>
+      <stop offset="0.5" stop-color="#5a37b6"/>
+      <stop offset="0.63" stop-color="#5a33b6"/>
+      <stop offset="0.77" stop-color="#5a26b6"/>
+      <stop offset="0.91" stop-color="#5a12b6"/>
+      <stop offset="1" stop-color="#5a00b6"/>
+    </linearGradient>
+    <mask id="bs" x="0" y="145.49" width="63.91" height="38.29" maskUnits="userSpaceOnUse">
+      <g mask="url(#bc)">
+        <path d="M28.42,182.84,1.55,167.33a3.11,3.11,0,0,1,0-5.38l26.87-15.51a7.08,7.08,0,0,1,7.07,0L62.35,162a3.11,3.11,0,0,1,0,5.38L35.49,182.84A7.08,7.08,0,0,1,28.42,182.84Z" fill="url(#be)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <filter id="bu" x="0" y="145.49" width="63.91" height="38.29" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <radialGradient id="bv" cx="430.58" cy="-446.51" r="18.93" xlink:href="#bl"/>
+    <linearGradient id="bw" x1="-1502.81" y1="144.2" x2="-1494.69" y2="144.2" xlink:href="#bm"/>
+    <linearGradient id="bx" x1="-1494.69" y1="144.2" x2="-1486.56" y2="144.2" xlink:href="#bn"/>
+    <linearGradient id="by" x1="1220.38" y1="139.4" x2="1220.38" y2="27.11" xlink:href="#bo"/>
+    <filter id="ca" x="0.37" y="26.7" width="63.16" height="113.13" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="bz" x="0.37" y="26.7" width="63.16" height="113.13" maskUnits="userSpaceOnUse">
+      <g mask="url(#d)" filter="url(#ca)">
+        <ellipse cx="31.95" cy="83.26" rx="31.58" ry="56.56" fill="url(#f)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <linearGradient id="cb" x1="1251.73" y1="83.26" x2="1189.03" y2="83.26" xlink:href="#br"/>
+    <linearGradient id="cc" x1="-1254.47" y1="210.8" x2="-1023.5" y2="210.8" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2b63b6"/>
+      <stop offset="1" stop-color="#3e3a91"/>
+    </linearGradient>
+    <linearGradient id="cd" x1="-1237.14" y1="206.98" x2="-1109.08" y2="206.98" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffa4f0"/>
+      <stop offset="1" stop-color="#da5bf0"/>
+    </linearGradient>
+    <linearGradient id="ce" x1="-1190.22" y1="256.03" x2="-1096.42" y2="256.03" xlink:href="#cd"/>
+    <filter id="cg" x="106.06" y="248.41" width="34.72" height="23.07" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="cf" x="106.06" y="248.41" width="34.72" height="23.07" maskUnits="userSpaceOnUse">
+      <g mask="url(#g)" filter="url(#cg)">
+        <polygon points="140.78 251.43 106.06 271.48 106.06 268.45 140.77 248.41 140.78 251.43" fill="url(#i)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <linearGradient id="ch" x1="-1190.22" y1="259.94" x2="-1096.42" y2="259.94" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9fcb"/>
+      <stop offset="1" stop-color="#ff9fcb"/>
+    </linearGradient>
+    <linearGradient id="ci" x1="-1237.14" y1="208.74" x2="-1096.42" y2="208.74" xlink:href="#cd"/>
+    <linearGradient id="cj" x1="-1232.83" y1="217.06" x2="-1096.42" y2="217.06" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3448b5"/>
+      <stop offset="0.9" stop-color="#402495"/>
+    </linearGradient>
+    <linearGradient id="ck" x1="-1232.83" y1="200.35" x2="-1096.42" y2="200.35" xlink:href="#cj"/>
+    <linearGradient id="cl" x1="819.28" y1="246.82" x2="885.89" y2="246.82" gradientTransform="translate(-779.83)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b8bf5"/>
+      <stop offset="1" stop-color="#00adff"/>
+    </linearGradient>
+    <filter id="cn" x="39.45" y="230.09" width="66.61" height="41.49" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="cm" x="39.45" y="230.09" width="66.61" height="41.49" maskUnits="userSpaceOnUse">
+      <g mask="url(#j)" filter="url(#cn)">
+        <polygon points="106.06 268.55 39.45 230.09 39.45 233.13 106.06 271.58 106.06 268.55" fill="url(#l)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <linearGradient id="co" x1="849.24" y1="256.9" x2="853.77" y2="248.69" gradientTransform="translate(-779.83)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7394ff"/>
+      <stop offset="1" stop-color="#7394ff"/>
+    </linearGradient>
+    <linearGradient id="cp" x1="819.28" y1="230.1" x2="885.89" y2="230.1" xlink:href="#cl"/>
+    <linearGradient id="cq" x1="823.61" y1="238.46" x2="885.89" y2="238.46" gradientTransform="translate(-779.83)" xlink:href="#cj"/>
+    <linearGradient id="cr" x1="823.12" y1="221.77" x2="885.89" y2="221.77" gradientTransform="translate(-779.83)" xlink:href="#cj"/>
+    <linearGradient id="cs" x1="819.28" y1="213.75" x2="885.89" y2="213.75" xlink:href="#cl"/>
+    <linearGradient id="ct" x1="-1225.87" y1="149.74" x2="-1096.42" y2="149.74" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#28248a"/>
+      <stop offset="1" stop-color="#5148db"/>
+    </linearGradient>
+    <linearGradient id="cu" x1="-1096.42" y1="124.23" x2="-1038.43" y2="124.23" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#302b9a"/>
+      <stop offset="1" stop-color="#5148db"/>
+    </linearGradient>
+    <linearGradient id="cv" x1="-1096.42" y1="171.13" x2="-1041.09" y2="171.13" xlink:href="#cu"/>
+    <linearGradient id="cw" x1="-1228.53" y1="77.87" x2="-1038.43" y2="77.87" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#542798"/>
+      <stop offset="0.13" stop-color="#4d2fa2"/>
+      <stop offset="0.7" stop-color="#334dc7"/>
+      <stop offset="1" stop-color="#2959d5"/>
+    </linearGradient>
+    <linearGradient id="cx" x1="-1237.14" y1="209.22" x2="-1029.82" y2="209.22" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2979e7"/>
+      <stop offset="0.55" stop-color="#515fd7"/>
+      <stop offset="1" stop-color="#6d4ccc"/>
+    </linearGradient>
+    <linearGradient id="cz" x1="-1228.53" y1="102.83" x2="-1096.42" y2="102.83" xlink:href="#cx"/>
+    <linearGradient id="da" x1="-1137.07" y1="211.03" x2="-1151.4" y2="235.84" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#28248a"/>
+      <stop offset="0.46" stop-color="#302b9a"/>
+      <stop offset="1" stop-color="#3c36b2"/>
+    </linearGradient>
+    <linearGradient id="db" x1="-1237.14" y1="187.62" x2="-677.66" y2="187.62" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2979e7"/>
+      <stop offset="0.42" stop-color="#3f4ff0"/>
+      <stop offset="0.75" stop-color="#4d33f6"/>
+    </linearGradient>
+    <linearGradient id="dc" x1="767.62" y1="227.48" x2="1502.55" y2="227.48" gradientTransform="translate(-728.17)" xlink:href="#db"/>
+    <linearGradient id="dd" x1="772.4" y1="99" x2="971.13" y2="99" gradientTransform="translate(-728.17)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#306aea"/>
+      <stop offset="1" stop-color="#4d33f6"/>
+    </linearGradient>
+    <linearGradient id="de" x1="767.62" y1="244.05" x2="1502.55" y2="244.05" gradientTransform="translate(-728.17)" xlink:href="#db"/>
+    <linearGradient id="df" x1="-1237.14" y1="192.35" x2="-1096.42" y2="192.35" xlink:href="#cd"/>
+    <linearGradient id="dg" x1="-1321.37" y1="-255.71" x2="-1321.37" y2="-258.35" gradientTransform="matrix(-0.87, -0.5, 0, 1.15, -977.17, -153.09)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ea7af0"/>
+      <stop offset="0.92" stop-color="#ea7af0"/>
+    </linearGradient>
+    <linearGradient id="dh" x1="-1237.14" y1="187.52" x2="-638.99" y2="187.52" xlink:href="#cx"/>
+    <linearGradient id="di" x1="-1321.37" y1="-241.22" x2="-1321.37" y2="-243.86" xlink:href="#dg"/>
+    <filter id="dk" x="169.94" y="187.29" width="76.83" height="47.39" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="dj" x="169.94" y="187.29" width="76.83" height="47.39" maskUnits="userSpaceOnUse">
+      <g mask="url(#m)" filter="url(#dk)">
+        <polygon points="169.95 231.64 246.78 187.29 246.78 190.32 169.94 234.68 169.95 231.64" fill="url(#o)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <linearGradient id="dl" x1="-1201.33" y1="215.63" x2="-1198.23" y2="210.11" xlink:href="#ch"/>
+    <filter id="dn" x="164.31" y="228.37" width="5.64" height="6.31" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="dm" x="164.31" y="228.37" width="5.64" height="6.31" maskUnits="userSpaceOnUse">
+      <g mask="url(#p)" filter="url(#dn)">
+        <polygon points="164.31 228.37 169.95 231.64 169.95 234.68 164.31 231.41 164.31 228.37" fill="url(#r)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <linearGradient id="do" x1="-1321.37" y1="-237.76" x2="-1321.37" y2="-240.4" gradientTransform="matrix(-0.87, -0.5, 0, 1.15, -977.17, -153.09)" xlink:href="#ch"/>
+    <linearGradient id="dp" x1="-1237.14" y1="204.25" x2="-638.99" y2="204.25" xlink:href="#cx"/>
+    <linearGradient id="dq" x1="-1312.98" y1="813.18" x2="-1293.98" y2="813.18" gradientTransform="matrix(-0.87, 0.5, 0, 1.15, -978.43, -61.16)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#da5bf0"/>
+      <stop offset="1" stop-color="#ff97f0"/>
+    </linearGradient>
+    <filter id="ds" x="142.17" y="231.74" width="16.45" height="29.89" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="dr" x="142.17" y="231.74" width="16.45" height="29.89" maskUnits="userSpaceOnUse">
+      <g mask="url(#v)" filter="url(#ds)">
+        <polygon points="142.17 261.64 158.61 252.23 158.61 231.74 142.17 241.19 142.17 261.64" fill="url(#x)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <linearGradient id="dt" x1="-1309.71" y1="841.82" x2="-1297.26" y2="820.26" gradientTransform="matrix(-0.87, 0.5, 0, 1.15, -978.43, -61.16)" xlink:href="#ch"/>
+    <linearGradient id="du" x1="-1148.98" y1="234.42" x2="-1132.53" y2="234.42" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff97f0"/>
+      <stop offset="1" stop-color="#ff97f0"/>
+    </linearGradient>
+    <linearGradient id="dv" x1="-1322.1" y1="801.23" x2="-1287.4" y2="801.23" gradientTransform="matrix(-0.87, 0.5, 0, 1.15, -978.43, -61.16)" xlink:href="#cj"/>
+    <mask id="dw" x="142.17" y="231.74" width="48.87" height="28.2" maskUnits="userSpaceOnUse">
+      <g mask="url(#y)">
+        <polygon points="142.17 241.14 158.62 231.74 191.03 231.74 142.17 259.94 142.17 241.14" fill="url(#aa)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <filter id="dy" x="142.17" y="231.74" width="48.87" height="28.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <linearGradient id="dz" x1="-1166.24" y1="806.31" x2="-1168.05" y2="793.54" gradientTransform="matrix(-0.87, 0.5, 1, 0.58, -1652.48, 361.33)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="ea" x1="-214.63" y1="-903.79" x2="-155.6" y2="-903.79" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="eb" x1="-214.62" y1="-891.22" x2="-155.58" y2="-891.22" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="ec" x1="-214.64" y1="-878.67" x2="-155.61" y2="-878.67" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="ed" x1="-214.67" y1="-866.12" x2="-155.63" y2="-866.12" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="ee" x1="-214.65" y1="-853.55" x2="-155.62" y2="-853.55" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="ef" x1="-214.68" y1="-841" x2="-155.64" y2="-841" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="eg" x1="-214.62" y1="-828.28" x2="-155.58" y2="-828.28" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="eh" x1="-214.6" y1="-815.71" x2="-155.57" y2="-815.71" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="ei" x1="-214.63" y1="-803.16" x2="-155.6" y2="-803.16" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="ej" x1="-214.65" y1="-790.62" x2="-155.62" y2="-790.62" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="ek" x1="-214.64" y1="-778.05" x2="-155.61" y2="-778.05" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="el" x1="-214.66" y1="-765.5" x2="-155.63" y2="-765.5" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="em" x1="-214.56" y1="-753.01" x2="-155.52" y2="-753.01" gradientTransform="matrix(0.43, -1.58, -0.75, 0.43, -369.17, 214.54)" xlink:href="#cd"/>
+    <linearGradient id="en" x1="-1254.47" y1="235.22" x2="-1105.18" y2="235.22" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff97f0"/>
+      <stop offset="1" stop-color="#da5bf0"/>
+    </linearGradient>
+    <linearGradient id="eo" x1="-1105.18" y1="254.73" x2="-1023.5" y2="254.73" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#008cff"/>
+      <stop offset="1" stop-color="#8b6df5"/>
+    </linearGradient>
+    <linearGradient id="ep" x1="-1232.84" y1="102.31" x2="-1096.41" y2="102.31" xlink:href="#en"/>
+    <linearGradient id="eq" x1="-1096.41" y1="123.86" x2="-1034.59" y2="123.86" xlink:href="#eo"/>
+    <mask id="er" x="39.45" y="196.29" width="66.59" height="47.86" maskUnits="userSpaceOnUse">
+      <g mask="url(#ae)">
+        <polygon points="39.45 196.29 106.04 234.48 106.04 244.15 39.45 205.97 39.45 196.29" fill="url(#ag)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <filter id="et" x="39.45" y="196.29" width="66.59" height="47.86" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <linearGradient id="eu" x1="-1065.26" y1="216.5" x2="-1060.96" y2="223.95" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00adff"/>
+      <stop offset="1" stop-color="#8b8bf5"/>
+    </linearGradient>
+    <filter id="ew" x="106.06" y="230.81" width="34.72" height="28.09" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="ev" x="106.06" y="230.81" width="34.72" height="28.09" maskUnits="userSpaceOnUse">
+      <g mask="url(#ak)" filter="url(#ew)">
+        <polygon points="140.78 230.81 140.78 238.9 106.06 258.89 106.06 250.83 140.78 230.81" fill="url(#am)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <linearGradient id="ex" x1="1088.67" y1="241.82" x2="1092.24" y2="248" gradientTransform="translate(-967.01)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f9f"/>
+      <stop offset="1" stop-color="#8b8bf5"/>
+    </linearGradient>
+    <filter id="ez" x="106.04" y="217.56" width="34.74" height="30.23" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="ey" x="106.04" y="217.56" width="34.74" height="30.23" maskUnits="userSpaceOnUse">
+      <g mask="url(#an)" filter="url(#ez)">
+        <polygon points="140.78 217.56 140.78 227.78 106.04 247.78 106.04 237.87 140.78 217.56" fill="url(#ap)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <linearGradient id="fa" x1="-1116" y1="971.14" x2="-1111.57" y2="978.82" gradientTransform="translate(-990.37 1207.67) rotate(180)" xlink:href="#ex"/>
+    <filter id="fc" x="106.04" y="234.28" width="34.74" height="30.23" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="fb" x="106.04" y="234.28" width="34.74" height="30.23" maskUnits="userSpaceOnUse">
+      <g mask="url(#an)" filter="url(#fc)">
+        <polygon points="140.78 234.28 140.78 244.5 106.04 264.51 106.04 254.6 140.78 234.28" fill="url(#as)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <linearGradient id="fd" x1="-1116" y1="954.41" x2="-1111.57" y2="962.09" gradientTransform="translate(-990.37 1207.67) rotate(180)" xlink:href="#ex"/>
+    <mask id="fe" x="39.57" y="202.99" width="207.21" height="98.61" maskUnits="userSpaceOnUse">
+      <g mask="url(#at)">
+        <polygon points="39.57 301.61 246.78 301.61 246.78 202.99 114.82 279.15 39.57 235.66 39.57 301.61" fill="url(#av)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <filter id="fg" x="39.57" y="202.99" width="207.21" height="98.61" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <linearGradient id="fh" x1="-1133.54" y1="301.61" x2="-1133.54" y2="202.99" gradientTransform="matrix(-1, 0, 0, 1, -990.37, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5148db"/>
+      <stop offset="0.27" stop-color="#4b42ce"/>
+      <stop offset="0.76" stop-color="#3a33ad"/>
+      <stop offset="1" stop-color="#302b9a"/>
+    </linearGradient>
+  </defs>
+  <title>tm-slideshow-contain-3</title>
+  <g style="isolation: isolate">
+    <g>
+      <g>
+        <g>
+          <g mask="url(#bi)">
+            <g mask="url(#bi)">
+              <path d="M75.07,156.14,48.21,140.63a3.11,3.11,0,0,1,0-5.38l26.86-15.51a7.1,7.1,0,0,1,7.08,0L109,135.25a3.11,3.11,0,0,1,0,5.38L82.15,156.14A7.1,7.1,0,0,1,75.07,156.14Z" opacity="0.4" fill="url(#bl)"/>
+            </g>
+          </g>
+          <path d="M78.6,140.26v1.88a4.51,4.51,0,0,0,2.16-.63L84,139.66a5.51,5.51,0,0,0,2.76-4.77v-42H78.6Z" fill="url(#bm)"/>
+          <path d="M78.6,140.26V92.85H70.48v42.84a4.11,4.11,0,0,0,2.06,3.57l3.91,2.26a4.56,4.56,0,0,0,2.15.62v-1.88Z" fill="url(#bn)"/>
+          <ellipse cx="78.61" cy="56.56" rx="31.58" ry="56.56" fill="url(#bo)"/>
+          <g mask="url(#bp)">
+            <ellipse cx="78.61" cy="56.56" rx="31.58" ry="56.56" fill="url(#br)"/>
+          </g>
+        </g>
+        <g>
+          <g mask="url(#bs)">
+            <g mask="url(#bs)">
+              <path d="M28.42,182.84,1.55,167.33a3.11,3.11,0,0,1,0-5.38l26.87-15.51a7.08,7.08,0,0,1,7.07,0L62.35,162a3.11,3.11,0,0,1,0,5.38L35.49,182.84A7.08,7.08,0,0,1,28.42,182.84Z" opacity="0.4" fill="url(#bv)"/>
+            </g>
+          </g>
+          <path d="M31.94,167h0v1.86a4.6,4.6,0,0,0,2.17-.63l3.2-1.85a5.49,5.49,0,0,0,2.76-4.77v-42H31.94Z" fill="url(#bw)"/>
+          <path d="M31.94,167V119.55H23.82v42.84A4.13,4.13,0,0,0,25.88,166l3.91,2.26a4.56,4.56,0,0,0,2.15.62V167Z" fill="url(#bx)"/>
+          <ellipse cx="31.95" cy="83.26" rx="31.58" ry="56.56" fill="url(#by)"/>
+          <g mask="url(#bz)">
+            <ellipse cx="31.95" cy="83.26" rx="31.58" ry="56.56" fill="url(#cb)"/>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <polygon points="114.81 277.49 264.11 191.29 182.43 144.11 33.13 230.31 114.81 277.49" fill="url(#cc)"/>
+          <polygon points="169.95 227.65 246.78 183.29 246.78 186.32 169.94 230.68 169.95 227.65" fill="url(#cd)"/>
+          <polygon points="140.78 247.52 106.06 267.56 106.06 264.53 140.77 244.49 140.78 247.52" fill="url(#ce)"/>
+          <g mask="url(#cf)">
+            <polygon points="140.78 251.43 106.06 271.48 106.06 268.45 140.77 248.41 140.78 251.43" opacity="0.4" fill="url(#ch)"/>
+          </g>
+          <polygon points="106.06 247.81 246.78 166.63 246.78 169.59 106.06 250.84 106.06 247.81" fill="url(#ci)"/>
+          <polygon points="106.06 262.04 242.46 183.29 242.46 172.09 106.06 250.84 106.06 262.04" fill="url(#cj)"/>
+          <polygon points="106.06 245.33 242.46 166.58 242.46 155.38 106.06 234.13 106.06 245.33" fill="url(#ck)"/>
+          <polygon points="106.06 264.53 39.45 226.08 39.45 229.11 106.06 267.56 106.06 264.53" fill="url(#cl)"/>
+          <g mask="url(#cm)">
+            <polygon points="106.06 268.55 39.45 230.09 39.45 233.13 106.06 271.58 106.06 268.55" opacity="0.6" fill="url(#co)"/>
+          </g>
+          <polygon points="106.06 247.81 39.48 209.37 39.45 212.38 106.06 250.84 106.06 247.81" fill="url(#cp)"/>
+          <polygon points="106.06 262.04 43.78 226.08 43.78 214.88 106.06 250.84 106.06 262.04" fill="url(#cq)"/>
+          <polygon points="106.06 245.33 43.29 209.42 43.29 198.22 106.06 234.13 106.06 245.33" fill="url(#cr)"/>
+          <polygon points="106.06 231.46 39.48 193.02 39.45 196.03 106.06 234.49 106.06 231.46" fill="url(#cs)"/>
+          <polygon points="235.5 150.28 106.06 225.02 106.06 149.19 235.5 74.46 235.5 150.28" fill="url(#ct)"/>
+          <polygon points="48.06 115.71 48.06 99.27 106.06 132.76 106.06 149.19 48.06 115.71" fill="url(#cu)"/>
+          <polygon points="50.73 193.07 50.73 117.25 106.06 149.19 106.06 225.02 50.73 193.07" fill="url(#cv)"/>
+          <polygon points="238.16 56.47 180.17 22.99 48.06 99.27 106.06 132.76 238.16 56.47" fill="url(#cw)"/>
+          <polygon points="169.95 210.99 147.77 223.8 147.77 207.45 169.95 194.64 169.95 210.99" fill="url(#cx)"/>
+          <polygon points="169.95 210.99 147.77 223.8 147.77 207.45 169.95 194.64 169.95 210.99" fill="url(#cx)"/>
+          <g>
+            <polygon points="238.16 56.47 238.16 72.91 106.06 149.19 106.06 132.76 238.16 56.47" fill="url(#cz)"/>
+            <polygon points="140.78 244.48 136.47 246.97 136.47 233.28 140.77 230.8 140.78 227.78 136.47 230.26 136.47 216.94 169.95 197.61 169.95 230.69 164.31 227.42 165.17 227.91 138.58 243.26 140.78 244.48" fill="url(#da)"/>
+          </g>
+          <polygon points="39.45 193.03 50.73 186.52 50.73 193.03 106.08 224.98 235.5 150.28 235.5 143.77 246.78 150.28 106.05 231.47 39.45 193.03" fill="url(#db)"/>
+          <polygon points="43.29 207.16 39.45 209.38 106.06 247.81 140.78 227.78 136.47 225.38 136.46 227.77 106.16 245.27 43.29 209.06 43.29 207.16" fill="url(#dc)"/>
+          <polygon points="48.06 101.7 44.23 103.91 106.06 139.59 242.47 60.81 238.16 58.42 238.16 60.81 106.16 137.05 48.06 103.59 48.06 101.7" fill="url(#dd)"/>
+          <polygon points="43.78 223.58 39.45 226.08 106.06 264.51 140.78 244.48 136.47 242.09 136.46 244.48 106.16 261.97 43.78 226.08 43.78 223.58" fill="url(#de)"/>
+          <polygon points="166.51 228.13 169.95 230.68 169.95 197.61 166.51 199.58 166.51 228.13" fill="#364bcc"/>
+          <polygon points="106.06 231.46 246.78 150.21 246.78 153.24 106.06 234.49 106.06 231.46" fill="url(#df)"/>
+          <polygon points="164.31 207.65 169.95 210.91 169.95 213.95 164.31 210.69 164.31 207.65" fill="url(#dg)"/>
+          <polygon points="242.46 164.14 246.78 166.63 169.95 210.9 164.31 207.65 166.5 206.35 169.95 208.36 242.46 166.58 242.46 164.14" fill="url(#dh)"/>
+          <polygon points="164.31 224.38 169.95 227.64 169.95 230.68 164.31 227.42 164.31 224.38" fill="url(#di)"/>
+          <g mask="url(#dj)">
+            <polygon points="169.95 231.64 246.78 187.29 246.78 190.32 169.94 234.68 169.95 231.64" opacity="0.4" fill="url(#dl)"/>
+          </g>
+          <g mask="url(#dm)">
+            <polygon points="164.31 228.37 169.95 231.64 169.95 234.68 164.31 231.41 164.31 228.37" opacity="0.4" fill="url(#do)"/>
+          </g>
+          <polygon points="242.46 180.87 246.78 183.36 169.95 227.63 164.31 224.38 166.5 223.08 169.95 225.09 242.46 183.31 242.46 180.87" fill="url(#dp)"/>
+          <g>
+            <polygon points="106.06 158.88 106.06 160.64 235.5 86 235.5 84.25 106.06 158.88" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+            <polygon points="106.06 149.3 106.06 151.06 235.5 76.42 235.5 74.66 106.06 149.3" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+            <polygon points="106.06 168.56 106.06 170.32 235.5 95.68 235.5 93.92 106.06 168.56" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+            <polygon points="106.06 178.24 106.06 180 235.5 105.36 235.5 103.6 106.06 178.24" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+            <polygon points="106.06 187.83 106.06 189.58 235.5 114.94 235.5 113.19 106.06 187.83" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+            <polygon points="106.06 197.41 106.06 199.17 235.5 124.53 235.5 122.77 106.06 197.41" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+            <polygon points="106.06 206.99 106.06 208.74 235.5 134.1 235.5 132.35 106.06 206.99" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+            <polygon points="106.06 216.57 106.06 218.33 235.5 143.69 235.5 141.93 106.06 216.57" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+          </g>
+          <polygon points="106.08 206.99 106.08 208.74 50.73 176.82 50.73 175.07 106.08 206.99" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+          <polygon points="106.08 216.57 106.08 218.33 50.73 186.41 50.73 184.65 106.08 216.57" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+          <polygon points="106.08 197.31 106.08 199.06 50.73 167.15 50.73 165.39 106.08 197.31" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+          <polygon points="106.08 187.63 106.08 189.39 50.73 157.47 50.73 155.71 106.08 187.63" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+          <polygon points="106.08 178.04 106.08 179.8 50.73 147.88 50.73 146.13 106.08 178.04" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+          <polygon points="106.08 168.46 106.08 170.22 50.73 138.3 50.73 136.54 106.08 168.46" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+          <polygon points="106.08 158.88 106.08 160.64 50.73 128.72 50.73 126.97 106.08 158.88" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+          <polygon points="106.08 149.3 106.08 151.06 50.73 119.14 50.73 117.38 106.08 149.3" fill="#bbbdbf" style="mix-blend-mode: multiply"/>
+          <polygon points="142.17 241.14 158.61 231.73 158.61 210.98 142.17 220.43 142.17 241.14" fill="url(#dq)"/>
+          <g mask="url(#dr)">
+            <polygon points="142.17 261.64 158.61 252.23 158.61 231.74 142.17 241.19 142.17 261.64" opacity="0.4" fill="url(#dt)"/>
+          </g>
+          <polygon points="151.49 227.7 158.61 231.73 158.61 210.98 151.49 214.88 151.49 227.7" fill="#bd6dc6"/>
+          <polygon points="151.49 227.7 158.61 231.73 142.17 241.14 142.17 233.15 151.49 227.7" fill="url(#du)"/>
+          <polygon points="136.47 216.94 166.51 199.58 166.51 206.36 136.47 223.72 136.47 216.94" fill="url(#dv)"/>
+          <g mask="url(#dw)">
+            <g mask="url(#dw)">
+              <polygon points="142.17 241.14 158.62 231.74 191.03 231.74 142.17 259.94 142.17 241.14" opacity="0.51" fill="url(#dz)"/>
+            </g>
+          </g>
+          <g>
+            <polygon points="229.84 76.19 229.84 154.88 227.18 156.39 227.18 77.7 229.84 76.19" fill="url(#ea)"/>
+            <polygon points="229.84 76.19 228.71 75.53 226.05 77.04 227.18 77.7 229.84 76.19" fill="#4f17bc"/>
+            <polygon points="226.05 77.04 226.05 155.73 227.18 156.39 227.18 77.7 226.05 77.04" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="220.42 81.61 220.42 160.3 217.76 161.81 217.76 83.13 220.42 81.61" fill="url(#eb)"/>
+            <polygon points="220.42 81.61 219.29 80.95 216.63 82.47 217.76 83.13 220.42 81.61" fill="#4f17bc"/>
+            <polygon points="216.63 82.47 216.63 161.15 217.76 161.81 217.76 83.13 216.63 82.47" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="211 87.08 211 165.77 208.34 167.29 208.34 88.6 211 87.08" fill="url(#ec)"/>
+            <polygon points="211 87.08 209.87 86.42 207.21 87.94 208.34 88.6 211 87.08" fill="#4f17bc"/>
+            <polygon points="207.21 87.94 207.21 166.63 208.34 167.29 208.34 88.6 207.21 87.94" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="201.58 92.55 201.58 171.24 198.92 172.76 198.92 94.07 201.58 92.55" fill="url(#ed)"/>
+            <polygon points="201.58 92.55 200.45 91.89 197.79 93.41 198.92 94.07 201.58 92.55" fill="#4f17bc"/>
+            <polygon points="197.79 93.41 197.79 172.1 198.92 172.76 198.92 94.07 197.79 93.41" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="192.16 97.97 192.16 176.66 189.5 178.18 189.5 99.49 192.16 97.97" fill="url(#ee)"/>
+            <polygon points="192.16 97.97 191.03 97.31 188.37 98.83 189.5 99.49 192.16 97.97" fill="#4f17bc"/>
+            <polygon points="188.37 98.83 188.37 177.52 189.5 178.18 189.5 99.49 188.37 98.83" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="182.74 103.45 182.74 182.13 180.08 183.65 180.08 104.96 182.74 103.45" fill="url(#ef)"/>
+            <polygon points="182.74 103.45 181.6 102.79 178.94 104.3 180.08 104.96 182.74 103.45" fill="#4f17bc"/>
+            <polygon points="178.94 104.3 178.94 182.99 180.08 183.65 180.08 104.96 178.94 104.3" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="173.22 108.86 173.22 187.55 170.56 189.07 170.56 110.38 173.22 108.86" fill="url(#eg)"/>
+            <polygon points="173.22 108.86 172.09 108.2 169.42 109.72 170.56 110.38 173.22 108.86" fill="#4f17bc"/>
+            <polygon points="169.42 109.72 169.42 188.41 170.56 189.07 170.56 110.38 169.42 109.72" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="163.79 114.29 163.79 192.97 161.13 194.49 161.13 115.8 163.79 114.29" fill="url(#eh)"/>
+            <polygon points="163.79 114.29 162.66 113.63 160 115.14 161.13 115.8 163.79 114.29" fill="#4f17bc"/>
+            <polygon points="160 115.14 160 193.83 161.13 194.49 161.13 115.8 160 115.14" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="154.37 119.76 154.37 198.45 151.71 199.96 151.71 121.27 154.37 119.76" fill="url(#ei)"/>
+            <polygon points="154.37 119.76 153.24 119.1 150.58 120.61 151.71 121.27 154.37 119.76" fill="#4f17bc"/>
+            <polygon points="150.58 120.61 150.58 199.3 151.71 199.96 151.71 121.27 150.58 120.61" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="144.96 125.23 144.96 203.92 142.29 205.43 142.29 126.75 144.96 125.23" fill="url(#ej)"/>
+            <polygon points="144.96 125.23 143.82 124.57 141.16 126.08 142.29 126.75 144.96 125.23" fill="#4f17bc"/>
+            <polygon points="141.16 126.08 141.16 204.77 142.29 205.43 142.29 126.75 141.16 126.08" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="135.53 130.65 135.53 209.34 132.87 210.86 132.87 132.17 135.53 130.65" fill="url(#ek)"/>
+            <polygon points="135.53 130.65 134.4 129.99 131.74 131.51 132.87 132.17 135.53 130.65" fill="#4f17bc"/>
+            <polygon points="131.74 131.51 131.74 210.19 132.87 210.86 132.87 132.17 131.74 131.51" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="126.11 136.12 126.11 214.81 123.45 216.33 123.45 137.64 126.11 136.12" fill="url(#el)"/>
+            <polygon points="126.11 136.12 124.98 135.46 122.32 136.98 123.45 137.64 126.11 136.12" fill="#4f17bc"/>
+            <polygon points="122.32 136.98 122.32 215.67 123.45 216.33 123.45 137.64 122.32 136.98" fill="#2a006d"/>
+          </g>
+          <g>
+            <polygon points="116.79 141.36 116.79 220.04 114.13 221.56 114.13 142.87 116.79 141.36" fill="url(#em)"/>
+            <polygon points="116.79 141.36 115.66 140.7 113 142.21 114.13 142.87 116.79 141.36" fill="#4f17bc"/>
+            <polygon points="113 142.21 113 220.9 114.13 221.56 114.13 142.87 113 142.21" fill="#2a006d"/>
+          </g>
+          <polygon points="114.82 277.45 264.11 191.29 264.11 192.99 114.82 279.15 114.82 277.45" fill="url(#en)"/>
+          <polygon points="33.13 230.31 114.82 277.45 114.82 279.15 33.13 232.02 33.13 230.31" fill="url(#eo)"/>
+          <polygon points="106.04 139.57 242.47 60.81 242.47 65.04 106.04 143.8 106.04 139.57" fill="url(#ep)"/>
+          <polygon points="44.23 103.91 106.04 139.57 106.04 143.8 44.23 108.15 44.23 103.91" fill="url(#eq)"/>
+          <g mask="url(#er)">
+            <g mask="url(#er)">
+              <polygon points="39.45 196.29 106.04 234.48 106.04 244.15 39.45 205.97 39.45 196.29" fill="url(#eu)"/>
+            </g>
+          </g>
+          <g mask="url(#ev)">
+            <polygon points="140.78 230.81 140.78 238.9 106.06 258.89 106.06 250.83 140.78 230.81" fill="url(#ex)"/>
+          </g>
+          <g mask="url(#ey)">
+            <polygon points="140.78 217.56 140.78 227.78 106.04 247.78 106.04 237.87 140.78 217.56" fill="url(#fa)"/>
+          </g>
+          <g mask="url(#fb)">
+            <polygon points="140.78 234.28 140.78 244.5 106.04 264.51 106.04 254.6 140.78 234.28" fill="url(#fd)"/>
+          </g>
+        </g>
+        <g mask="url(#fe)">
+          <g mask="url(#fe)">
+            <polygon points="39.57 301.61 246.78 301.61 246.78 202.99 114.82 279.15 39.57 235.66 39.57 301.61" opacity="0.53" fill="url(#fh)"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

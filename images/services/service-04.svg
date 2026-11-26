@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 145.12 186.03">
+  <defs>
+    <linearGradient id="a" x1="705.54" y1="13.76" x2="708.45" y2="8.72" gradientTransform="matrix(-1, 0, 0, 1, 753.15, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#cb4f76"/>
+      <stop offset="0.21" stop-color="#dc6486"/>
+      <stop offset="0.44" stop-color="#ed7995"/>
+      <stop offset="0.63" stop-color="#dc6486"/>
+      <stop offset="0.84" stop-color="#cf557a"/>
+      <stop offset="1" stop-color="#cb4f76"/>
+    </linearGradient>
+    <linearGradient id="b" x1="707.88" y1="15.19" x2="729.61" y2="52.83" gradientTransform="matrix(-1, 0, 0, 1, 753.15, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ea6282"/>
+      <stop offset="0.27" stop-color="#da5679"/>
+      <stop offset="1" stop-color="#b03761"/>
+    </linearGradient>
+    <linearGradient id="c" x1="723.41" y1="19.31" x2="727.43" y2="14.51" gradientTransform="matrix(-1, 0, 0, 1, 753.15, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ea6282"/>
+      <stop offset="0.14" stop-color="#e55f81"/>
+      <stop offset="1" stop-color="#c8517a"/>
+    </linearGradient>
+    <linearGradient id="d" x1="713.64" y1="12.32" x2="718.45" y2="6.58" xlink:href="#a"/>
+    <linearGradient id="e" x1="714.95" y1="9.68" x2="717.14" y2="5.89" gradientTransform="matrix(-1, 0, 0, 1, 753.15, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c8517a"/>
+      <stop offset="0.32" stop-color="#bf4771"/>
+      <stop offset="1" stop-color="#b03761"/>
+    </linearGradient>
+    <linearGradient id="f" x1="723.47" y1="16.09" x2="728.41" y2="16.09" gradientTransform="matrix(-0.84, -0.54, -0.54, 0.84, 648.53, 391.87)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c23d6c"/>
+      <stop offset="0.08" stop-color="#c03c6b"/>
+      <stop offset="1" stop-color="#b03761"/>
+    </linearGradient>
+    <linearGradient id="g" x1="701.22" y1="35.24" x2="731.99" y2="35.24" gradientTransform="matrix(-0.5, -0.87, -0.87, 0.5, 425.37, 638.22)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b03761"/>
+      <stop offset="0.22" stop-color="#c0436a"/>
+      <stop offset="0.72" stop-color="#de597b"/>
+      <stop offset="1" stop-color="#ea6282"/>
+    </linearGradient>
+    <linearGradient id="h" x1="713.5" y1="32.4" x2="720.83" y2="32.4" gradientTransform="matrix(-1, 0, 0, 1, 753.15, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b03761"/>
+      <stop offset="1" stop-color="#f6bcc9"/>
+    </linearGradient>
+    <linearGradient id="i" x1="713.74" y1="36.75" x2="721.33" y2="27.69" xlink:href="#h"/>
+    <linearGradient id="j" x1="2.45" y1="128.83" x2="95.56" y2="128.83" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ea849a"/>
+      <stop offset="1" stop-color="#ea849a"/>
+    </linearGradient>
+    <linearGradient id="k" x1="7.22" y1="190.72" x2="7.22" y2="178.86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9c2950"/>
+      <stop offset="1" stop-color="#b03761"/>
+    </linearGradient>
+    <linearGradient id="l" x1="52.23" y1="188.94" x2="53.2" y2="153.49" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b03761"/>
+      <stop offset="1" stop-color="#ea6282"/>
+    </linearGradient>
+    <linearGradient id="m" x1="27.21" y1="143.17" x2="120.32" y2="143.17" xlink:href="#j"/>
+    <linearGradient id="n" x1="31.98" y1="190.72" x2="31.98" y2="178.86" xlink:href="#k"/>
+    <linearGradient id="o" x1="77.37" y1="189.62" x2="78.34" y2="154.18" xlink:href="#l"/>
+    <linearGradient id="p" x1="52.01" y1="157.33" x2="145.11" y2="157.33" xlink:href="#j"/>
+    <linearGradient id="q" x1="56.78" y1="190.72" x2="56.78" y2="178.86" xlink:href="#k"/>
+    <linearGradient id="r" x1="102.53" y1="190.31" x2="103.5" y2="154.86" xlink:href="#l"/>
+    <linearGradient id="s" x1="57.77" y1="190.72" x2="57.77" y2="178.86" xlink:href="#k"/>
+    <linearGradient id="t" x1="64.99" y1="189.29" x2="65.96" y2="153.84" xlink:href="#l"/>
+    <linearGradient id="u" x1="97.12" y1="190.72" x2="97.12" y2="178.86" xlink:href="#k"/>
+    <linearGradient id="v" x1="103.7" y1="190.34" x2="104.66" y2="154.89" xlink:href="#l"/>
+    <linearGradient id="w" x1="132.06" y1="190.72" x2="132.06" y2="178.86" xlink:href="#k"/>
+    <linearGradient id="x" x1="138.06" y1="191.28" x2="139.02" y2="155.83" xlink:href="#l"/>
+    <linearGradient id="y" x1="33.33" y1="190.72" x2="33.33" y2="178.86" xlink:href="#k"/>
+    <linearGradient id="z" x1="40.19" y1="188.61" x2="41.16" y2="153.16" xlink:href="#l"/>
+    <linearGradient id="aa" x1="8.55" y1="190.72" x2="8.55" y2="178.86" xlink:href="#k"/>
+    <linearGradient id="ab" x1="15.04" y1="187.93" x2="16" y2="152.48" xlink:href="#l"/>
+    <linearGradient id="ac" x1="1708.77" y1="122.66" x2="1708.77" y2="74.83" gradientTransform="matrix(-1, 0, 0, 1, 1776.22, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eabdbd"/>
+      <stop offset="1" stop-color="#fef3f3"/>
+    </linearGradient>
+    <linearGradient id="ad" x1="1667.06" y1="95.98" x2="1724.14" y2="85.92" gradientTransform="matrix(-1, 0, 0, 1, 1776.22, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fee6e6"/>
+      <stop offset="1" stop-color="#fffefd"/>
+    </linearGradient>
+    <linearGradient id="ae" x1="1700.67" y1="117.36" x2="1663.74" y2="80.42" xlink:href="#ac"/>
+    <linearGradient id="af" x1="98.09" y1="78.3" x2="64.89" y2="78.3" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c23d6c"/>
+      <stop offset="1" stop-color="#ed7995"/>
+    </linearGradient>
+    <linearGradient id="ag" x1="76.2" y1="117.64" x2="68.73" y2="104.69" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b03761"/>
+      <stop offset="1" stop-color="#ed7995"/>
+    </linearGradient>
+    <linearGradient id="ah" x1="1678.88" y1="140.27" x2="1679.3" y2="92.21" gradientTransform="matrix(-1, 0, 0, 1, 1776.22, 0)" xlink:href="#l"/>
+    <linearGradient id="ai" x1="1637.43" y1="113.21" x2="1694.39" y2="103.67" gradientTransform="matrix(-1, 0, 0, 1, 1776.22, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ea6282"/>
+      <stop offset="1" stop-color="#b03761"/>
+    </linearGradient>
+    <linearGradient id="aj" x1="1670.87" y1="135.05" x2="1634.17" y2="97.7" gradientTransform="matrix(-1, 0, 0, 1, 1776.22, 0)" xlink:href="#l"/>
+    <linearGradient id="ak" x1="1751.99" y1="151.04" x2="1751.99" y2="101.23" xlink:href="#ac"/>
+    <linearGradient id="al" x1="1708.55" y1="123.25" x2="1767.99" y2="112.77" xlink:href="#ad"/>
+    <linearGradient id="am" x1="1743.56" y1="145.51" x2="1705.1" y2="107.05" xlink:href="#ac"/>
+    <linearGradient id="an" x1="56.14" y1="104.84" x2="21.57" y2="104.84" xlink:href="#af"/>
+    <linearGradient id="ao" x1="33.34" y1="145.81" x2="25.56" y2="132.33" xlink:href="#ag"/>
+  </defs>
+  <title>Asset 33</title>
+  <g style="isolation: isolate">
+    <g>
+      <ellipse cx="32.58" cy="33.19" rx="35.72" ry="22.09" transform="translate(-12.03 46.34) rotate(-61.95)" fill="#f6d7cf"/>
+      <g>
+        <path d="M46.62,13l-1.39,2.32c-.75-.43-1.51-.85-2.27-1.27.47-.79.93-1.58,1.39-2.37Z" fill="#fff"/>
+        <path d="M47.5,13.8a.09.09,0,0,1-.12,0c-.67-.31-1.36-.66-2.08-1s-1.37-.79-2-1.17a.1.1,0,0,1,0-.13l1.53-2.83a.11.11,0,0,1,.14,0l4,2.23A.1.1,0,0,1,49,11Z" fill="url(#a)"/>
+        <path d="M21.39,26.49C27.27,16.3,36.74,10.71,42.78,13.77h0l.11.07.25.13c.08,0,.15.1.23.15l3.7,2.13h0l.35.18c6,3.48,6,14.72,0,25.11-5.86,10.16-15.3,15.74-21.34,12.75h0l-.1-.06-.31-.16-.27-.17L21.59,51.7h0l-.19-.1C15.4,48.12,15.39,36.88,21.39,26.49Z" fill="url(#b)"/>
+        <path d="M37.28,10c1.23,0,2.22.57,2.22,1.27V14.2c0,.7-1,1.26-2.22,1.26s-2.22-.56-2.22-1.26V11.25C35.06,10.55,36.05,10,37.28,10Z" fill="#fff"/>
+        <path d="M27.78,17.1c.73-.57,1.59-.7,1.92-.29l1.4,1.77c.33.42,0,1.23-.71,1.8s-1.59.71-1.92.29l-1.41-1.76C26.73,18.49,27.05,17.68,27.78,17.1Z" fill="#fff"/>
+        <path d="M26.05,14.27a2.4,2.4,0,0,1,3.34.43l1,1.65a2.38,2.38,0,0,1-1,3.2,2.39,2.39,0,0,1-3.33-.43l-1-1.65A2.39,2.39,0,0,1,26.05,14.27Z" fill="url(#c)"/>
+        <path d="M34,11.1V7.91h0s0-.1,0-.15C34,6.77,35.36,6,37.11,6s3.16.8,3.16,1.79c0,0,0,0,0,0h0v3.27h0s0,0,0,.07c0,1-1.42,1.8-3.16,1.8S34,12.13,34,11.14v0Z" fill="url(#d)"/>
+        <g>
+          <ellipse cx="37.11" cy="7.79" rx="3.12" ry="1.77" fill="url(#e)"/>
+          <g opacity="0.9">
+            <path d="M37.11,6.23c1.57,0,2.9.71,2.9,1.56s-1.33,1.55-2.9,1.55-2.9-.71-2.9-1.55,1.32-1.56,2.9-1.56m0-.22C35.38,6,34,6.81,34,7.79s1.39,1.77,3.12,1.77,3.12-.79,3.12-1.77S38.83,6,37.11,6Z" fill="#f3a5b7"/>
+          </g>
+        </g>
+        <ellipse cx="27.21" cy="16.09" rx="2.58" ry="2.16" transform="translate(-4.38 17.1) rotate(-32.44)" fill="url(#f)"/>
+        <ellipse cx="36.55" cy="35.24" rx="21.73" ry="12.57" transform="translate(-12.25 49.27) rotate(-60)" fill="url(#g)"/>
+        <g>
+          <path d="M31.1,50.79A6,6,0,0,1,28,50c-4.66-2.69-4.64-11.5.06-19.64C31.77,24,37.36,19.69,42,19.69a6.11,6.11,0,0,1,3.08.79c2.24,1.29,3.47,4,3.48,7.72A24.68,24.68,0,0,1,45,40.13c-3.68,6.38-9.27,10.66-13.91,10.66Z" fill="#fff"/>
+          <path d="M42,19.91a5.88,5.88,0,0,1,3,.76C49.52,23.3,49.46,32,44.82,40c-3.65,6.31-9.16,10.55-13.72,10.55a5.88,5.88,0,0,1-3-.75c-4.56-2.64-4.5-11.32.14-19.36C31.92,24.15,37.43,19.91,42,19.91m0-.44c-4.58,0-10.28,4.18-14.1,10.78-4.76,8.25-4.75,17.18,0,19.94A6.24,6.24,0,0,0,31.1,51c4.58,0,10.29-4.17,14.1-10.77,4.76-8.26,4.76-17.19,0-20A6.34,6.34,0,0,0,42,19.47Z" fill="#f3a5b7"/>
+        </g>
+        <path d="M32.33,27.27h0l4.91,6.05a1.72,1.72,0,0,1,1.26.23,1.92,1.92,0,0,1,.59,2.23l.57.76-.19.12-.5.09c-.16.23-.32.45-.47.68l-.19.11h0c-.07-.34-.15-.68-.22-1A1.73,1.73,0,0,1,37,36.26,2.06,2.06,0,0,1,36.28,34Z" fill="url(#h)"/>
+        <path d="M32.33,27.27l4.14,6.62a2.06,2.06,0,0,0,.69,2.26,1.79,1.79,0,0,0,1.12.26l.22,1,.53-.77.63-.12-.57-.76a1.92,1.92,0,0,0-.59-2.23,1.72,1.72,0,0,0-1.26-.23Z" fill="url(#i)"/>
+        <ellipse cx="37.84" cy="34.92" rx="0.97" ry="0.72" transform="matrix(0.52, -0.85, 0.85, 0.52, -11.67, 49.04)" fill="#fff"/>
+      </g>
+      <g>
+        <g>
+          <g>
+            <polygon points="11.98 155.71 95.56 107.46 86.03 101.96 2.45 150.21 11.98 155.71" fill="url(#j)"/>
+            <polygon points="11.98 157.53 2.45 152.03 2.45 150.21 11.98 155.71 11.98 157.53" fill="url(#k)"/>
+            <polygon points="95.56 109.28 11.98 157.53 11.98 155.71 95.56 107.46 95.56 109.28" fill="url(#l)"/>
+          </g>
+          <g>
+            <polygon points="36.74 170.04 120.32 121.79 110.79 116.29 27.21 164.54 36.74 170.04" fill="url(#m)"/>
+            <polygon points="36.75 171.86 27.22 166.36 27.22 164.54 36.75 170.04 36.75 171.86" fill="url(#n)"/>
+            <polygon points="120.33 123.61 36.75 171.86 36.75 170.04 120.33 121.79 120.33 123.61" fill="url(#o)"/>
+          </g>
+          <g>
+            <polygon points="61.54 184.21 145.12 135.96 135.59 130.45 52.01 178.71 61.54 184.21" fill="url(#p)"/>
+            <polygon points="61.54 186.03 52.01 180.53 52.01 178.71 61.54 184.21 61.54 186.03" fill="url(#q)"/>
+            <polygon points="145.12 137.77 61.54 186.03 61.54 184.21 145.12 135.96 145.12 137.77" fill="url(#r)"/>
+          </g>
+          <polygon points="61.54 182.92 53.99 178.56 53.99 172.27 61.54 176.63 61.54 182.92" fill="url(#s)"/>
+          <polygon points="69.09 178.56 61.53 182.92 61.53 176.63 69.09 172.27 69.09 178.56" fill="url(#t)"/>
+          <polygon points="100.9 160.09 93.34 155.73 93.34 149.44 100.9 153.8 100.9 160.09" fill="url(#u)"/>
+          <polygon points="108.44 155.73 100.89 160.09 100.89 153.8 108.44 149.44 108.44 155.73" fill="url(#v)"/>
+          <polygon points="135.83 139.99 128.28 135.63 128.28 129.34 135.83 133.7 135.83 139.99" fill="url(#w)"/>
+          <polygon points="143.38 135.63 135.82 139.99 135.82 133.7 143.38 129.34 143.38 135.63" fill="url(#x)"/>
+          <polygon points="37.11 168.9 29.56 164.54 29.56 158.26 37.11 162.62 37.11 168.9" fill="url(#y)"/>
+          <polygon points="44.65 164.54 37.1 168.9 37.1 162.62 44.65 158.26 44.65 164.54" fill="url(#z)"/>
+          <polygon points="12.32 154.56 4.77 150.2 4.77 143.92 12.32 148.28 12.32 154.56" fill="url(#aa)"/>
+          <polygon points="19.87 150.2 12.31 154.56 12.31 148.28 19.87 143.92 19.87 150.2" fill="url(#ab)"/>
+          <g>
+            <polygon points="3.83 140.93 13.24 135.51 70.38 168.6 60.97 174.03 3.83 140.93" fill="#fff4dc"/>
+            <polygon points="70.38 172.17 60.97 177.59 60.97 174.03 70.38 168.6 70.38 172.17" fill="#e0a6a6"/>
+            <polygon points="60.97 177.59 3.83 144.5 3.83 140.93 60.97 174.03 60.97 177.59" fill="#e09e9e"/>
+          </g>
+          <g>
+            <polygon points="77.77 98.24 87.18 92.82 144.32 125.92 134.91 131.34 77.77 98.24" fill="#fff4dc"/>
+            <polygon points="144.32 129.49 134.91 134.91 134.91 131.34 144.32 125.92 144.32 129.49" fill="#e0a6a6"/>
+            <polygon points="134.91 134.91 77.77 101.81 77.77 98.24 134.91 131.34 134.91 134.91" fill="#e09e9e"/>
+          </g>
+          <g>
+            <polygon points="42.9 118.47 52.31 113.05 109.46 146.15 100.04 151.57 42.9 118.47" fill="#fff4dc"/>
+            <polygon points="109.46 149.72 100.04 155.14 100.04 151.57 109.46 146.15 109.46 149.72" fill="#e0a6a6"/>
+            <polygon points="100.04 155.14 42.9 122.04 42.9 118.47 100.04 151.57 100.04 155.14" fill="#e09e9e"/>
+          </g>
+          <g>
+            <polygon points="61.53 172.47 145.11 124.21 135.58 118.71 52 166.97 61.53 172.47" fill="#f6d7cf"/>
+            <polygon points="61.54 175.32 52.01 169.82 52.01 166.96 61.54 172.47 61.54 175.32" fill="#e7b1b1"/>
+            <polygon points="145.12 127.07 61.54 175.32 61.54 172.47 145.12 124.21 145.12 127.07" fill="#eabdbd"/>
+          </g>
+          <g>
+            <polygon points="48.57 164.9 132.15 116.65 122.62 111.15 39.04 159.4 48.57 164.9" fill="#f6d7cf"/>
+            <polygon points="48.58 167.76 39.05 162.26 39.05 159.4 48.58 164.9 48.58 167.76" fill="#e7b1b1"/>
+            <polygon points="132.15 119.51 48.58 167.76 48.58 164.9 132.15 116.65 132.15 119.51" fill="#eabdbd"/>
+          </g>
+          <g>
+            <polygon points="35.49 157.37 119.06 109.11 109.53 103.61 25.96 151.86 35.49 157.37" fill="#f6d7cf"/>
+            <polygon points="35.49 160.22 25.96 154.72 25.96 151.86 35.49 157.36 35.49 160.22" fill="#e7b1b1"/>
+            <polygon points="119.07 111.97 35.49 160.22 35.49 157.36 119.07 109.11 119.07 111.97" fill="#eabdbd"/>
+          </g>
+          <g>
+            <polygon points="22.62 149.91 106.2 101.66 96.67 96.16 13.09 144.41 22.62 149.91" fill="#f6d7cf"/>
+            <polygon points="22.62 152.77 13.09 147.27 13.09 144.41 22.62 149.91 22.62 152.77" fill="#e7b1b1"/>
+            <polygon points="106.2 104.52 22.62 152.77 22.62 149.91 106.2 101.66 106.2 104.52" fill="#eabdbd"/>
+          </g>
+          <g>
+            <polygon points="9.53 142.38 93.11 94.13 83.58 88.63 0 136.88 9.53 142.38" fill="#f6d7cf"/>
+            <polygon points="9.54 145.24 0.01 139.74 0.01 136.88 9.54 142.38 9.54 145.24" fill="#e7b1b1"/>
+            <polygon points="93.11 96.99 9.54 145.24 9.54 142.38 93.11 94.13 93.11 96.99" fill="#eabdbd"/>
+          </g>
+        </g>
+        <polygon points="87.68 97.34 49.61 124.37 110.51 140.15 136.88 124.66 87.68 97.34" fill="#525252" opacity="0.43" style="mix-blend-mode: hard-light"/>
+        <polygon points="14.73 128.83 0 136.88 0.01 139.74 5.2 142.7 5.2 139.84 38.16 151.01 65.61 134.89 14.73 128.83" fill="#525252" opacity="0.43" style="mix-blend-mode: hard-light"/>
+        <g>
+          <polygon points="80.86 122.66 54.04 107.19 54.04 74.83 80.86 90.58 80.86 122.66" fill="url(#ac)"/>
+          <polyline points="54.04 107.19 54.04 74.83 80.86 90.58 80.86 122.66" fill="none"/>
+          <polygon points="80.61 59.27 54.04 74.83 80.86 90.58 80.86 122.66 107.19 107.19 107.19 75.12 80.61 59.27" fill="url(#ad)"/>
+          <polygon points="80.86 90.58 80.86 122.66 107.19 107.19 107.19 75.12 80.86 90.58" fill="url(#ae)"/>
+          <path d="M64.89,68.48,91.53,84.1a.37.37,0,0,1,.18.32v7a.28.28,0,0,0,.43.24L98,88.11a.28.28,0,0,0,.13-.24V80.68a.39.39,0,0,0-.19-.33L71,64.93Z" fill="url(#af)"/>
+          <path d="M67.79,105.37l9.61,5.79a.24.24,0,0,1,.11.2v5.4a.22.22,0,0,1-.34.19l-9.61-5.73a.21.21,0,0,1-.11-.19v-5.47A.22.22,0,0,1,67.79,105.37Z" fill="url(#ag)"/>
+          <path d="M54.21,75.13,80.69,90.67v31.7L54.21,107.09v-32m-.17-.3v32.36l26.82,15.47V90.58L54,74.83Z" fill="#dba9a9"/>
+          <path d="M80.61,59.47,107,75.22v31.87L81,122.37V90.48l-.08,0L54.37,74.83,80.61,59.47m0-.2L54,74.83,80.86,90.58v32.08l26.33-15.47V75.12L80.61,59.27Z" fill="#dba9a9"/>
+          <path d="M106.85,75.71V107L81.19,122.07V90.77l25.66-15.06m.34-.59L80.86,90.58v32.08l26.33-15.47V75.12Z" fill="#dba9a9"/>
+        </g>
+        <g>
+          <polygon points="110.54 140.16 83.73 124.68 83.73 92.33 110.54 108.07 110.54 140.16" fill="url(#ah)"/>
+          <polyline points="83.73 124.68 83.73 92.33 110.54 108.07 110.54 140.16" fill="none"/>
+          <polygon points="110.3 76.77 83.73 92.33 110.54 108.07 110.54 140.16 136.88 124.68 136.88 92.61 110.3 76.77" fill="url(#ai)"/>
+          <polygon points="110.54 108.07 110.54 140.16 136.88 124.68 136.88 92.61 110.54 108.07" fill="url(#aj)"/>
+          <path d="M94.58,86l26.63,15.62a.36.36,0,0,1,.19.32v7a.28.28,0,0,0,.43.24l5.81-3.51a.27.27,0,0,0,.14-.24V98.17a.39.39,0,0,0-.19-.33L100.64,82.42Z" fill="#fff"/>
+          <path d="M97.48,122.86l9.61,5.8a.21.21,0,0,1,.11.19v5.4a.22.22,0,0,1-.34.19l-9.61-5.73a.21.21,0,0,1-.11-.19v-5.47A.22.22,0,0,1,97.48,122.86Z" fill="#fff"/>
+          <path d="M83.89,92.6l26.5,15.56v31.72l-26.5-15.29v-32m-.16-.27v32.35l26.81,15.47V108.07L83.73,92.33Z" fill="#ed7995"/>
+          <path d="M110.3,77,136.72,92.7v31.89l-26,15.29V108l-.08,0L84,92.33,110.3,77m0-.19L83.73,92.33l26.81,15.74v32.08l26.34-15.47V92.61L110.3,76.76Z" fill="#ed7995"/>
+          <path d="M136.72,92.89v31.7l-26,15.29V108.16l26-15.27m.16-.28-26.34,15.46v32.08l26.34-15.47V92.61Z" fill="#ed7995"/>
+        </g>
+        <g>
+          <polygon points="38.19 151.04 10.27 134.92 10.27 101.23 38.19 117.63 38.19 151.04" fill="url(#ak)"/>
+          <polyline points="10.27 134.92 10.27 101.23 38.19 117.63 38.19 151.04" fill="none"/>
+          <polygon points="37.94 85.03 10.27 101.23 38.19 117.63 38.19 151.04 65.61 134.92 65.61 101.54 37.94 85.03" fill="url(#al)"/>
+          <polygon points="38.19 117.63 38.19 151.04 65.61 134.92 65.61 101.54 38.19 117.63" fill="url(#am)"/>
+          <path d="M21.57,94.62,49.3,110.88a.4.4,0,0,1,.2.34v7.24a.29.29,0,0,0,.44.25L56,115.05a.29.29,0,0,0,.14-.24v-7.48a.4.4,0,0,0-.2-.35L27.88,90.92Z" fill="url(#an)"/>
+          <path d="M24.58,133l10,6a.25.25,0,0,1,.12.2v5.63a.24.24,0,0,1-.36.2l-10-6a.22.22,0,0,1-.11-.2v-5.69A.23.23,0,0,1,24.58,133Z" fill="url(#ao)"/>
+          <path d="M10.45,101.54,38,117.73v33L10.45,134.82V101.54m-.18-.31v33.69L38.19,151V117.63l-27.92-16.4Z" fill="#dba9a9"/>
+          <path d="M37.94,85.24l27.5,16.4v33.18L38.37,150.73v-33.2l-.09,0L10.62,101.24l27.32-16m0-.21-27.67,16.2,27.92,16.4V151l27.42-16.12V101.54L37.94,85Z" fill="#dba9a9"/>
+          <path d="M65.26,102.15v32.57l-26.72,15.7V117.83l26.72-15.68m.35-.61L38.19,117.63V151l27.42-16.12V101.54Z" fill="#dba9a9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

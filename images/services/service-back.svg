@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200.03 230.17">
+  <style>
+
+    @supports (-webkit-text-size-adjust:100%) {
+
+    .square {
+    animation-name: square;
+    animation-duration: 12.36s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    transform: translateY(10px);
+    opacity: 0
+    }
+
+    .square-1 {
+    animation-delay: 3s
+    }
+
+    .square-2 {
+    animation-delay: 6s
+    }
+
+    .square-3 {
+    animation-delay: 9s
+    }
+
+    .square-4 {
+    animation-delay: 12s
+    }
+
+    @keyframes square {
+    0%{ transform: translateY(10px); opacity: 0 }
+    3%{ transform: translateY(10px); opacity: 1 }
+    100% { transform: translateY(-100px); opacity: 0 }
+    }
+
+
+  </style>
+  <defs>
+    <linearGradient id="a" y1="152.98" x2="200.03" y2="152.98" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f2159"/>
+      <stop offset="0.16" stop-color="#172c6d"/>
+      <stop offset="0.35" stop-color="#1d367d"/>
+      <stop offset="0.5" stop-color="#1f3983"/>
+      <stop offset="0.62" stop-color="#20387d"/>
+      <stop offset="0.79" stop-color="#21366d"/>
+      <stop offset="0.97" stop-color="#243252"/>
+      <stop offset="1" stop-color="#24314d"/>
+    </linearGradient>
+    <linearGradient id="b" y1="147.44" x2="200.03" y2="147.44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fafbff"/>
+    </linearGradient>
+    <linearGradient id="c" x1="99.92" y1="189.85" x2="99.92" y2="102.35" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#cb4f76"/>
+      <stop offset="1" stop-color="#ed7995"/>
+    </linearGradient>
+    <linearGradient id="d" x1="99.92" y1="145.36" x2="99.92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#cb4f76" stop-opacity="0.28"/>
+      <stop offset="0.29" stop-color="#d67493" stop-opacity="0.22"/>
+      <stop offset="0.81" stop-color="#f3d6df" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M3.53,170.3l86.94-51.7a16.44,16.44,0,0,1,16.33-.28l88.45,48.53a6,6,0,0,1,.12,10.48L107.88,228a16,16,0,0,1-16,0L3.56,176.87A3.8,3.8,0,0,1,3.53,170.3Z" fill="#e6edf7"/>
+    <path d="M0,155.92v-8.06H0c0-1.32.43.34,1.72-.43L90.24,94.82a16.54,16.54,0,0,1,16.42-.29l90,49.41c2.06,1.13,2.7,1,2.75,3l.58-.78v8.12h0a6.06,6.06,0,0,1-3.05,5.44l-89,51.55a16.25,16.25,0,0,1-16.27,0l-89.81-52A3.82,3.82,0,0,1,0,156H0v-.08Z" fill="url(#a)"/>
+    <path d="M1.9,144.46,90.31,91.89a16.74,16.74,0,0,1,16.61-.29L196.86,141a6.11,6.11,0,0,1,.12,10.65l-89,51.55a16.25,16.25,0,0,1-16.27,0l-89.81-52A3.88,3.88,0,0,1,1.9,144.46Z" fill="url(#b)"/>
+    <path d="M25.8,143.86l66.86-39.75a12.52,12.52,0,0,1,12.4-.22l68,37.32a4.62,4.62,0,0,1,.09,8L106,188.2a12.27,12.27,0,0,1-12.29,0L25.83,148.92A2.94,2.94,0,0,1,25.8,143.86Z" fill="url(#c)"/>
+    <path d="M24.37,0h151.1V145.36h0a4.6,4.6,0,0,0-2.39-4.15l-68-37.32a12.52,12.52,0,0,0-12.4.22L25.8,143.86a2.9,2.9,0,0,0-1.22,1.5h-.21Z" fill="url(#d)"/>
+    <path class="square square-1" d="M26.41,132.67l66-39.22a12.35,12.35,0,0,1,12.24-.21l67.1,36.81a4.57,4.57,0,0,1,.09,7.95l-66.3,38.41a12.11,12.11,0,0,1-12.13,0L26.44,137.65A2.88,2.88,0,0,1,26.41,132.67Z" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-opacity="0.9" stroke-width="1.3"/>
+    <path class="square square-2" d="M26.41,132.67l66-39.22a12.35,12.35,0,0,1,12.24-.21l67.1,36.81a4.57,4.57,0,0,1,.09,7.95l-66.3,38.41a12.11,12.11,0,0,1-12.13,0L26.44,137.65A2.88,2.88,0,0,1,26.41,132.67Z" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-opacity="0.9" stroke-width="1.3"/>
+    <path class="square square-3" d="M26.41,132.67l66-39.22a12.35,12.35,0,0,1,12.24-.21l67.1,36.81a4.57,4.57,0,0,1,.09,7.95l-66.3,38.41a12.11,12.11,0,0,1-12.13,0L26.44,137.65A2.88,2.88,0,0,1,26.41,132.67Z" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-opacity="0.9" stroke-width="1.3"/>
+    <path class="square square-4" d="M26.41,132.67l66-39.22a12.35,12.35,0,0,1,12.24-.21l67.1,36.81a4.57,4.57,0,0,1,.09,7.95l-66.3,38.41a12.11,12.11,0,0,1-12.13,0L26.44,137.65A2.88,2.88,0,0,1,26.41,132.67Z" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-opacity="0.9" stroke-width="1.3"/>
+  </g>
+</svg>

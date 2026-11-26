@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 614.86 382.74">
+  <defs>
+    <filter id="b" x="485.67" y="-8363.7" width="41.59" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="a" x="485.67" y="-8363.7" width="41.59" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#b)"/>
+    </mask>
+    <linearGradient id="c" x1="-1268.54" y1="694.61" x2="-1248.01" y2="746.66" gradientTransform="matrix(-0.87, -0.5, 0, -1.15, -586.32, 547.69)" gradientUnits="userSpaceOnUse">
+      <stop offset="0"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <filter id="h" x="491.01" y="-8363.7" width="30.9" height="32766" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="g" x="491.01" y="-8363.7" width="30.9" height="32766" maskUnits="userSpaceOnUse">
+      <g filter="url(#h)"/>
+    </mask>
+    <linearGradient id="i" x1="-1266.55" y1="699" x2="-1247.54" y2="752.32" xlink:href="#c"/>
+    <linearGradient id="l" x1="-1266.55" y1="699" x2="-1247.54" y2="752.32" xlink:href="#c"/>
+    <linearGradient id="m" x1="-254.01" y1="808.94" x2="-171.62" y2="808.94" gradientTransform="matrix(-0.87, 0.5, 1, 0.58, -492.66, -80.93)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38b3e3"/>
+      <stop offset="0.43" stop-color="#46aaea"/>
+      <stop offset="1" stop-color="#54a1f1"/>
+    </linearGradient>
+    <linearGradient id="n" x1="-237.63" y1="808.94" x2="-188" y2="808.94" gradientTransform="matrix(-0.87, 0.5, 1, 0.58, -492.66, -80.93)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3882c0"/>
+      <stop offset="0.43" stop-color="#4677ca"/>
+      <stop offset="1" stop-color="#546cd5"/>
+    </linearGradient>
+    <mask id="o" x="485.67" y="308.29" width="41.59" height="74.45" maskUnits="userSpaceOnUse">
+      <g mask="url(#a)">
+        <path d="M485.67,346c0-8.65,7.6-26.35,13.69-37.09,0,0,3,0,6.13-.13s5.3-.45,5.3-.45c6.46,15.93,16.48,50,16.48,60.35,0,12.05-9.81,17.39-20.81,12C494.53,374.83,485.67,361.58,485.67,346Z" fill="url(#c)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <filter id="q" x="485.67" y="308.29" width="41.59" height="74.45" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <linearGradient id="r" x1="-1268.54" y1="694.61" x2="-1248.01" y2="746.66" gradientTransform="matrix(-0.87, -0.5, 0, -1.15, -586.32, 547.69)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffa4ff"/>
+      <stop offset="1" stop-color="#ff7fff"/>
+    </linearGradient>
+    <mask id="s" x="491.01" y="308.98" width="30.9" height="67.59" maskUnits="userSpaceOnUse">
+      <g mask="url(#g)">
+        <path d="M506.46,309.12c2.23,2.27,15.44,47.14,15.44,56.43,0,9.83-6.93,13.83-15.44,8.91S491,357.54,491,347.71C491,333.23,504.22,306.85,506.46,309.12Z" fill="url(#i)" style="mix-blend-mode: multiply"/>
+      </g>
+    </mask>
+    <filter id="u" x="491.01" y="308.98" width="30.9" height="67.59" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <linearGradient id="v" x1="-1266.55" y1="699" x2="-1247.54" y2="752.32" gradientTransform="matrix(-0.87, -0.5, 0, -1.15, -586.32, 547.69)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e66aff"/>
+      <stop offset="1" stop-color="#dc46ff"/>
+    </linearGradient>
+    <linearGradient id="w" x1="-1280.18" y1="997.25" x2="-1225.56" y2="997.25" gradientTransform="matrix(-0.87, 0.5, 0, 1.15, -586.32, -300.94)" gradientUnits="userSpaceOnUse">
+      <stop offset="0.18" stop-color="#005fff"/>
+      <stop offset="0.95" stop-color="#00a4ff"/>
+    </linearGradient>
+    <linearGradient id="x" x1="-1287.08" y1="1003.23" x2="-1239.05" y2="1003.23" gradientTransform="matrix(-0.87, 0.5, 0, 1.15, -586.32, -300.94)" xlink:href="#r"/>
+    <linearGradient id="y" x1="-1280.89" y1="1002.04" x2="-1245.21" y2="1002.04" gradientTransform="matrix(-0.87, 0.5, 0, 1.15, -586.32, -300.94)" xlink:href="#v"/>
+    <linearGradient id="z" x1="-1126.61" y1="142.63" x2="-511.75" y2="142.63" gradientTransform="matrix(-1, 0, 0, 1, -511.75, 0)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3b0084"/>
+      <stop offset="1" stop-color="#570f84"/>
+    </linearGradient>
+  </defs>
+  <title>tm-slideshow-contain-6</title>
+  <g>
+    <ellipse cx="500.58" cy="279.75" rx="50.45" ry="29.13" fill="url(#m)"/>
+    <path d="M479.09,292.15c11.87,6.86,31.11,6.86,43,0s11.87-18,0-24.81-31.11-6.85-43,0S467.23,285.3,479.09,292.15Z" fill="url(#n)"/>
+    <g opacity="0.3">
+      <g>
+        <g mask="url(#o)">
+          <g mask="url(#o)">
+            <path d="M485.67,346c0-8.65,7.6-26.35,13.69-37.09,0,0,3,0,6.13-.13s5.3-.45,5.3-.45c6.46,15.93,16.48,50,16.48,60.35,0,12.05-9.81,17.39-20.81,12C494.53,374.83,485.67,361.58,485.67,346Z" fill="url(#r)"/>
+          </g>
+        </g>
+        <g mask="url(#s)">
+          <g mask="url(#s)">
+            <path d="M506.46,309.12c2.23,2.27,15.44,47.14,15.44,56.43,0,9.83-6.93,13.83-15.44,8.91S491,357.54,491,347.71C491,333.23,504.22,306.85,506.46,309.12Z" fill="url(#v)"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g>
+      <path d="M475,213.68c0,12.36,15.49,43.16,20,45.79l11.89,6.84c4.28-2.81,9.73-62,9.73-75.31,0-3.32,5.71-5.63,5.71-5.63l-11.89-6.85c-3.84-2.23-9.08-2.24-14.63.47C483.87,184.81,475,198.06,475,213.68Z" fill="url(#w)"/>
+      <g>
+        <path d="M486.7,220.41c0,13.28,17.85,47.82,20.78,45.89,4.28-2.8,20.81-55.3,20.81-68.57,0-12-9.81-17.38-20.81-12C495.56,191.54,486.7,204.8,486.7,220.41Z" fill="url(#x)"/>
+        <path d="M507.48,257.26c2.23-2.27,15.45-47.14,15.45-56.43,0-9.84-6.93-13.84-15.45-8.92S492,208.83,492,218.67C492,233.15,505.25,259.52,507.48,257.26Z" fill="url(#y)"/>
+      </g>
+    </g>
+    <path d="M5.72,103.06l37.75,19.75,72.24-40.2,56.39,33.08L377.55,2h0L381,0,580.21,115.08h0l5.62,3.24-71,41,94.37,54.45h0l5.61,3.24-5.61,3.24h0L509.5,277.79c1.3,2,.59,4.28-2.16,5.86a14.91,14.91,0,0,1-13.52,0c-3.73-2.15-3.73-5.65,0-7.81a15,15,0,0,1,10-1.27L603.63,217l-100-57.69,2.05-1.18h0l68.9-39.79L381,6.48,177.72,118.93h0l-5.62,3.24-57-33.44-72,40.05L0,106.14Z" fill="url(#z)"/>
+  </g>
+</svg>

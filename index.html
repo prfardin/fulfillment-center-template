@@ -1,0 +1,1325 @@
+<!doctype html>
+<html lang="en" dir="ltr" vocab="http://schema.org/" class="prpro">
+
+<head>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="shortcut icon" href="images/efa-logo-empty.png" />
+  <link rel="apple-touch-icon-precomposed" href="images/apple-touch-icon.png" />
+  <meta charset="utf-8" />
+  <meta name="author" content="Pr Pro" />
+  <meta name="generator" content="EFA" />
+  <title>EFA</title>
+  <link href="css/theme.css" rel="stylesheet" />
+  <script src="js/assets/jquery/jquery.min.js"></script>
+  <script src="js/assets/gsap.min.js"></script>
+  <script src="js/uikit.js"></script>
+  <script src="js/uikit-icons-efa.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+</head>
+
+<body>
+  <div class="tm-loader uk-flex uk-flex-center uk-flex-middle" style="z-index: 20">
+    <div class="loader-1 center"><span></span></div>
+    <img uk-img data-src="images/logo-anime-empty.svg" width="150" />
+  </div>
+  <div class="tm-page">
+    <div class="tm-header-mobile uk-hidden@m">
+      <div class="uk-navbar-container">
+        <div uk-navbar style="position: relative; z-index: 9999">
+          <div class="uk-navbar-left">
+            <a class="uk-navbar-toggle" href="#tm-mobile" uk-toggle>
+              <div uk-navbar-toggle-icon></div>
+            </a>
+          </div>
+          <div class="uk-navbar-center">
+            <a class="uk-navbar-item uk-logo" href="#">
+              <img alt="EFA" uk-img data-src="images/efa-logo-empty.svg" width="30" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div id="tm-mobile" uk-offcanvas mode="push" overlay>
+        <div class="uk-offcanvas-bar">
+          <div
+            class="background uk-position-cover uk-background-norepeat uk-background-contain uk-background-top-center uk-overflow-hidden">
+            <div class="bubble-white">
+              <div class="one"></div>
+              <div class="two"></div>
+            </div>
+          </div>
+          <button class="uk-offcanvas-close" type="button" uk-close></button>
+          <div class="uk-child-width-1-1" uk-grid>
+            <div>
+              <div class="uk-panel">
+                <ul class="uk-nav uk-nav-default">
+                  <li class="uk-active">
+                    <a href="index.html">Home</a>
+                  </li>
+                  <li>
+                    <a href="#tm-top-c" uk-scroll="offset:-200">Services</a>
+                    <ul class="uk-nav-sub">
+                      <li><a href="#">Temporary Storage</a></li>
+                      <li><a href="#">Order Processing & Packaging</a></li>
+                      <li>
+                        <a href="#">Distribution & Shipping Management</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="uk-parent">
+                    <a href="about-us.html">About Us</a>
+                  </li>
+                  <li>
+                    <a href="contact-us.html">Contact Us</a>
+                  </li>
+                  <li>
+                    <a href="#">Blog</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="uk-grid-margin">
+              <div class="uk-panel">
+                <div class="uk-panel">
+                  <ul class="uk-grid-medium" uk-grid>
+                    <li>
+                      <a href="#" uk-icon="icon: facebook; ratio: 0.8"></a>
+                    </li>
+                    <li>
+                      <a href="#" uk-icon="icon: instagram; ratio: 0.8"></a>
+                    </li>
+                    <li>
+                      <a href="#" uk-icon="icon: pinterest; ratio: 0.8"></a>
+                    </li>
+                    <li>
+                      <a href="#" uk-icon="icon: youtube; ratio: 0.8"></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="home" class="tm-header uk-visible@m uk-position-z-index" uk-header>
+      <div>
+        <div class="uk-navbar-container">
+          <div class="uk-container">
+            <nav class="uk-navbar" uk-navbar='{"align":"right","boundary":"!.uk-navbar-container"}'>
+              <div class="uk-navbar-right">
+                <a href="#" class="uk-navbar-item uk-logo uk-flex-middle">
+                  <img alt="EFA" src="images/logo-empty-en.svg" width="100" />
+                  <img class="uk-logo-inverse" alt="EFA" src="images/logo-empty.svg" width="100" />
+                </a>
+              </div>
+              <div class="uk-navbar-left">
+                <ul class="uk-navbar-nav">
+                  <li class="uk-active">
+                    <a href="index.html">Home</a>
+                  </li>
+                  <li class="uk-parent">
+                    <a href="#tm-top-c" uk-scroll="offset:-200">Services</a>
+                    <div class="uk-navbar-dropdown" style="width: 230px">
+                      <ul class="uk-nav uk-navbar-dropdown-nav">
+                        <li><a href="#">Temporary Storage</a></li>
+                        <li><a href="#">Order Processing & Packaging</a></li>
+                        <li>
+                          <a href="#">Distribution & Shipping Management</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="uk-parent">
+                    <a href="about-us.html">About Us</a>
+                  </li>
+                  <li>
+                    <a href="contact-us.html">Contact Us</a>
+                  </li>
+                  <li>
+                    <a href="blog.html">Blog</a>
+                  </li>
+                  <li class="pr-language-switch">
+                    <a href="fa/index.html" lang="fa" title="Switch to Persian">فا</a>
+                  </li>
+                </ul>
+                <div class="uk-navbar-item" style="padding-right: 0">
+                  <a href="#" class="uk-button uk-button-small uk-button-primary">Log in to the Platform</a>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="tm-top-a" class="uk-section-default" tm-header-transparent="light">
+      <div id="slideshow">
+        <div class="uk-position-relative">
+          <div class="tm-hero-background uk-position-cover">
+            <div class="tm-bubble-background uk-position-cover">
+              <div class="background"></div>
+              <span class="bubble-1"></span>
+              <span class="bubble-2"></span>
+              <span class="bubble-3"></span>
+            </div>
+            <div class="tm-image-background uk-position-cover">
+              <img class="tm-hero-contain-4 uk-visible@m" uk-img data-src="images/home-hero-contain-4.svg" />
+              <img class="tm-hero-bg uk-visible@m" uk-img data-src="images/home-hero-bg.svg" />
+              <img class="tm-hero-bg uk-hidden@m" uk-img data-src="images/home-hero-bg-mobile.svg" />
+              <img class="tm-hero-contain-1 uk-visible@m" uk-img data-src="images/home-hero-contain-1.svg" />
+              <img class="tm-hero-contain-2 uk-visible@m" uk-img data-src="images/home-hero-contain-2.svg" />
+              <img class="tm-hero-contain-3 uk-visible@m" uk-img data-src="images/home-hero-contain-3.svg" />
+              <img class="tm-hero-mobile-1 uk-hidden@m" uk-img data-src="images/home-hero-mobile-1.svg" />
+              <img class="tm-hero-mobile-2 uk-hidden@m" uk-img data-src="images/home-hero-mobile-2.svg" />
+              <img class="tm-hero-mobile-3 uk-hidden@m" uk-img data-src="images/home-hero-mobile-3.svg" />
+            </div>
+            <!--<div class="tm-scroll-bottom uk-position-absolute uk-position-bottom uk-hidden@m">
+                        <div class="uk-flex uk-flex-middle uk-flex-center uk-text-center">
+                            <div>
+                                <div style="margin-top: -24px;">
+                                    <a href="#" class="uk-button uk-button-primary">رهگیری مرسولات</a>
+                                </div>
+                                <div class="uk-margin-small-top uk-light">
+                                    <a href="#" class="uk-button">همین حالا شروع کن</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>-->
+          </div>
+          <div class="uk-container">
+            <div
+              class="tm-slider-scrollspy uk-width-1-1 uk-position-z-index uk-flex uk-flex-top uk-flex-center uk-flex-middle@m uk-flex-right@m tm-height@m"
+              uk-height-viewport="offset-top: true;min-height: 670">
+              <div class="uk-grid-collapse uk-width-1-1" uk-grid>
+                <div class="uk-width-large@m">
+                  <div class="uk-text-center uk-text-right@m">
+                    <div class="tm-slider-images">
+                      <div class="uk-active">
+                        <img class="tm-slideshow-contain-1" src="images/slideshow/home-slideshow-contain-1.svg"
+                          width="180" height="110" />
+                        <div class="tm-slideshow-contain-12 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="images/slideshow/home-slideshow-contain-12.svg"
+                            width="180" height="110" />
+                        </div>
+                        <div class="tm-slideshow-contain-11 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="images/slideshow/home-slideshow-contain-11.svg"
+                            width="180" height="110" />
+                        </div>
+                        <div class="tm-slideshow-contain-13 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="images/slideshow/home-slideshow-contain-13.svg"
+                            width="180" height="110" />
+                        </div>
+                        <img class="tm-slideshow-contain-14 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-14.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-15 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-15.svg" width="180" height="110" />
+                      </div>
+                      <div>
+                        <img class="tm-slideshow-contain-24" src="images/slideshow/home-slideshow-contain-23.svg"
+                          width="180" height="110" />
+                        <img class="tm-slideshow-contain-2" src="images/slideshow/home-slideshow-contain-2.svg"
+                          width="180" height="110" />
+                        <div class="tm-slideshow-contain-23 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="images/slideshow/home-slideshow-contain-22.svg"
+                            width="180" height="110" />
+                        </div>
+                        <div class="tm-slideshow-contain-21 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="images/slideshow/home-slideshow-contain-21.svg"
+                            width="180" height="110" />
+                        </div>
+                        <div class="tm-slideshow-contain-22 uk-visible@m">
+                          <img class="tm-mouse-parallax" src="images/slideshow/home-slideshow-contain-22.svg"
+                            width="180" height="110" />
+                        </div>
+                      </div>
+                      <div>
+                        <img class="tm-slideshow-contain-3" src="images/slideshow/home-slideshow-contain-3.svg"
+                          width="180" height="110" />
+                        <img class="tm-slideshow-contain-35 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-35.svg" width="180" height="110" />
+                        <div class="tm-drone-1">
+                          <div class="tm-slideshow-contain-31 uk-visible@m">
+                            <img src="images/slideshow/home-slideshow-contain-31.svg" width="180" height="110" />
+                            <img class="blade-1" src="images/slideshow/blade-green.svg" />
+                            <img class="blade-2" src="images/slideshow/blade-green.svg" />
+                            <img class="blade-3" src="images/slideshow/blade-green.svg" />
+                            <img class="blade-4" src="images/slideshow/blade-green.svg" />
+                          </div>
+                        </div>
+                        <div class="tm-drone-2">
+                          <div class="tm-slideshow-contain-33 uk-visible@m">
+                            <img src="images/slideshow/home-slideshow-contain-32.svg" width="180" height="110" />
+                            <img class="blade-1" src="images/slideshow/blade-gray.svg" />
+                            <img class="blade-2" src="images/slideshow/blade-gray.svg" />
+                            <img class="blade-3" src="images/slideshow/blade-gray.svg" />
+                            <img class="blade-4" src="images/slideshow/blade-gray.svg" />
+                          </div>
+                        </div>
+                        <div class="tm-drone-3">
+                          <div class="tm-slideshow-contain-32 uk-visible@m">
+                            <img src="images/slideshow/home-slideshow-contain-32.svg" width="180" height="110" />
+                            <img class="blade-1" src="images/slideshow/blade-gray.svg" />
+                            <img class="blade-2" src="images/slideshow/blade-gray.svg" />
+                            <img class="blade-3" src="images/slideshow/blade-gray.svg" />
+                            <img class="blade-4" src="images/slideshow/blade-gray.svg" />
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <img class="tm-slideshow-contain-46" src="images/slideshow/home-slideshow-contain-46.svg"
+                          width="180" height="110" />
+                        <img class="tm-slideshow-contain-47" src="images/slideshow/home-slideshow-contain-47.svg"
+                          width="180" height="110" />
+                        <div class="tm-slideshow-contain-48">
+                          <img class="tm-mouse-parallax" src="images/slideshow/home-slideshow-contain-48.svg"
+                            width="180" height="110" />
+                        </div>
+                        <img class="tm-slideshow-contain-45 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-45.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-4 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-4.svg" width="180" height="110" />
+                        <div class="tm-navigation">
+                          <img class="tm-slideshow-contain-41 uk-visible@m"
+                            src="images/slideshow/home-slideshow-contain-41.svg" width="180" height="110" />
+                        </div>
+                        <img class="tm-slideshow-contain-42 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-42.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-43 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-43.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-44 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-44.svg" width="180" height="110" />
+                      </div>
+                      <div>
+                        <img class="tm-slideshow-contain-511 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-511.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-52 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-52.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-51 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-51.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-5" src="images/slideshow/home-slideshow-contain-5.svg"
+                          width="180" height="110" />
+                        <img class="tm-slideshow-contain-54 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-54.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-53 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-53.svg" width="180" height="110" />
+                        <img class="tm-slideshow-contain-55 uk-visible@m"
+                          src="images/slideshow/home-slideshow-contain-55.svg" width="180" height="110" />
+                      </div>
+                    </div>
+                    <ul class="uk-slideshow-items uk-child-width-1-1 tm-overflow-visible tm-fix-slideshow-height" uk-height-match="row:false">
+                      <li>
+                        <div>
+                          <div class="uk-h3">
+                            <h3 class="uk-text-bolder before-animation">
+                              Goods Receiving & Temporary Storage
+                            </h3>
+                          </div>
+                          <div>
+                            <div class="uk-h6 before-animation"> Send the products you plan to sell to EFA’s fulfillment center for short-term storage and order processing.
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="uk-h3">
+                            <h3 class="uk-text-bolder before-animation">
+                              Order Processing & Packaging
+                            </h3>
+                          </div>
+                          <div>
+                            <div class="uk-h6 before-animation"> Customer orders are received through our platform, then picked, consolidated, and packed.
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="uk-h3">
+                            <h3 class="uk-text-bolder before-animation">
+                              Shipment Dispatch & Distribution
+                            </h3>
+                          </div>
+                          <div>
+                            <div class="uk-h6 before-animation"> Sold products are prepared and dispatched as quickly as possible. Our distribution channels deliver your goods to customers across Iran and around the world.
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="uk-h3">
+                            <h3 class="uk-text-bolder before-animation">
+                              Shipment Tracking & Inventory Control
+                            </h3>
+                          </div>
+                          <div>
+                            <div class="uk-h6 before-animation"> Use our software platform at any time to monitor and track your parcels. Real-time inventory control also lets you check current stock levels.
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="uk-h3">
+                            <h3 class="uk-text-bolder before-animation">
+                              Cash on Delivery (COD)
+                            </h3>
+                          </div>
+                          <div>
+                            <div class="uk-h6 before-animation"> Cash on delivery is available for all orders upon request. We settle payments in less than a week to give you peace of mind.
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                    </ul>
+                    <div class="uk-grid-small uk-flex-center uk-flex-right@m uk-visible@m" uk-grid
+                      style="margin-top: 44px !important; position: relative">
+                      <div>
+                        <a href="#" class="uk-button uk-button-primary">Learn More</a>
+                      </div>
+                      <!--<div>
+                                            <a href="#" class="uk-button uk-button-default">ارتباط با ما</a>
+                                        </div>-->
+                    </div>
+                    <div class="liner" style="z-index: 2">
+                      <ul
+                        class="uk-slideshow-nav uk-hidden-counter uk-dotnav uk-margin-large-top uk-position-relative uk-flex-center uk-flex-right@m">
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="uk-width-expand@m"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="tm-top-a2" class="tm-top-a-2 uk-position-relative uk-position-z-index"
+      uk-parallax="y:0,-100;viewport:1.1;media:@m">
+      <div class="uk-container">
+        <div class="uk-child-width-1-2@m uk-grid-match uk-grid-medium packages" uk-margin="margin:uk-margin-xlarge-top"
+          uk-grid>
+          <div>
+            <div class="uk-card uk-card-large uk-card-primary uk-text-center uk-text-right@m tm-margin-top-decrease@m">
+              <div class="tm-card-person tm-reflect">
+                <img src="images/adviser.svg" width="170" height="100" />
+              </div>
+              <div class="tm-scrollspy uk-card-body uk-margin-remove-first-child">
+                <h3 class="uk-h2 uk-margin-remove-bottom">Get Started Now</h3>
+                <div class="uk-margin-small uk-width-medium@m">
+                  To explore the first version of our platform,<br class="uk-visible@m" />
+                  you can start here.
+                </div>
+                <div class="tm-submit uk-margin-top uk-position-relative">
+                  <input class="uk-input uk-width-1-1" type="text" placeholder="Mobile / Email" />
+                  <input class="uk-input" type="submit" value="Sign Up" />
+                </div>
+                <div class="uk-grid uk-flex-middle uk-flex-center uk-flex-right@m uk-grid-medium" uk-margin
+                  style="margin-top: 25px">
+                  <div>View Guides & API List</div>
+                  <div>
+                    <a href="#" class="uk-button-secondary uk-button-small" style="padding: 4px 26px">User Guide</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="uk-card uk-card-large uk-card-primary uk-text-center uk-text-right@m">
+              <div class="tm-card-person tm-reflect" style="margin-right: 25px; top: -78px">
+                <img src="images/stockman.svg" width="115" height="100" />
+              </div>
+              <div class="tm-scrollspy uk-card-body uk-margin-remove-first-child">
+                <h3 class="uk-h2 uk-margin-remove-bottom">Track Shipments</h3>
+                <div class="uk-margin-small uk-width-medium@m">
+                  Track your shipment whenever you like<br class="uk-visible@m" />No matter which courier you use.
+                </div>
+                <form id="trackingForm">
+                  <div class="uk-margin-top uk-position-relative uk-grid-small uk-child-width-1-3@s uk-position-z-index"
+                    uk-grid>
+                    <div>
+                      <select data-menu>
+                        <option>TNext</option>
+                        <option selected>TPacks</option>
+                        <option>Post</option>
+                      </select>
+                    </div>
+                    <div>
+                      <input class="uk-input tm-input uk-text-center uk-text-right@m" type="text" name="followCode"
+                        placeholder="Tracking Code" />
+                    </div>
+                    <div class="uk-position-relative uk-position-z-index">
+                      <input class="uk-input uk-submit" type="submit" value="Track" />
+                    </div>
+                  </div>
+                </form>
+                <div class="uk-grid uk-flex-middle uk-flex-center uk-flex-right@m uk-grid-medium" uk-margin
+                  style="margin-top: 25px">
+                  <div>View the List of Supported Couriers</div>
+                  <div>
+                    <a href="#" class="uk-button-secondary uk-button-small" style="padding: 4px 26px">Supported
+                      Couriers</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="tm-top-b" class="tm-scroll-scrollspy uk-section-default">
+      <div class="uk-section tm-section-top-1 large uk-flex uk-flex-top">
+        <div class="uk-width-1-1 uk-position-relative uk-position-z-index" uk-parallax="y:0,-100;viewport:1.2;media:@m">
+          <div class="uk-container">
+            <div class="uk-container uk-light">
+              <div uk-grid>
+                <div class="tm-scrollspy uk-flex-auto uk-width-1-1@m">
+                  <h1 class="uk-h2 uk-width-xxlarge uk-margin-auto uk-text-center uk-text-bold">
+                    EFA Is Your Business’s Logistics Partner
+                  </h1>
+                  <div class="uk-margin-medium-top uk-width-xlarge uk-margin-auto uk-text-center"
+                    style="line-height: 3; font-size: 15px">
+                    EFA helps businesses stay agile by simplifying
+                    communication across the supply chain and acting as a
+                    business enabler. Our services are tailored to the needs
+                    of <br class="uk-visible@m" />online businesses and
+                    stores.
+                  </div>
+                  <div class="uk-divider-small uk-text-center uk-visible@m"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="background uk-position-cover uk-background-norepeat uk-background-contain uk-background-top-center"
+          uk-parallax="y:-160,-160;media:@m">
+          <div class="bubble-white">
+            <div class="top-left"></div>
+            <div class="bottom-right"></div>
+            <div class="center-left"></div>
+            <div class="center-right"></div>
+          </div>
+          <div class="bubble-colored">
+            <div class="top-left uk-mouse-parallax"></div>
+            <div class="bottom-left uk-mouse-parallax"></div>
+            <div class="top-right uk-mouse-parallax"></div>
+          </div>
+          <div>
+            <img class="contain-left" src="images/top-b-contain-left.svg" />
+            <img class="contain-right" src="images/top-b-contain-right.svg" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sections-margin-decrease">
+      <div id="tm-top-c" class="uk-section-default uk-position-relative">
+        <div class="tm-section-top-2 uk-position-z-index">
+          <div class="uk-width-1-1">
+            <div class="uk-container">
+              <div class="uk-child-width-expand@m uk-grid-medium advantage-margin-decrease" uk-grid>
+                <div uk-parallax="y:0,35;viewport: 0.4;media:@m">
+                  <div
+                    class="uk-card uk-card-default uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center"
+                    style="padding-bottom: 70px; top: -155px">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="top: -45px">
+                      <img uk-img data-src="images/advantage/advantage-3.svg" width="145" height="100" />
+                    </div>
+                    <div class="uk-position-relative tm-scrollspy-t" style="margin-top: 100px">
+                      <div class="uk-h5 uk-margin-top uk-text-bold uk-text-center" style="line-height: 2">
+                        Reduce Operating Costs
+                      </div>
+                      <div class="uk-text-justify" style="
+                            font-size: 14px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        For online businesses, storage, processing, and
+                        shipping can be among the largest expenses. Instead of
+                        investing heavily in warehouse space, equipment, and
+                        staff, outsource these processes and reduce costs.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div uk-parallax="y:0,-35;viewport: 0.4;media:@m">
+                  <div
+                    class="uk-card uk-card-default uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center"
+                    style="padding-bottom: 70px; top: -85px">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="top: -35px">
+                      <img uk-img data-src="images/advantage/advantage-2.svg" width="145" height="100" />
+                    </div>
+                    <div class="uk-position-relative tm-scrollspy-t" style="margin-top: 100px">
+                      <div class="uk-h5 uk-margin-top uk-text-bold uk-text-center" style="line-height: 2">
+                        Increase Efficiency & Agility
+                      </div>
+                      <div class="uk-text-justify" style="
+                            font-size: 14px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        Managing fulfillment and shipping is complex and
+                        time-consuming. Warehousing is one of the most
+                        critical parts of your business. EFA uses an agile,
+                        organized operation to process and dispatch customer
+                        orders.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div uk-parallax="y:0,35;viewport: 0.4;media:@m">
+                  <div
+                    class="uk-card uk-card-default uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center advantage-top-decrease"
+                    style="padding-bottom: 70px">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="top: -50px">
+                      <img uk-img data-src="images/advantage/advantage-1.svg" width="145" height="100" />
+                    </div>
+                    <div class="uk-position-relative tm-scrollspy-t" style="margin-top: 100px">
+                      <div class="uk-h5 uk-margin-top uk-text-bold uk-text-center" style="line-height: 2">
+                        Improve Customer Satisfaction
+                      </div>
+                      <div class="uk-text-justify" style="
+                            font-size: 14px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        Customers expect orders to arrive complete, accurate,
+                        and on time, and they need a simple returns process.
+                        EFA checks and controls orders to prevent errors and
+                        improve customer satisfaction.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="uk-container tm-service-container">
+              <div class="uk-margin-medium uk-container">
+                <div uk-grid>
+                  <div class="uk-flex-auto uk-width-1-1@m">
+                    <h1 class="uk-h2 uk-width-xxlarge uk-margin-auto uk-text-center uk-text-bold">
+                      Fulfillment at a Glance
+                    </h1>
+                    <div class="uk-divider-small uk-text-center"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="uk-child-width-1-4@l uk-child-width-1-3@m uk-grid-medium uk-grid-row-collapse"
+                style="padding-top: 15px" uk-grid uk-height-match="target: .uk-position-relative > .uk-h5">
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 30px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="images/services/service-01.svg" width="160"
+                        height="100" style="
+                            width: 120px;
+                            top: -50px;
+                            right: calc(50% - 55px);
+                          " />
+                      <img uk-img data-src="images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Register Products on the Platform
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        Enter your store details and build your product
+                        catalogue on the platform. Then request warehouse
+                        intake for the products you select.
+                      </div>
+                      <!--<div class="uk-margin">
+                                            <a class="uk-margin" href="#">بیشتر بخوانید</a>
+                                        </div>-->
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 30px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="images/services/service-02.svg" width="160"
+                        height="100" style="
+                            width: 165px;
+                            top: -40px;
+                            right: calc(50% - 65px);
+                          " />
+                      <img uk-img data-src="images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Send Goods to EFA’s Fulfillment Center
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        Our specialists review your intake request promptly.
+                        Once approved, you can send your goods to EFA’s
+                        fulfillment center.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 30px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="images/services/service-03.svg" width="160"
+                        height="100" style="
+                            width: 130px;
+                            top: -60px;
+                            right: calc(50% - 55px);
+                          " />
+                      <img uk-img data-src="images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Goods Intake & Quality Control
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        Incoming goods are checked for quantity and accuracy.
+                        Approved items are transferred to the storage area.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 10px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="images/services/service-04.svg" width="160"
+                        height="100" style="
+                            width: 120px;
+                            top: -75px;
+                            right: calc(50% - 60px);
+                          " />
+                      <img uk-img data-src="images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Shared Temporary Storage
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        Storage space is allocated according to your needs,
+                        and products are organized to minimize fulfillment
+                        errors.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 10px; padding-top: 80px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="images/services/service-05.svg" width="160"
+                        height="100" style="
+                            width: 130px;
+                            top: -40px;
+                            right: calc(50% - 60px);
+                          " />
+                      <img uk-img data-src="images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Create an Order on the Fulfillment Platform
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        When a customer purchases your product, the order
+                        details are automatically sent from your website to
+                        the online fulfillment platform.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 10px; padding-top: 80px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="images/services/service-06.svg" width="160"
+                        height="100" style="
+                            width: 100px;
+                            top: -30px;
+                            right: calc(50% - 52px);
+                          " />
+                      <img uk-img data-src="images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Order Preparation & Packaging
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        Your orders are accurately picked from storage as
+                        quickly as possible and packed in the appropriate
+                        packaging.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 10px; padding-top: 80px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="images/services/service-07.svg" width="160"
+                        height="100" style="
+                            width: 135px;
+                            top: -40px;
+                            right: calc(50% - 55px);
+                          " />
+                      <img uk-img data-src="images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Assign a Carrier & Dispatch
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        EFA’s distribution network selects a carrier based on
+                        the destination. Every order receives a unique barcode
+                        for control and tracking.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-body uk-card-xsmall uk-margin uk-width-large uk-margin-auto uk-text-center"
+                    style="padding-bottom: 10px; padding-top: 80px">
+                    <div class="uk-position-relative">
+                      <img class="uk-position-absolute" uk-img data-src="images/services/service-08.svg" width="160"
+                        height="100" style="
+                            width: 110px;
+                            top: -54px;
+                            right: calc(50% - 53px);
+                          " />
+                      <img uk-img data-src="images/services/service-back.svg" width="160" height="100" />
+                    </div>
+                    <div class="uk-position-relative">
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Deliver to the Customer & Collect COD
+                      </div>
+                      <div class="uk-text-justify uk-text-last-center" style="
+                            font-size: 12px;
+                            color: #0f2363;
+                            line-height: 2.2;
+                          ">
+                        Orders reach customers as quickly as possible. Where
+                        available, customers can pay upon delivery.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="uk-margin-top uk-container uk-padding-remove-top">
+                <div class="uk-flex-auto uk-width-1-1@m uk-text-center">
+                  <a href="#" class="uk-button uk-button-default">View the Full Fulfillment Process</a>
+                </div>
+              </div>
+              <div class="background">
+                <div class="bubble-colored">
+                  <div class="right" uk-parallax="y:0,100,200"></div>
+                  <div class="left" uk-parallax="y:200,100,0"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="uk-section-default">
+        <div class="uk-section uk-section-small tm-padding-remove-media">
+          <div class="uk-width-1-1">
+            <div class="uk-container">
+              <div class="uk-container">
+                <div uk-grid>
+                  <div class="uk-flex-auto uk-width-1-1@m">
+                    <h3 class="uk-h2 uk-width-xxlarge uk-margin-auto uk-text-center uk-text-bold">
+                      EFA Packages
+                    </h3>
+                    <div class="uk-margin-top uk-width-large uk-margin-auto uk-text-center"
+                      style="line-height: 2.5; font-size: 13px">
+                      Choose the EFA fulfillment package that best fits your
+                      business needs.
+                    </div>
+                    <div class="uk-divider-small uk-text-center"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="packages uk-child-width-expand@m uk-grid-medium uk-grid-match"
+                uk-height-match="target: .uk-position-relative .uk-list" style="margin-top: 60px" uk-grid>
+                <div>
+                  <div
+                    class="uk-card uk-card-secondary uk-card-hover uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                      <div></div>
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="transform: translateY(-95px)">
+                      <img uk-img data-src="images/packages/home-package-03.svg" width="170" height="100"
+                        style="margin-top: 30px" />
+                    </div>
+                    <div class="uk-position-relative uk-text-center" style="margin-top: 120px">
+                      <div class="uk-h4 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Safa Package
+                      </div>
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Available Services
+                      </div>
+                      <div style="font-size: 12px; line-height: 2.2">
+                        <ul class="uk-list uk-list-divider">
+                          <li>Processing & Consolidation</li>
+                          <li>Packaging</li>
+                          <li>Shipping</li>
+                        </ul>
+                      </div>
+                      <div class="uk-margin-medium uk-margin-remove-bottom uk-text-center">
+                        <a href="#" class="uk-button uk-button-primary">Learn More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-secondary uk-card-hover uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                      <div></div>
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="transform: translateY(-80px)">
+                      <img uk-img data-src="images/packages/home-package-02.svg" width="170" height="100"
+                        style="margin-top: 20px" />
+                    </div>
+                    <div class="uk-position-relative uk-text-center" style="margin-top: 120px">
+                      <div class="uk-h4 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Panah Package
+                      </div>
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Available Services
+                      </div>
+                      <div style="font-size: 12px; line-height: 2.2">
+                        <ul class="uk-list uk-list-divider">
+                          <li>Temporary Storage</li>
+                          <li>Processing & Consolidation</li>
+                          <li>Shipping</li>
+                        </ul>
+                      </div>
+                      <div class="uk-margin-medium uk-margin-remove-bottom uk-text-center">
+                        <a href="#" class="uk-button uk-button-primary">Learn More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="uk-card uk-card-secondary uk-card-hover uk-card-body uk-margin uk-width-large uk-margin-auto uk-text-right@m uk-text-center">
+                    <div class="uk-position-cover background">
+                      <div></div>
+                      <div></div>
+                      <div></div>
+                    </div>
+                    <div class="uk-position-cover uk-text-center" style="transform: translateY(-45px)">
+                      <img uk-img data-src="images/packages/home-package-01.svg" width="170" height="100" />
+                    </div>
+                    <div class="uk-position-relative uk-text-center" style="margin-top: 120px">
+                      <div class="uk-h4 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Refah Package
+                      </div>
+                      <div class="uk-h5 uk-margin-top uk-text-bold" style="line-height: 2">
+                        Available Services
+                      </div>
+                      <div style="font-size: 12px; line-height: 2.2">
+                        <ul class="uk-list uk-list-divider">
+                          <li>Temporary Storage</li>
+                          <li>Processing & Consolidation</li>
+                          <li>Packaging</li>
+                          <li>Shipping</li>
+                        </ul>
+                      </div>
+                      <div class="uk-margin-medium uk-margin-remove-bottom uk-text-center">
+                        <a href="#" class="uk-button uk-button-primary">Learn More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="uk-section-default" style="padding-bottom: 210px">
+        <div class="tm-partners uk-container uk-container-small">
+          <div class="uk-margin-medium-top-2">
+            <div uk-grid>
+              <div class="uk-flex-auto uk-width-1-1@m">
+                <h1 class="uk-h2 uk-width-xxlarge uk-margin-auto uk-text-center uk-text-bold">
+                  Customers & Business Partners
+                </h1>
+                <div class="uk-divider-small uk-text-center"></div>
+              </div>
+            </div>
+          </div>
+          <div class="uk-margin" uk-grid>
+            <div class="uk-flex-auto uk-width-1-1@m">
+              <div class="uk-text-right">
+                <div class="uk-position-relative" uk-slider="sets: true" style="overflow: visible">
+                  <ul
+                    class="uk-slider-items uk-child-width-1-2 uk-child-width-1-3@s uk-child-width-1-5@m uk-flex-middle uk-text-center"
+                    style="overflow: visible">
+                    <li>
+                      <a href="https://tipaxco.com" target="_blank">
+                        <img data-src="images/brands/tipax.svg" width="150" height="100"
+                          uk-img="target: !.uk-slideshow-items" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="https://tinextco.com" target="_blank">
+                        <img data-src="images/brands/tinext.svg" uk-img width="150" height="100"
+                          uk-img="target: !.uk-slideshow-items" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="https://www.postaval.ir" target="_blank">
+                        <img data-src="images/brands/postaval.svg" uk-img width="150" height="100"
+                          uk-img="target: !.uk-slideshow-items" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="https://tipaxco.com" target="_blank">
+                        <img data-src="images/brands/tihub.svg" uk-img width="150" height="100"
+                          uk-img="target: !.uk-slideshow-items" />
+                      </a>
+                    </li>
+                    <li>
+                      <a href="http://ttac.ir" target="_blank">
+                        <img data-src="images/brands/titec.svg" uk-img width="130" height="100"
+                          uk-img="target: !.uk-slideshow-items" />
+                      </a>
+                    </li>
+                  </ul>
+                  <ul class="uk-slider-nav tm-dotnav uk-flex-center uk-hidden@m" style="margin-top: 40px"></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="tm-bottom-b" class="uk-section-default uk-light" style="margin-top: 60px">
+        <div class="uk-section tm-section-footer uk-padding-remove-bottom bgpsx" style="padding-top: 30px">
+          <div class="uk-width-1-1 uk-position-relative" style="z-index: 2" uk-parallax="y:0,-100;viewport:1.2"
+            uk-height-viewport="offset-top: true;offset-bottom:25;media:@m">
+            <div class="uk-container uk-container-small">
+              <div class="uk-grid-margin uk-grid-small uk-flex uk-flex-center" uk-grid>
+                <div class="uk-grid-match uk-grid-medium" style="position: relative; top: -200px" uk-grid>
+                  <div class="uk-width-xxxlarge@m">
+                    <div class="tm-card-contact uk-card uk-card-primary uk-card-large" style="border-radius: 8px">
+                      <div class="uk-card-body uk-margin-remove-first-child" style="padding-bottom: 28px">
+                        <div class="uk-flex uk-flex-middle uk-grid-item-match" uk-grid>
+                          <div class="uk-width-expand@m uk-text-center uk-text-right@s">
+                            <div class="tm-person uk-position-absolute uk-position-center-left uk-position-medium">
+                              <img uk-img data-src="images/adviser.svg" width="200" height="100" />
+                            </div>
+                            <div class="">
+                              <div class="tm-scrollspy uk-flex-middle" uk-grid>
+                                <h3 class="uk-h2 uk-width-auto@m">
+                                  Contact Us
+                                </h3>
+                                <div class="uk-width-expand@m uk-margin-small-left" style="line-height: 2">
+                                  Please use the form below to send us your
+                                  comments and suggestions.
+                                </div>
+                              </div>
+                              <form class="tm-scrollspy" method="POST" id="contactForm" action="sendmail.php">
+                                <div class="uk-margin-top uk-position-relative uk-grid-small uk-child-width-1-2@s"
+                                  uk-grid>
+                                  <div>
+                                    <input class="uk-input tm-input" type="email" name="email"
+                                      placeholder="Email / Mobile" required />
+                                  </div>
+                                  <div>
+                                    <input class="uk-input tm-input" type="text" name="name" placeholder="Full Name"
+                                      required />
+                                  </div>
+                                </div>
+                                <div class="uk-margin-top">
+                                  <textarea class="tm-input uk-input" name="message"
+                                    placeholder="Write your message here..." required></textarea>
+                                </div>
+                                <div class="uk-text-center" style="margin-top: 25px">
+                                  <button name="send" type="submit" class="s-button uk-button">
+                                    <span>Shipping</span>
+                                    <svg viewBox="0 0 15 13">
+                                      <polyline points="2 6.5 6 10.5 13 2.5"></polyline>
+                                    </svg>
+                                  </button>
+                                </div>
+                              </form>
+                            </div>
+                          </div>
+                          <div class="uk-width-1-3@m" style="width: 195px"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="uk-container uk-position-relative uk-padding-remove" style="top: -120px">
+              <div class="uk-grid-large uk-grid-margin-large" uk-grid>
+                <div class="uk-width-medium@m uk-text-center uk-text-right@m">
+                  <div class="uk-margin tm-scrollspy-t">
+                    <a href="#">
+                      <img uk-img data-src="images/efa-logo.svg" width="100" />
+                    </a>
+                  </div>
+                  <div class="uk-width-large uk-margin-small-bottom tm-scrollspy-t" style="margin-top: 25px">
+                    <a href="#" class="uk-link-text">
+                      <span uk-icon="icon: mail" class="uk-margin-small-left"></span>
+                      <span>info@efaservice.com</span>
+                    </a>
+                  </div>
+                  <div class="uk-width-large uk-margin-small-bottom tm-scrollspy-t">
+                    <a href="#" class="uk-link-text">
+                      <span uk-icon="icon: world" class="uk-margin-small-left"></span>
+                      <span>www.efaservice.com</span>
+                    </a>
+                  </div>
+                  <div class="uk-width-large">
+                    <div class="uk-flex-middle uk-flex-center uk-flex-right@s uk-grid-collapse" uk-grid>
+                      <div class="uk-width-auto">
+                        <span uk-icon="icon: receiver" class="uk-margin-small-left"></span>
+                      </div>
+                      <div class="uk-width-auto tm-scrollspy" style="direction: ltr">
+                        <div>
+                          <a class="uk-link-text" href="tel:02144522489">021- 44 52 24 89</a>
+                        </div>
+                        <div>
+                          <a class="uk-link-text" href="tel:02144523257">021- 44 52 32 57</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="uk-width-expand@m">
+                  <div class="uk-margin uk-text-right">
+                    <div
+                      class="uk-child-width-1-1 uk-child-width-1-2@s uk-child-width-1-4@m uk-grid-match uk-grid-medium uk-text-center uk-text-right@m"
+                      uk-grid>
+                      <div>
+                        <div class="uk-panel uk-margin-remove-first-child">
+                          <h3 class="uk-h5 uk-margin-top tm-scrollspy-o">
+                            Documentation & Guides
+                          </h3>
+                          <div class="uk-panel" style="margin: 25px 0 0">
+                            <ul class="uk-list tm-scrollspy">
+                              <li>
+                                <a class="uk-link-text" href="#">Support</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">Guides & API List</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">Frequently Asked Questions</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">Supported Couriers</a>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="uk-panel uk-margin-remove-first-child">
+                          <h3 class="uk-h5 uk-margin-top tm-scrollspy-o">
+                            Company
+                          </h3>
+                          <div class="uk-panel" style="margin: 25px 0 0">
+                            <ul class="uk-list tm-scrollspy">
+                              <li>
+                                <a class="uk-link-text" href="about-us.html">About Us</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">Careers</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="contact-us.html">Contact Us</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">Terms of Service</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">Privacy Policy</a>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="uk-panel uk-margin-remove-first-child">
+                          <h3 class="uk-h5 uk-margin-top tm-scrollspy-o">
+                            Related Links
+                          </h3>
+                          <div class="uk-panel" style="margin: 25px 0 0">
+                            <ul class="uk-list tm-scrollspy">
+                              <li>
+                                <a class="uk-link-text" href="#">Blog</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">Catalogue</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">Teaser</a>
+                              </li>
+                              <li>
+                                <a class="uk-link-text" href="#">Fakher Holding</a>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="uk-panel uk-margin-remove-first-child">
+                          <h3 class="uk-h5 uk-margin-top tm-scrollspy-o">
+                            Social Media
+                          </h3>
+                          <div class="uk-panel" style="margin: 25px 0 0">
+                            <ul class="uk-list tm-scrollspy">
+                              <li>
+                                <a href="https://www.linkedin.com/company/efaservice" target="_blank">
+                                  <span class="uk-icon-button uk-margin-small-left" uk-icon="icon:linkedin;ratio:0.6"
+                                    style="color: #0077b5"></span>
+                                  <span>LinkedIn</span>
+                                </a>
+                              </li>
+                              <li>
+                                <a href="https://www.instagram.com/efa_service" target="_blank">
+                                  <span class="uk-icon-button uk-margin-small-left" uk-icon="icon:instagram;ratio:0.6"
+                                    style="color: #e4405f"></span>
+                                  <span>Instagram</span>
+                                </a>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="uk-container uk-position-absolute uk-position-bottom uk-position-medium">
+              <div class="uk-flex uk-flex-middle" uk-grid>
+                <div class="uk-width-expand@s">
+                  <div class="uk-margin uk-text-center uk-text-muted" style="direction: ltr">
+                    <div class="uk-child-width-1-1 uk-grid-collapse" uk-grid>
+                      <div class="uk-margin-small-top">
+                        © 2019
+                        <a href="http://efaservice.com">efaService.com</a>,
+                        All Rights Reserved.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="background uk-position-cover uk-background-norepeat uk-background-contain uk-background-top-center">
+            <div class="bubble-white">
+              <div class="top-left"></div>
+              <div class="bottom-right"></div>
+              <div class="center-bottom"></div>
+            </div>
+            <div class="bubble-colored">
+              <div class="top-left"></div>
+              <div class="bottom-left"></div>
+              <div class="bottom-right"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/theme.js"></script>
+  <script>
+    $("#trackingForm").on("submit", function (event) {
+      event.preventDefault();
+      var formData = $(this).serialize();
+      document.querySelectorAll(".s-button").forEach((button) => {
+        button.classList.add("processing");
+      });
+      $.ajax({
+        type: "POST",
+        url: "http://jet.tipax.ir:100/core/connect/token",
+        dataType: "json",
+        data: {
+          ClientName: "Tipax-APIUser",
+          ClientId: "Tipax-APIUser",
+          Secret: "TipaxApi",
+          UserName: "efa",
+          Password: "efa8528",
+          Scope: "openid",
+        },
+        success: function (response) {
+          console.log(response);
+        },
+        error: function (xhr, status, error) {
+          console.log(status);
+        },
+      });
+    });
+    /* $.ajax({
+      url: 'http://jet.tipax.ir:100/core/connect/token',
+      type: "POST", /!* or type:"GET" or type:"PUT" *!/
+      dataType: "json",
+      success: function (result) {
+          console.log(result);
+      },
+      error: function () {
+          console.log("error");
+      }
+  }) */
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" vocab="http://schema.org/" class="prpro">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="images/efa-logo-empty.png">
+    <link rel="apple-touch-icon-precomposed" href="images/apple-touch-icon.png">
+    <meta charset="utf-8">
+    <meta name="author" content="Pr Pro">
+    <meta name="generator" content="EFA">
+    <title>EFA</title>
+    <link href="css/theme.css" rel="stylesheet">
+    <script src="js/assets/jquery/jquery.min.js"></script>
+    <script src="js/assets/gsap.min.js"></script>
+    <script src="js/uikit.js"></script>
+    <script src="js/uikit-icons-efa.min.js"></script>
+</head>
+<body>
+<div class="tm-loader uk-flex uk-flex-center uk-flex-middle" style="z-index: 20;">
+    <div class="loader-1 center"><span></span></div>
+    <img uk-img data-src="images/logo-anime-empty.svg" width="150">
+</div>
+<div class="tm-page">
+    <div class="tm-header-mobile uk-hidden@m">
+        <div class="uk-navbar-container">
+            <div uk-navbar style="position: relative;z-index: 9999;">
+                <div class="uk-navbar-left">
+                    <a class="uk-navbar-toggle" href="#tm-mobile" uk-toggle>
+                        <div uk-navbar-toggle-icon></div>
+                    </a>
+                </div>
+                <div class="uk-navbar-center">
+                    <a class="uk-navbar-item uk-logo" href="#">
+                        <img alt="EFA" uk-img data-src="images/efa-logo-empty.svg" width="30">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div id="tm-mobile" uk-offcanvas mode="push" overlay>
+            <div class="uk-offcanvas-bar">
+                <div class="background uk-position-cover uk-background-norepeat uk-background-contain uk-background-top-center uk-overflow-hidden">
+                    <div class="bubble-white">
+                        <div class="one"></div>
+                        <div class="two"></div>
+                    </div>
+                </div>
+                <button class="uk-offcanvas-close" type="button" uk-close></button>
+                <div class="uk-child-width-1-1" uk-grid>
+                    <div>
+                        <div class="uk-panel">
+                            <ul class="uk-nav uk-nav-default">
+                                <li class="">
+                                    <a href="index.html">Home</a>
+                                </li>
+                                <li>
+                                    <a href="#tm-top-c" uk-scroll="offset:-200">Services</a>
+                                    <ul class="uk-nav-sub">
+                                        <li><a href="#">Temporary Storage</a></li>
+                                        <li><a href="#">Order Processing & Packaging</a></li>
+                                        <li><a href="#">Distribution & Shipping Management</a></li>
+                                    </ul>
+                                </li>
+                                <li class="uk-parent">
+                                    <a href="about-us.html">About Us</a>
+                                </li>
+                                <li>
+                                    <a href="contact-us.html">Contact Us</a>
+                                </li>
+                                <li class="uk-active">
+                                    <a href="blog.html">Blog</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="uk-grid-margin">
+                        <div class="uk-panel">
+                            <div class="uk-panel">
+                                <ul class="uk-grid-medium" uk-grid>
+                                    <li><a href="#" uk-icon="icon: facebook; ratio: 0.8"></a></li>
+                                    <li><a href="#" uk-icon="icon: instagram; ratio: 0.8"></a></li>
+                                    <li><a href="#" uk-icon="icon: pinterest; ratio: 0.8"></a></li>
+                                    <li><a href="#" uk-icon="icon: youtube; ratio: 0.8"></a></li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="home" class="tm-header uk-visible@m uk-position-z-index" uk-header>
+        <div>
+            <div class="uk-navbar-container">
+                <div class="uk-container">
+                    <nav class="uk-navbar" uk-navbar='{"align":"right","boundary":"!.uk-navbar-container"}'>
+                        <div class="uk-navbar-right">
+                            <a href="#" class="uk-navbar-item uk-logo uk-flex-top">
+                                <img alt="EFA" src="images/logo-inverse.svg" width="238">
+                                <img class="uk-logo-inverse" alt="EFA" src="images/logo.svg" width="238">
+                            </a>
+                        </div>
+                        <div class="uk-navbar-left">
+                            <ul class="uk-navbar-nav">
+                                <li class="">
+                                    <a href="index.html">Home</a>
+                                </li>
+                                <li class="uk-parent">
+                                    <a href="index.html#tm-top-c">Services</a>
+                                    <div class="uk-navbar-dropdown" style="width: 230px;">
+                                        <ul class="uk-nav uk-navbar-dropdown-nav">
+                                            <li><a href="#">Temporary Storage</a></li>
+                                            <li><a href="#">Order Processing & Packaging</a></li>
+                                            <li><a href="#">Distribution & Shipping Management</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="uk-parent">
+                                    <a href="about-us.html">About Us</a>
+                                </li>
+                                <li>
+                                    <a href="contact-us.html">Contact Us</a>
+                                </li>
+                                <li class="uk-active">
+                                    <a href="blog.html">Blog</a>
+                                </li>
+                            <li class="pr-language-switch"><a href="fa/blog.html" lang="fa" title="Switch to Persian">فا</a></li></ul>
+                            <div class="uk-navbar-item" style="padding-right: 0;">
+                                <a href="#" class="uk-button uk-button-small uk-button-primary">Log in to the Platform</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="uk-section-default">
+        <div class="uk-section uk-padding-remove-bottom">
+            <div class="uk-container">
+                <div class="uk-grid-large uk-grid-margin-large" uk-grid>
+                    <div class="uk-grid-item-match uk-flex-auto uk-width-1-1@m">
+                    <div class="uk-tile-default uk-tile">
+                        <h1 class="uk-h2 uk-text-bold uk-text-center">To stay up to date with the latest news<br>Follow us on social media</h1>
+                        <div class="uk-margin uk-text-center">
+                            <div class="uk-child-width-auto uk-grid-small uk-flex-center" uk-grid>
+                                <div>
+                                    <a class="uk-icon-button uk-icon large" target="_blank" href="https://twitter.com/" uk-icon="icon: linkedin"></a>
+                                </div>
+                                <div>
+                                    <a class="uk-icon-button uk-icon large" target="_blank" href="https://www.facebook.com/" uk-icon="icon:instagram;"></a>
+                                </div>
+                                <div>
+                                    <a class="uk-icon-button uk-icon large" target="_blank" href="https://github.com/" uk-icon="icon: twitter;"></a>
+                                </div>
+                                <div>
+                                    <a class="uk-icon-button uk-icon large" target="_blank" href="https://github.com/" uk-icon="icon: facebook;"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="tm-main" class="tm-main uk-section-small uk-section-default" style="margin-bottom: 250px;">
+        <div class="uk-container uk-container-large">
+            <div uk-grid class="uk-child-width-1-2@m uk-grid-large">
+                <div>
+                    <article class="uk-article" data-permalink="#" typeof="Article">
+                        <meta property="name" content="<a href='#' class='uk-link-reset'>Learn to manage your time better</a>">
+                        <meta property="author" typeof="Person" content="Super User">
+                        <meta property="dateModified" content="2018-08-30T15:00:00+00:00">
+                        <meta property="datePublished" content="2018-08-30T15:00:00+00:00">
+                        <meta class="uk-margin-remove-adjacent" property="articleSection" content="Blog">
+                        <div class="uk-text-center uk-margin-top" property="image" typeof="ImageObject">
+                            <meta property="url" content="images/uploads/blog-09.jpg">
+                            <a href="#">
+                                <img uk-img data-src="images/uploads/blog-09.webp" data-width="900" data-height="450">
+                            </a>
+                        </div>
+                        <h2 property="headline" class="uk-margin-medium-top uk-margin-remove-bottom">
+                            <a href="#" class="uk-link-reset uk-h3">How to Join the Supply Chain</a>
+                        </h2>
+                        <p class="uk-margin-small-top uk-margin-remove-bottom uk-article-meta">
+                            Written by Haji Ali on <time datetime="2018-08-30T15:00:00+00:00"> 2 Bahman 1398</time>. Published in <a href="#">Blog</a>
+                        </p>
+                        <div class="uk-margin-medium-top uk-h6" property="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. This sample text is used as placeholder content in the article preview.</div>
+                        <p class="uk-margin-medium">
+                            <a class="uk-button uk-button-primary" href="#">Read More</a>
+                        </p>
+                    </article>
+                </div>
+                <div>
+                    <article class="uk-article" data-permalink="#" typeof="Article">
+                        <meta property="name" content="<a href='#' class='uk-link-reset'>Learn to manage your time better</a>">
+                        <meta property="author" typeof="Person" content="Super User">
+                        <meta property="dateModified" content="2018-08-30T15:00:00+00:00">
+                        <meta property="datePublished" content="2018-08-30T15:00:00+00:00">
+                        <meta class="uk-margin-remove-adjacent" property="articleSection" content="Blog">
+                        <div class="uk-text-center uk-margin-top" property="image" typeof="ImageObject">
+                            <meta property="url" content="images/uploads/blog-09.jpg">
+                            <a href="#">
+                                <img uk-img data-src="images/uploads/blog-08.webp" data-width="900" data-height="450">
+                            </a>
+                        </div>
+                        <h2 property="headline" class="uk-margin-medium-top uk-margin-remove-bottom">
+                            <a href="#" class="uk-link-reset uk-h3">How to Join the Supply Chain</a>
+                        </h2>
+                        <p class="uk-margin-small-top uk-margin-remove-bottom uk-article-meta">
+                            Written by Haji Ali on <time datetime="2018-08-30T15:00:00+00:00"> 2 Bahman 1398</time>. Published in <a href="#">Blog</a>
+                        </p>
+                        <div class="uk-margin-medium-top uk-h6" property="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. This sample text is used as placeholder content in the article preview.</div>
+                        <p class="uk-margin-medium">
+                            <a class="uk-button uk-button-primary" href="#">Read More</a>
+                        </p>
+                    </article>
+                </div>
+                <div>
+                    <article class="uk-article" data-permalink="#" typeof="Article">
+                        <meta property="name" content="<a href='#' class='uk-link-reset'>Learn to manage your time better</a>">
+                        <meta property="author" typeof="Person" content="Super User">
+                        <meta property="dateModified" content="2018-08-30T15:00:00+00:00">
+                        <meta property="datePublished" content="2018-08-30T15:00:00+00:00">
+                        <meta class="uk-margin-remove-adjacent" property="articleSection" content="Blog">
+                        <div class="uk-text-center uk-margin-top" property="image" typeof="ImageObject">
+                            <meta property="url" content="images/uploads/blog-09.jpg">
+                            <a href="#">
+                                <img uk-img data-src="images/uploads/blog-09.webp" data-width="900" data-height="450">
+                            </a>
+                        </div>
+                        <h2 property="headline" class="uk-margin-medium-top uk-margin-remove-bottom">
+                            <a href="#" class="uk-link-reset uk-h3">How to Join the Supply Chain</a>
+                        </h2>
+                        <p class="uk-margin-small-top uk-margin-remove-bottom uk-article-meta">
+                            Written by Haji Ali on <time datetime="2018-08-30T15:00:00+00:00"> 2 Bahman 1398</time>. Published in <a href="#">Blog</a>
+                        </p>
+                        <div class="uk-margin-medium-top uk-h6" property="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. This sample text is used as placeholder content in the article preview.</div>
+                        <p class="uk-margin-medium">
+                            <a class="uk-button uk-button-primary" href="#">Read More</a>
+                        </p>
+                    </article>
+                </div>
+                <div>
+                    <article class="uk-article" data-permalink="#" typeof="Article">
+                        <meta property="name" content="<a href='#' class='uk-link-reset'>Learn to manage your time better</a>">
+                        <meta property="author" typeof="Person" content="Super User">
+                        <meta property="dateModified" content="2018-08-30T15:00:00+00:00">
+                        <meta property="datePublished" content="2018-08-30T15:00:00+00:00">
+                        <meta class="uk-margin-remove-adjacent" property="articleSection" content="Blog">
+                        <div class="uk-text-center uk-margin-top" property="image" typeof="ImageObject">
+                            <meta property="url" content="images/uploads/blog-09.jpg">
+                            <a href="#">
+                                <img uk-img data-src="images/uploads/blog-09.webp" data-width="900" data-height="450">
+                            </a>
+                        </div>
+                        <h2 property="headline" class="uk-margin-medium-top uk-margin-remove-bottom">
+                            <a href="#" class="uk-link-reset uk-h3">How to Join the Supply Chain</a>
+                        </h2>
+                        <p class="uk-margin-small-top uk-margin-remove-bottom uk-article-meta">
+                            Written by Haji Ali on <time datetime="2018-08-30T15:00:00+00:00"> 2 Bahman 1398</time>. Published in <a href="#">Blog</a>
+                        </p>
+                        <div class="uk-margin-medium-top uk-h6" property="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. This sample text is used as placeholder content in the article preview.</div>
+                        <p class="uk-margin-medium">
+                            <a class="uk-button uk-button-primary" href="#">Read More</a>
+                        </p>
+                    </article>
+                </div>
+                <div>
+                    <article class="uk-article" data-permalink="#" typeof="Article">
+                        <meta property="name" content="<a href='#' class='uk-link-reset'>Learn to manage your time better</a>">
+                        <meta property="author" typeof="Person" content="Super User">
+                        <meta property="dateModified" content="2018-08-30T15:00:00+00:00">
+                        <meta property="datePublished" content="2018-08-30T15:00:00+00:00">
+                        <meta class="uk-margin-remove-adjacent" property="articleSection" content="Blog">
+                        <div class="uk-text-center uk-margin-top" property="image" typeof="ImageObject">
+                            <meta property="url" content="images/uploads/blog-09.jpg">
+                            <a href="#">
+                                <img uk-img data-src="images/uploads/blog-09.webp" data-width="900" data-height="450">
+                            </a>
+                        </div>
+                        <h2 property="headline" class="uk-margin-medium-top uk-margin-remove-bottom">
+                            <a href="#" class="uk-link-reset uk-h3">How to Join the Supply Chain</a>
+                        </h2>
+                        <p class="uk-margin-small-top uk-margin-remove-bottom uk-article-meta">
+                            Written by Haji Ali on <time datetime="2018-08-30T15:00:00+00:00"> 2 Bahman 1398</time>. Published in <a href="#">Blog</a>
+                        </p>
+                        <div class="uk-margin-medium-top uk-h6" property="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. This sample text is used as placeholder content in the article preview.</div>
+                        <p class="uk-margin-medium">
+                            <a class="uk-button uk-button-primary" href="#">Read More</a>
+                        </p>
+                    </article>
+                </div>
+                <div>
+                    <article class="uk-article" data-permalink="#" typeof="Article">
+                        <meta property="name" content="<a href='#' class='uk-link-reset'>Learn to manage your time better</a>">
+                        <meta property="author" typeof="Person" content="Super User">
+                        <meta property="dateModified" content="2018-08-30T15:00:00+00:00">
+                        <meta property="datePublished" content="2018-08-30T15:00:00+00:00">
+                        <meta class="uk-margin-remove-adjacent" property="articleSection" content="Blog">
+                        <div class="uk-text-center uk-margin-top" property="image" typeof="ImageObject">
+                            <meta property="url" content="images/uploads/blog-09.jpg">
+                            <a href="#">
+                                <img uk-img data-src="images/uploads/blog-09.webp" data-width="900" data-height="450">
+                            </a>
+                        </div>
+                        <h2 property="headline" class="uk-margin-medium-top uk-margin-remove-bottom">
+                            <a href="#" class="uk-link-reset uk-h3">How to Join the Supply Chain</a>
+                        </h2>
+                        <p class="uk-margin-small-top uk-margin-remove-bottom uk-article-meta">
+                            Written by Haji Ali on <time datetime="2018-08-30T15:00:00+00:00"> 2 Bahman 1398</time>. Published in <a href="#">Blog</a>
+                        </p>
+                        <div class="uk-margin-medium-top uk-h6" property="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. This sample text is used as placeholder content in the article preview.</div>
+                        <p class="uk-margin-medium">
+                            <a class="uk-button uk-button-primary" href="#">Read More</a>
+                        </p>
+                    </article>
+                </div>
+                <div>
+                    <article class="uk-article" data-permalink="#" typeof="Article">
+                        <meta property="name" content="<a href='#' class='uk-link-reset'>Learn to manage your time better</a>">
+                        <meta property="author" typeof="Person" content="Super User">
+                        <meta property="dateModified" content="2018-08-30T15:00:00+00:00">
+                        <meta property="datePublished" content="2018-08-30T15:00:00+00:00">
+                        <meta class="uk-margin-remove-adjacent" property="articleSection" content="Blog">
+                        <div class="uk-text-center uk-margin-top" property="image" typeof="ImageObject">
+                            <meta property="url" content="images/uploads/blog-09.jpg">
+                            <a href="#">
+                                <img uk-img data-src="images/uploads/blog-09.webp" data-width="900" data-height="450">
+                            </a>
+                        </div>
+                        <h2 property="headline" class="uk-margin-medium-top uk-margin-remove-bottom">
+                            <a href="#" class="uk-link-reset uk-h3">How to Join the Supply Chain</a>
+                        </h2>
+                        <p class="uk-margin-small-top uk-margin-remove-bottom uk-article-meta">
+                            Written by Haji Ali on <time datetime="2018-08-30T15:00:00+00:00"> 2 Bahman 1398</time>. Published in <a href="#">Blog</a>
+                        </p>
+                        <div class="uk-margin-medium-top uk-h6" property="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. This sample text is used as placeholder content in the article preview.</div>
+                        <p class="uk-margin-medium">
+                            <a class="uk-button uk-button-primary" href="#">Read More</a>
+                        </p>
+                    </article>
+                </div>
+                <div>
+                    <article class="uk-article" data-permalink="#" typeof="Article">
+                        <meta property="name" content="<a href='#' class='uk-link-reset'>Learn to manage your time better</a>">
+                        <meta property="author" typeof="Person" content="Super User">
+                        <meta property="dateModified" content="2018-08-30T15:00:00+00:00">
+                        <meta property="datePublished" content="2018-08-30T15:00:00+00:00">
+                        <meta class="uk-margin-remove-adjacent" property="articleSection" content="Blog">
+                        <div class="uk-text-center uk-margin-top" property="image" typeof="ImageObject">
+                            <meta property="url" content="images/uploads/blog-09.jpg">
+                            <a href="#">
+                                <img uk-img data-src="images/uploads/blog-09.webp" data-width="900" data-height="450">
+                            </a>
+                        </div>
+                        <h2 property="headline" class="uk-margin-medium-top uk-margin-remove-bottom">
+                            <a href="#" class="uk-link-reset uk-h3">How to Join the Supply Chain</a>
+                        </h2>
+                        <p class="uk-margin-small-top uk-margin-remove-bottom uk-article-meta">
+                            Written by Haji Ali on <time datetime="2018-08-30T15:00:00+00:00"> 2 Bahman 1398</time>. Published in <a href="#">Blog</a>
+                        </p>
+                        <div class="uk-margin-medium-top uk-h6" property="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. This sample text is used as placeholder content in the article preview.</div>
+                        <p class="uk-margin-medium">
+                            <a class="uk-button uk-button-primary" href="#">Read More</a>
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="tm-bottom-b" class="uk-section-default uk-light" style="margin-top: 60px;">
+        <div class="uk-section tm-section-footer uk-padding-remove-bottom bgpsx" style="padding-top: 30px;">
+            <div class="uk-width-1-1 uk-position-relative" style="z-index: 2;" uk-parallax="y:0,-100;viewport:1.2" uk-height-viewport="offset-top: true;offset-bottom:25;media:@m">
+                <div class="uk-container uk-container-small">
+                    <div class="uk-grid-margin uk-grid-small uk-flex uk-flex-center" uk-grid>
+                        <div class="uk-grid-match uk-grid-medium" style="position: relative;top: -200px;" uk-grid>
+                            <div class="uk-width-xxxlarge@m">
+                                <div class="tm-card-contact uk-card uk-card-primary uk-card-large" style="border-radius: 8px;">
+                                    <div class="uk-card-body uk-margin-remove-first-child" style="padding-bottom: 28px;">
+                                        <div class="uk-flex uk-flex-middle uk-grid-item-match" uk-grid>
+                                            <div class="uk-width-expand@m uk-text-center uk-text-right@s">
+                                                <div class="tm-person uk-position-absolute uk-position-center-left uk-position-medium">
+                                                    <img uk-img data-src="images/adviser.svg" width="200" height="100">
+                                                </div>
+                                                <div class="">
+                                                    <div class="tm-scrollspy uk-flex-middle" uk-grid>
+                                                        <h3 class="uk-h2 uk-width-auto@m">Contact Us</h3>
+                                                        <div class="uk-width-expand@m uk-margin-small-left" style="line-height: 2;">Please use the form below to send us your comments and suggestions.</div>
+                                                    </div>
+                                                    <form class="tm-scrollspy" method="POST" id="contactForm" action="sendmail.php">
+                                                        <div class="uk-margin-top uk-position-relative uk-grid-small uk-child-width-1-2@s" uk-grid>
+                                                            <div>
+                                                                <input class="uk-input tm-input" type="email" name="email" placeholder="Email / Mobile" required>
+                                                            </div>
+                                                            <div>
+                                                                <input class="uk-input tm-input" type="text" name="name" placeholder="Full Name" required>
+                                                            </div>
+                                                        </div>
+                                                        <div class="uk-margin-top">
+                                                            <textarea class="tm-input uk-input" name="message" placeholder="Write your message here..." required></textarea>
+                                                        </div>
+                                                        <div class="uk-text-center" style="margin-top: 25px;">
+                                                            <button name="send" type="submit" class="s-button uk-button">
+                                                                <span>Shipping</span>
+                                                                <svg viewBox="0 0 15 13">
+                                                                    <polyline points="2 6.5 6 10.5 13 2.5"></polyline>
+                                                                </svg>
+                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                            <div class="uk-width-1-3@m" style="width: 195px;">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="uk-container uk-position-relative uk-padding-remove" style="top: -120px;">
+                    <div class="uk-grid-large uk-grid-margin-large" uk-grid>
+                        <div class="uk-width-medium@m uk-text-center uk-text-right@m">
+                            <div class="uk-margin tm-scrollspy-t">
+                                <a href="#">
+                                    <img uk-img data-src="images/efa-logo.svg" width="100">
+                                </a>
+                            </div>
+                            <div class="uk-width-large uk-margin-small-bottom tm-scrollspy-t" style="margin-top: 25px;">
+                                <a href="#" class="uk-link-text">
+                                    <span uk-icon="icon: mail" class="uk-margin-small-left"></span>
+                                    <span>info@efaservice.com</span>
+                                </a>
+                            </div>
+                            <div class="uk-width-large uk-margin-small-bottom tm-scrollspy-t">
+                                <a href="#" class="uk-link-text">
+                                    <span uk-icon="icon: world" class="uk-margin-small-left"></span>
+                                    <span>www.efaservice.com</span>
+                                </a>
+                            </div>
+                            <div class="uk-width-large">
+                                <div class="uk-flex-middle uk-flex-center uk-flex-right@s uk-grid-collapse" uk-grid>
+                                    <div class="uk-width-auto">
+                                        <span uk-icon="icon: receiver" class="uk-margin-small-left"></span>
+                                    </div>
+                                    <div class="uk-width-auto tm-scrollspy" style="direction: ltr;">
+                                        <div><a class="uk-link-text" href="tel:02144522489">021- 44 52 24 89</a></div>
+                                        <div><a class="uk-link-text" href="tel:02144523257">021- 44 52 32 57</a></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="uk-width-expand@m">
+                            <div class="uk-margin uk-text-right">
+                                <div class="uk-child-width-1-1 uk-child-width-1-2@s uk-child-width-1-4@m uk-grid-match uk-grid-medium uk-text-center uk-text-right@m" uk-grid>
+                                    <div>
+                                        <div class="uk-panel uk-margin-remove-first-child">
+                                            <h3 class=" uk-h5 uk-margin-top tm-scrollspy-o">Documentation & Guides</h3>
+                                            <div class="uk-panel" style="margin: 25px 0 0;">
+                                                <ul class="uk-list tm-scrollspy">
+                                                    <li><a class="uk-link-text" href="#">Support</a></li>
+                                                    <li><a class="uk-link-text" href="#">Guides & API List</a></li>
+                                                    <li><a class="uk-link-text" href="#">Frequently Asked Questions</a></li>
+                                                    <li><a class="uk-link-text" href="#">Supported Couriers</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="uk-panel uk-margin-remove-first-child">
+                                            <h3 class="uk-h5 uk-margin-top tm-scrollspy-o">Company</h3>
+                                            <div class="uk-panel" style="margin: 25px 0 0;">
+                                                <ul class="uk-list tm-scrollspy">
+                                                    <li><a class="uk-link-text" href="about-us.html">About Us</a></li>
+                                                    <li><a class="uk-link-text" href="#">Careers</a></li>
+                                                    <li><a class="uk-link-text" href="contact-us.html">Contact Us</a></li>
+                                                    <li><a class="uk-link-text" href="#">Terms of Service</a></li>
+                                                    <li><a class="uk-link-text" href="#">Privacy Policy</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="uk-panel uk-margin-remove-first-child">
+                                            <h3 class="uk-h5 uk-margin-top tm-scrollspy-o">Related Links</h3>
+                                            <div class="uk-panel" style="margin: 25px 0 0;">
+                                                <ul class="uk-list tm-scrollspy">
+                                                    <li><a class="uk-link-text" href="#">Blog</a></li>
+                                                    <li><a class="uk-link-text" href="#">Catalogue</a></li>
+                                                    <li><a class="uk-link-text" href="#">Teaser</a></li>
+                                                    <li><a class="uk-link-text" href="#">Fakher Holding</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="uk-panel uk-margin-remove-first-child">
+                                            <h3 class="uk-h5 uk-margin-top tm-scrollspy-o">Social Media</h3>
+                                            <div class="uk-panel" style="margin: 25px 0 0;">
+                                                <ul class="uk-list tm-scrollspy">
+                                                    <li>
+                                                        <a href="https://www.linkedin.com/company/efaservice" target="_blank">
+                                                            <span class="uk-icon-button uk-margin-small-left" uk-icon="icon:linkedin;ratio:0.6" style="color: #0077B5;"></span>
+                                                            <span>LinkedIn</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="https://www.instagram.com/efa_service" target="_blank">
+                                                            <span class="uk-icon-button uk-margin-small-left" uk-icon="icon:instagram;ratio:0.6" style="color: #e4405f;"></span>
+                                                            <span>Instagram</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="uk-container uk-position-absolute uk-position-bottom uk-position-medium">
+                    <div class="uk-flex uk-flex-middle" uk-grid>
+                        <div class="uk-width-expand@s">
+                            <div class="uk-margin uk-text-center uk-text-muted" style="direction: ltr;">
+                                <div class="uk-child-width-1-1 uk-grid-collapse" uk-grid>
+                                    <div class="uk-margin-small-top">© 2019 <a href="http://efaservice.com">efaService.com</a>, All Rights Reserved.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="background uk-position-cover uk-background-norepeat uk-background-contain uk-background-top-center">
+                <div class="bubble-white">
+                    <div class="top-left"></div>
+                    <div class="bottom-right"></div>
+                    <div class="center-bottom"></div>
+                </div>
+                <div class="bubble-colored">
+                    <div class="top-left"></div>
+                    <div class="bottom-left"></div>
+                    <div class="bottom-right"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="js/theme.js"></script>
+<script>
+    $("select[data-menu]").each(function() {
+        let select = $(this),
+            options = select.find("option"),
+            menu = $("<div />").addClass("select-menu"),
+            button = $("<div />").addClass("button"),
+            list = $("<ul />"),
+            arrow = $("<em />").prependTo(button);
+
+        options.each(function(i) {
+            let option = $(this);
+            list.append($("<li />").text(option.text()));
+        });
+
+        menu.css("--t", select.find(":selected").index() * -50 + "px");
+
+        select.wrap(menu);
+
+        button.append(list).insertAfter(select);
+
+        list.clone().insertAfter(button);
+    });
+
+    $(document).on("click", ".select-menu", function(e) {
+        let menu = $(this);
+
+        if (!menu.hasClass("open")) {
+            menu.addClass("open");
+        }
+    });
+
+    $(document).on("click", ".select-menu > ul > li", function(e) {
+        let li = $(this),
+            menu = li.parent().parent(),
+            select = menu.children("select"),
+            selected = select.find("option:selected"),
+            index = li.index();
+
+        menu.css("--t", index * -50 + "px");
+        selected.attr("selected", false);
+        select
+            .find("option")
+            .eq(index)
+            .attr("selected", true);
+
+        menu.addClass(index > selected.index() ? "tilt-down" : "tilt-up");
+
+        setTimeout(() => {
+            menu.removeClass("open tilt-up tilt-down");
+        }, 500);
+    });
+
+    $(document).click(e => {
+        e.stopPropagation();
+        if ($(".select-menu").has(e.target).length === 0) {
+            $(".select-menu").removeClass("open");
+        }
+    });
+    $('.packages').mouseenter(function () {
+        $(this).addClass('hovered')
+    });
+    $('.packages').mouseleave(function () {
+        $(this).removeClass('hovered')
+    })
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
